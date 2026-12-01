@@ -1,0 +1,13 @@
+/target/
+/node_modules/
+/dist/
+/src-tauri/icons/
+/src-tauri/gen/
+/game/
+/Nova/
+/exports/
+*.dat
+*.rxdata
+*.zip
+*.json.bak
+*.json.tmp
