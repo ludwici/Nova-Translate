@@ -21,7 +21,14 @@ fn load_project(path: String) -> Result<Project, String> {
     nova_core::parse_project(&fs::read_to_string(path).map_err(|e| e.to_string())?)
 }
 #[tauri::command]
-fn save_project(path: String, project: Project) -> Result<(), String> {
+fn save_project(path: String, mut project: Project, state: tauri::State<'_, State>) -> Result<Project, String> {
+    {
+        let guard = state.source.lock().map_err(|e| e.to_string())?;
+        if let Some(data) = guard.as_ref() {
+            let entries = nova_core::extract(data)?;
+            project.snapshot = Some(nova_core::snapshot(data, &entries, &project));
+        }
+    }
     let path = Path::new(&path);
     if path.extension().and_then(|s| s.to_str()) != Some("json") { return Err("Expected a JSON project".into()); }
     let text = serde_json::to_string_pretty(&project).map_err(|e| e.to_string())? + "\n";
@@ -31,7 +38,8 @@ fn save_project(path: String, project: Project) -> Result<(), String> {
     if path.exists() {
         fs::copy(path, path.with_extension("json.bak")).map_err(|e| e.to_string())?;
     }
-    fs::rename(temp, path).map_err(|e| e.to_string())
+    fs::rename(temp, path).map_err(|e| e.to_string())?;
+    Ok(project)
 }
 #[tauri::command]
 fn validate_translation(source: String, translation: String) -> Result<(), String> {

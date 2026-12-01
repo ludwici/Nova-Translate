@@ -5,7 +5,7 @@
 
   type Entry = {id:string;group:string;category:string;source:string;source_hash:string};
   type Saved = {source_hash:string;text:string;status:'translated'|'review'|'unchanged'};
-  type Project = {schema_version:number;language:string;translations:Record<string,Saved>;last_entry:string|null};
+  type Project = {schema_version:number;language:string;translations:Record<string,Saved>;last_entry:string|null;snapshot?:unknown};
   type Filter = 'pending'|'translated'|'review'|'unchanged'|'stale'|'all'|'untranslated';
   let entries: Entry[] = $state([]);
   let project: Project = $state({schema_version:1,language:'ru',translations:{},last_entry:null});
@@ -58,13 +58,13 @@
   });
   let percent = $derived(entries.length ? (stats.translated+stats.unchanged)*100/entries.length : 0);
   function canLeave() { return !dirty || confirm('Несохранённый текст редактора будет потерян. Продолжить?'); }
-  function choose(e:Entry) {
-    if (!canLeave()) return;
+  function choose(e:Entry, restoring=false) {
+    if ((!restoring && busy) || !canLeave()) return;
     selected=e.id; draft=project.translations[e.id]?.text??''; dirty=false; error='';
   }
   function restore() {
     const e=entries.find(e=>e.id===project.last_entry);
-    if(e) { filter='all';group='all';query='';page=Math.floor(entries.indexOf(e)/pageSize);choose(e); }
+    if(e) { filter='all';group='all';query='';page=Math.floor(entries.indexOf(e)/pageSize);choose(e,true); }
     else { selected='';draft='';dirty=false; }
   }
   async function task(label:string, action:()=>Promise<void>) {
@@ -96,8 +96,8 @@
       if(!p)return false;
       path=p;
     }
-    await invoke('save_project',{path,project:next});
-    project=next;projectPath=path;dirty=false;return true;
+    const saved=await invoke<Project>('save_project',{path,project:next});
+    project=saved;projectPath=path;dirty=false;return true;
   }
   async function saveEntry(kind:Saved['status']|'untranslated') {
     const e=active;if(!e)return;

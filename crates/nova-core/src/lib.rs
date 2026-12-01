@@ -44,10 +44,12 @@ pub struct Project {
     pub language: String,
     pub translations: BTreeMap<String, Translation>,
     pub last_entry: Option<String>,
+    #[serde(default)]
+    pub snapshot: Option<Snapshot>,
 }
 impl Default for Project {
     fn default() -> Self {
-        Self { schema_version: 1, language: "ru".into(), translations: BTreeMap::new(), last_entry: None }
+        Self { schema_version: 1, language: "ru".into(), translations: BTreeMap::new(), last_entry: None, snapshot: None }
     }
 }
 pub fn parse_project(text: &str) -> Result<Project> {
@@ -112,7 +114,7 @@ pub fn validate(source: &str, translation: &str) -> Result<()> {
     Ok(())
 }
 
-#[derive(Debug, Clone, Default, Serialize)]
+#[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct Progress {
     pub total: usize,
     pub untranslated: usize,
@@ -140,6 +142,37 @@ pub fn progress(entries: &[Entry], project: &Project) -> Progress {
     }
     p.orphaned = project.translations.keys().filter(|id| !ids.contains(id.as_str())).count();
     p
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Snapshot {
+    pub source_digest: String,
+    pub overall: Progress,
+    pub categories: BTreeMap<String, CategoryProgress>,
+    pub last_category: Option<String>,
+}
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct CategoryProgress {
+    pub label: String,
+    pub progress: Progress,
+}
+pub fn snapshot(data: &[u8], entries: &[Entry], project: &Project) -> Snapshot {
+    let mut groups: BTreeMap<&str, Vec<Entry>> = BTreeMap::new();
+    for e in entries {
+        groups.entry(&e.group).or_default().push(e.clone());
+    }
+    let categories = groups.into_iter().map(|(id, entries)| {
+        let mut p = progress(&entries, project);
+        // Orphans are global; unrelated groups are not deleted rows.
+        p.orphaned = 0;
+        (id.to_string(), CategoryProgress { label: entries[0].category.clone(), progress: p })
+    }).collect();
+    Snapshot {
+        source_digest: format!("{:x}", Sha256::digest(data)),
+        overall: progress(entries, project),
+        categories,
+        last_category: entries.iter().find(|e| Some(&e.id) == project.last_entry.as_ref()).map(|e| e.category.clone()),
+    }
 }
 
 pub fn compile(data: &[u8], project: &Project) -> Result<Vec<u8>> {
