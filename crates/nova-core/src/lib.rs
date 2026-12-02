@@ -1,3 +1,4 @@
+pub mod patch;
 pub mod marshal;
 use marshal::Value;
 use regex::Regex;

@@ -11,3 +11,7 @@
 *.zip
 *.json.bak
 *.json.tmp
+
+/settings.json
+/project.ru.json
+/backups/

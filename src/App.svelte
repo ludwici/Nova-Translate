@@ -71,33 +71,40 @@
     busy=label;error='';notice='';
     try { await action(); } catch(e) { error=String(e); } finally {busy='';}
   }
+  async function selectFolder(path:string) {
+    entries=await invoke<Entry[]>('import_game',{path});
+    sourcePath=path;page=0;group='all';filter='pending';query='';dirty=false;
+    await persist(project);
+    restore();
+    notice='Загружено '+entries.length.toLocaleString('ru-RU')+' записей';
+  }
   async function importGame() {
     if(!canLeave())return;
     await task('Чтение словаря',async()=>{
-      const path=await open({multiple:false,filters:[{name:'Nova DAT',extensions:['dat']}]});
+      const path=await open({directory:true,multiple:false,title:'Выберите папку игры Nova',defaultPath:sourcePath||undefined});
       if(typeof path!=='string')return;
-      entries=await invoke<Entry[]>('import_game',{path});sourcePath=path;page=0;group='all';filter='pending';query='';dirty=false;restore();
-      notice='Импортировано '+entries.length.toLocaleString('ru-RU')+' записей';
+      await selectFolder(path);
     });
   }
   async function loadProject() {
     if(!canLeave())return;
+    if(Object.keys(project.translations).length && !confirm('Импорт заменит локальный проект. Резервная копия сохранится. Продолжить?'))return;
     await task('Открытие проекта',async()=>{
       const path=await open({multiple:false,filters:[{name:'JSON',extensions:['json']}]});
       if(typeof path!=='string')return;
-      project=await invoke<Project>('load_project',{path});projectPath=path;dirty=false;restore();
+      project=await invoke<Project>('load_project',{path});dirty=false;restore();
       notice='Проект открыт';
     });
   }
-  async function persist(next:Project, forcePath=false) {
-    let path=projectPath;
-    if(!path||forcePath) {
-      const p=await save({defaultPath:'project.ru.json',filters:[{name:'JSON',extensions:['json']}]});
-      if(!p)return false;
-      path=p;
-    }
-    const saved=await invoke<Project>('save_project',{path,project:next});
-    project=saved;projectPath=path;dirty=false;return true;
+  async function persist(next:Project) {
+    project=await invoke<Project>('save_project',{project:next});
+    dirty=false;return true;
+  }
+  async function exportProject() {
+    await task('Экспорт проекта',async()=>{
+      const path=await save({defaultPath:'project.ru.json',filters:[{name:'JSON',extensions:['json']}]});
+      if(path){await invoke('export_project',{path,project});notice='Копия проекта сохранена';}
+    });
   }
   async function saveEntry(kind:Saved['status']|'untranslated') {
     const e=active;if(!e)return;
@@ -112,24 +119,46 @@
       }
     });
   }
-  async function exportGame() {
-    await task('Сборка словаря',async()=>{
-      const path=await save({defaultPath:'messages_russian_game.dat',filters:[{name:'DAT',extensions:['dat']}]});
-      if(path) { await invoke('export_game',{path,project});notice='Русский словарь собран. Подключение языка в игре пока не реализовано.'; }
+  async function patchGame() {
+    await task('Установка патча',async()=>{
+      if(dirty && active) {
+        await invoke('validate_translation',{source:active.source,translation:draft});
+        const next:Project={...project,translations:{...project.translations,[active.id]:{source_hash:active.source_hash,text:draft,status:'translated'}},last_entry:active.id};
+        await persist(next);
+      }
+      notice=await invoke<string>('patch_game',{project});
+    });
+  }
+  async function restoreGame() {
+    if(!confirm('Снять русский патч? Игра должна быть закрыта. Переводы в проекте сохранятся.'))return;
+    await task('Восстановление игры',async()=>{await invoke('restore_game');notice='Оригинальные игровые файлы восстановлены';});
+  }
+  async function initialize() {
+    await task('Загрузка проекта',async()=>{
+      const initial=await invoke<{game_folder:string|null;project_path:string;project:Project}>('bootstrap');
+      project=initial.project;projectPath=initial.project_path;
+      if(initial.game_folder) {
+        await selectFolder(initial.game_folder);
+      } else {
+        const path=await open({directory:true,multiple:false,title:'Выберите папку игры Nova'});
+        if(typeof path==='string')await selectFolder(path);
+      }
     });
   }
   onMount(()=>{
+    void initialize();
     const handler=(event:BeforeUnloadEvent)=>{if(dirty){event.preventDefault();event.returnValue='';}};
     window.addEventListener('beforeunload',handler);
     return ()=>window.removeEventListener('beforeunload',handler);
   });
 </script>
 
-<header><div><h1>Nova Translate <small>0.1.0</small></h1><p>Текстовая локализация · Русский</p></div><div class="toolbar">
-  <button disabled={!!busy} onclick={importGame}>Импорт игры</button>
-  <button disabled={!!busy} onclick={loadProject}>Открыть проект</button>
-  <button disabled={!!busy||!entries.length||dirty} onclick={()=>task('Сохранение проекта',async()=>{if(await persist(project,true))notice='Проект сохранён';})}>Сохранить как</button>
-  <button class="primary" disabled={!!busy||!entries.length||dirty} onclick={exportGame}>Собрать DAT</button>
+<header><div><h1>Nova Translate <small>0.2.0</small></h1><p>{sourcePath||'Выберите папку игры Nova'}</p></div><div class="toolbar">
+  <button disabled={!!busy} onclick={importGame}>Папка игры</button>
+  <button disabled={!!busy} onclick={loadProject}>Импорт JSON</button>
+  <button disabled={!!busy||!entries.length||dirty} onclick={exportProject}>Экспорт JSON</button>
+  <button disabled={!!busy||!entries.length} onclick={restoreGame}>Снять патч</button>
+  <button class="primary" disabled={!!busy||!entries.length} onclick={patchGame}>Патч</button>
 </div></header>
 <section class="summary">
   <div class="summary-line"><strong>Готово {percent.toFixed(1)}%</strong><span>{stats.translated.toLocaleString('ru-RU')} переведено · {stats.unchanged} без изменений · {entries.length.toLocaleString('ru-RU')} всего</span></div>
@@ -160,7 +189,7 @@
           <span class="source">{e.source}</span>
           {#if project.translations[e.id]?.text}<span class="preview">{project.translations[e.id].text}</span>{/if}
         </button>
-      {:else}<p class="empty">{entries.length?'Нет строк по этому фильтру':'Импортируйте Data/messages_game.dat из папки игры.'}</p>{/each}
+      {:else}<p class="empty">{entries.length?'Нет строк по этому фильтру':'Выберите корневую папку игры.'}</p>{/each}
     </div>
   </section>
   <section class="editor">
