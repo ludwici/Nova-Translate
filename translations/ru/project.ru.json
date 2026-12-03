@@ -1,6 +1,6 @@
 {
   "language": "ru",
-  "last_entry": "group:6:e794f81f576a7e6095345a7ef494e0b8e95c16e234e12bb81d5210f2a69d3196",
+  "last_entry": "group:6:2e7ce110a4d726eeec2bdf2f6ffc96e5a2adf129803caa777e004c4b6980335a",
   "schema_version": 1,
   "snapshot": {
     "categories": {
@@ -227,9 +227,9 @@
           "review": 0,
           "stale": 0,
           "total": 829,
-          "translated": 271,
+          "translated": 448,
           "unchanged": 0,
-          "untranslated": 558
+          "untranslated": 381
         }
       },
       "group:6": {
@@ -239,9 +239,9 @@
           "review": 0,
           "stale": 0,
           "total": 813,
-          "translated": 35,
+          "translated": 77,
           "unchanged": 0,
-          "untranslated": 778
+          "untranslated": 736
         }
       },
       "group:7": {
@@ -977,15 +977,15 @@
         }
       }
     },
-    "last_category": "Описания атак",
+    "last_category": "group:6",
     "overall": {
       "orphaned": 0,
       "review": 0,
       "stale": 0,
       "total": 18671,
-      "translated": 2605,
+      "translated": 2824,
       "unchanged": 14,
-      "untranslated": 16052
+      "untranslated": 15833
     },
     "source_digest": "a690481bee786fbb0993febc5e5b057c5b70a5f07e6225053c392dce3339374f"
   },
@@ -10350,6 +10350,11 @@
       "status": "translated",
       "text": "Водяная пушка"
     },
+    "group:5:02f700ef4c22c270f1c93a27e8a58d8a3c8bcb05d2116494a178a54be8a0b114": {
+      "source_hash": "02f700ef4c22c270f1c93a27e8a58d8a3c8bcb05d2116494a178a54be8a0b114",
+      "status": "translated",
+      "text": "Подкоп"
+    },
     "group:5:04969e21b51edb2866d4ecef5dcbf3b9b5a068ae19c615940c4a1686dc026c34": {
       "source_hash": "04969e21b51edb2866d4ecef5dcbf3b9b5a068ae19c615940c4a1686dc026c34",
       "status": "translated",
@@ -10370,6 +10375,21 @@
       "status": "translated",
       "text": "Тёмный импульс"
     },
+    "group:5:082182dc42166865c72c6d40879f1733fe355bb5ba9fad2a2796a6d20afd9f8c": {
+      "source_hash": "082182dc42166865c72c6d40879f1733fe355bb5ba9fad2a2796a6d20afd9f8c",
+      "status": "translated",
+      "text": "Адская процессия"
+    },
+    "group:5:0928619ab6d056c3d0f227154c0031554b0e753b8a42306ae1b5dcd6eb8bdcd3": {
+      "source_hash": "0928619ab6d056c3d0f227154c0031554b0e753b8a42306ae1b5dcd6eb8bdcd3",
+      "status": "translated",
+      "text": "Залп сосулек"
+    },
+    "group:5:095178ba0f64953f0fcf03ecdd3359b20c9cc80206966a77d93565cb5502979c": {
+      "source_hash": "095178ba0f64953f0fcf03ecdd3359b20c9cc80206966a77d93565cb5502979c",
+      "status": "translated",
+      "text": "Мощная плеть"
+    },
     "group:5:0a20abe54ea7f53f942c06bbbba7c2f2c654bf7b4ad3421a5ffe95793e772152": {
       "source_hash": "0a20abe54ea7f53f942c06bbbba7c2f2c654bf7b4ad3421a5ffe95793e772152",
       "status": "translated",
@@ -10379,6 +10399,11 @@
       "source_hash": "0a384bd149161491d133739c832123ad83e56183285546d7b887d16869474f5c",
       "status": "translated",
       "text": "Избиение"
+    },
+    "group:5:0a96814c4e76ebe754a839b1aa7fcca349b314431a4cb8a251bf1f6fa9e42d48": {
+      "source_hash": "0a96814c4e76ebe754a839b1aa7fcca349b314431a4cb8a251bf1f6fa9e42d48",
+      "status": "translated",
+      "text": "Абсолютный холод"
     },
     "group:5:0ab0d62fc776420361cac39f1965047f4131fcc77dc7966ce485b377af2612a7": {
       "source_hash": "0ab0d62fc776420361cac39f1965047f4131fcc77dc7966ce485b377af2612a7",
@@ -10400,10 +10425,20 @@
       "status": "translated",
       "text": "V-удар"
     },
+    "group:5:0d0b7eee2953750e58414add927a06f5b514817fc4669a4e537173c82c12800c": {
+      "source_hash": "0d0b7eee2953750e58414add927a06f5b514817fc4669a4e537173c82c12800c",
+      "status": "translated",
+      "text": "Акробатика"
+    },
     "group:5:0f869ecc34d79ea318760a8b1450512308e8b6b36ce9d404a78dc57a6ee99c71": {
       "source_hash": "0f869ecc34d79ea318760a8b1450512308e8b6b36ce9d404a78dc57a6ee99c71",
       "status": "translated",
       "text": "Ни шагу назад"
+    },
+    "group:5:102e6723546bf7bee516867ae3a36bdd1e0d84c11b7d8d37890e4ec2948473f5": {
+      "source_hash": "102e6723546bf7bee516867ae3a36bdd1e0d84c11b7d8d37890e4ec2948473f5",
+      "status": "translated",
+      "text": "Потусторонний луч"
     },
     "group:5:104913461baca41922172b9d25fee297ff9be72d882658b0f670a0cc33cd2cc5": {
       "source_hash": "104913461baca41922172b9d25fee297ff9be72d882658b0f670a0cc33cd2cc5",
@@ -10415,6 +10450,16 @@
       "status": "translated",
       "text": "Давление телом"
     },
+    "group:5:10eee5bbbbdf9a366b80b713c59f67ddaddfea9ba2dcab624364a26f0ca7f132": {
+      "source_hash": "10eee5bbbbdf9a366b80b713c59f67ddaddfea9ba2dcab624364a26f0ca7f132",
+      "status": "translated",
+      "text": "Колючий щит"
+    },
+    "group:5:11ced5a971f89ac47cb846ce5bbea6a75b6f6329c0a147d216e5cb730f07924a": {
+      "source_hash": "11ced5a971f89ac47cb846ce5bbea6a75b6f6329c0a147d216e5cb730f07924a",
+      "status": "translated",
+      "text": "Исцеление джунглей"
+    },
     "group:5:12dbd5aa23e8edaab3f1bc895fe5a3bf3546bf9e49c02b9ded70328ae827d76d": {
       "source_hash": "12dbd5aa23e8edaab3f1bc895fe5a3bf3546bf9e49c02b9ded70328ae827d76d",
       "status": "translated",
@@ -10425,10 +10470,25 @@
       "status": "translated",
       "text": "Непрерывный разрез"
     },
+    "group:5:1397acfaa37cde69b8eeaeb409048aae0b935e549808e4dc7bb79d2a88978327": {
+      "source_hash": "1397acfaa37cde69b8eeaeb409048aae0b935e549808e4dc7bb79d2a88978327",
+      "status": "translated",
+      "text": "Сонная пыльца"
+    },
+    "group:5:15834ec30252e3ca55fcb7643f1fdc84cb8844947530893f10101b1a49aa5577": {
+      "source_hash": "15834ec30252e3ca55fcb7643f1fdc84cb8844947530893f10101b1a49aa5577",
+      "status": "translated",
+      "text": "Костяной натиск"
+    },
     "group:5:16e2b7052a8eb2bfeaabdd30f12a15ebed313348a0be1f2f9ecb7ccfb456f095": {
       "source_hash": "16e2b7052a8eb2bfeaabdd30f12a15ebed313348a0be1f2f9ecb7ccfb456f095",
       "status": "translated",
       "text": "Драконий рывок"
+    },
+    "group:5:171418c643055da90c1d2823941068bcc0341b8aca6305f23a18a23e1249607a": {
+      "source_hash": "171418c643055da90c1d2823941068bcc0341b8aca6305f23a18a23e1249607a",
+      "status": "translated",
+      "text": "Поглощение"
     },
     "group:5:18e2fc50821a0d2e8374134575eb47f217a9642e0fe209f2ded419136685fbaa": {
       "source_hash": "18e2fc50821a0d2e8374134575eb47f217a9642e0fe209f2ded419136685fbaa",
@@ -10465,6 +10525,11 @@
       "status": "translated",
       "text": "Звенящая душа"
     },
+    "group:5:1dd6ba39be8629467652463d352a039bcd3d73c4c7f38a349d8f47d73705ccaa": {
+      "source_hash": "1dd6ba39be8629467652463d352a039bcd3d73c4c7f38a349d8f47d73705ccaa",
+      "status": "translated",
+      "text": "Небесная атака"
+    },
     "group:5:1de694364549a0059c4f2b2ef78036425dadd89897070f9881db785ecad195b5": {
       "source_hash": "1de694364549a0059c4f2b2ef78036425dadd89897070f9881db785ecad195b5",
       "status": "translated",
@@ -10474,6 +10539,31 @@
       "source_hash": "1f3d80960ad667cfedd75d00b3f4eef502629b9eeb19011ffaeb0644b893516f",
       "status": "translated",
       "text": "Пламя слияния"
+    },
+    "group:5:1f64a7f6ffce339a154f75e3684cf1c653ce623f253ca4474e16f30dee728a64": {
+      "source_hash": "1f64a7f6ffce339a154f75e3684cf1c653ce623f253ca4474e16f30dee728a64",
+      "status": "translated",
+      "text": "Безрассудный рывок"
+    },
+    "group:5:22baca2d2ee27d8cf7c15a3d1d1f215e8c0a3b8fbbe9b0edcd70d888b29a21d5": {
+      "source_hash": "22baca2d2ee27d8cf7c15a3d1d1f215e8c0a3b8fbbe9b0edcd70d888b29a21d5",
+      "status": "translated",
+      "text": "Порыв ветра"
+    },
+    "group:5:237fa31280929efd58d86180e1cc730e42c277318ad3aae6ddc5d491bb4b8939": {
+      "source_hash": "237fa31280929efd58d86180e1cc730e42c277318ad3aae6ddc5d491bb4b8939",
+      "status": "translated",
+      "text": "Ледяной молот"
+    },
+    "group:5:2440225ea82aae621b02f1571efc3fae273f7ece644e9d383a6de125cb36623a": {
+      "source_hash": "2440225ea82aae621b02f1571efc3fae273f7ece644e9d383a6de125cb36623a",
+      "status": "translated",
+      "text": "Снежный пейзаж"
+    },
+    "group:5:24b6ed119d817ef7e7b9b296057bddf8ce8dc135baaa365ca0258c973c44c30c": {
+      "source_hash": "24b6ed119d817ef7e7b9b296057bddf8ce8dc135baaa365ca0258c973c44c30c",
+      "status": "translated",
+      "text": "Прыжок"
     },
     "group:5:24f4f9a490731e1e6e61bebfe719c68ed3670feef9022d580cfaf7cd848535ec": {
       "source_hash": "24f4f9a490731e1e6e61bebfe719c68ed3670feef9022d580cfaf7cd848535ec",
@@ -10500,6 +10590,16 @@
       "status": "translated",
       "text": "Лесть"
     },
+    "group:5:27a2f3dd8e8ad9371ffe7e9cb2ebb1928df6059d1c416a025009df0d24f9fcf4": {
+      "source_hash": "27a2f3dd8e8ad9371ffe7e9cb2ebb1928df6059d1c416a025009df0d24f9fcf4",
+      "status": "translated",
+      "text": "Крыло забвения"
+    },
+    "group:5:280e5e3ea2b180d83edc5e3a80ab370c020a6999c5af8db5a9702be8ba98d686": {
+      "source_hash": "280e5e3ea2b180d83edc5e3a80ab370c020a6999c5af8db5a9702be8ba98d686",
+      "status": "translated",
+      "text": "Мегапоглощение"
+    },
     "group:5:2842bb8ec30e9ed98c2496de8fe7a9f2750d6d3c3d850fa32385c76a64d616e7": {
       "source_hash": "2842bb8ec30e9ed98c2496de8fe7a9f2750d6d3c3d850fa32385c76a64d616e7",
       "status": "translated",
@@ -10509,6 +10609,16 @@
       "source_hash": "285d82856d9942b35b4012fcb435ecbf599864b06de81445997e41b758b41a88",
       "status": "translated",
       "text": "Электропаутина"
+    },
+    "group:5:2875dd1461a040a35fd93e846d499aed3ab6b21fceb326f300a17775d2f6e51c": {
+      "source_hash": "2875dd1461a040a35fd93e846d499aed3ab6b21fceb326f300a17775d2f6e51c",
+      "status": "translated",
+      "text": "Теневой кулак"
+    },
+    "group:5:28972da25fe067b25148bcc16e57d099cfadfdbe11a2030aeaff0ddf406643df": {
+      "source_hash": "28972da25fe067b25148bcc16e57d099cfadfdbe11a2030aeaff0ddf406643df",
+      "status": "translated",
+      "text": "Солнечный день"
     },
     "group:5:28a6c7deffc3fbffdccf51158c98dfb016e988070a99126073f9aeb42868d2c4": {
       "source_hash": "28a6c7deffc3fbffdccf51158c98dfb016e988070a99126073f9aeb42868d2c4",
@@ -10525,15 +10635,40 @@
       "status": "translated",
       "text": "Поглощающий поцелуй"
     },
+    "group:5:28bd0c5816b56d71cc8c3a4ad564b598f9fee70cd96564519772ffdc17da1cd5": {
+      "source_hash": "28bd0c5816b56d71cc8c3a4ad564b598f9fee70cd96564519772ffdc17da1cd5",
+      "status": "translated",
+      "text": "Призрачная кража"
+    },
+    "group:5:28e93dcaefdfb268250f4e3a6489e2f7718ff73f82955f2d72cbc1b281318113": {
+      "source_hash": "28e93dcaefdfb268250f4e3a6489e2f7718ff73f82955f2d72cbc1b281318113",
+      "status": "translated",
+      "text": "Теневая засада"
+    },
     "group:5:29115b13fc412286c1ea11e1c7db26fdc8d8745dc523284952b6603cc8163b78": {
       "source_hash": "29115b13fc412286c1ea11e1c7db26fdc8d8745dc523284952b6603cc8163b78",
       "status": "translated",
       "text": "Бронепушка"
     },
+    "group:5:2988ee975b520f9e2cca9e19e1d0847c4d45ba855313513e8f606bebfe7abbdb": {
+      "source_hash": "2988ee975b520f9e2cca9e19e1d0847c4d45ba855313513e8f606bebfe7abbdb",
+      "status": "translated",
+      "text": "Обвал сосулек"
+    },
+    "group:5:29d69391231aaa2a353ab3a00f843526aed057c152c3cf717ff416c7736ce48f": {
+      "source_hash": "29d69391231aaa2a353ab3a00f843526aed057c152c3cf717ff416c7736ce48f",
+      "status": "translated",
+      "text": "Зеркальный приём"
+    },
     "group:5:2a01d974a44a79bf37d7b047b45b8461a002145093d45d5c60a6df56dbb26f52": {
       "source_hash": "2a01d974a44a79bf37d7b047b45b8461a002145093d45d5c60a6df56dbb26f52",
       "status": "translated",
       "text": "Безумие природы"
+    },
+    "group:5:2a167a7115f428a8865f338f4f5ac2b8d45f6cf7c917940bfcb14e814bf52c82": {
+      "source_hash": "2a167a7115f428a8865f338f4f5ac2b8d45f6cf7c917940bfcb14e814bf52c82",
+      "status": "translated",
+      "text": "Яблочная кислота"
     },
     "group:5:2a24e693561e6691cd7b2bec90994be10581b0056da5737b6042e149ed1d0d45": {
       "source_hash": "2a24e693561e6691cd7b2bec90994be10581b0056da5737b6042e149ed1d0d45",
@@ -10560,6 +10695,16 @@
       "status": "translated",
       "text": "Кулак ярости"
     },
+    "group:5:2e000a44f9f7da3cd005008532239d5e88f6ac15aa97cd10859d7bdb0b1c3b23": {
+      "source_hash": "2e000a44f9f7da3cd005008532239d5e88f6ac15aa97cd10859d7bdb0b1c3b23",
+      "status": "translated",
+      "text": "Обжигающая песчаная буря"
+    },
+    "group:5:2e6c535b1a5db4b5b4892d94cefb52890cb816f20cda73c44ac1cfccd1134c1e": {
+      "source_hash": "2e6c535b1a5db4b5b4892d94cefb52890cb816f20cda73c44ac1cfccd1134c1e",
+      "status": "translated",
+      "text": "Ледяное вращение"
+    },
     "group:5:2f03acc155d46de5533f235e31a30d5b1a7e2e140ced3f7ee1cb01a7907f55cb": {
       "source_hash": "2f03acc155d46de5533f235e31a30d5b1a7e2e140ced3f7ee1cb01a7907f55cb",
       "status": "translated",
@@ -10575,6 +10720,11 @@
       "status": "translated",
       "text": "Тайный меч"
     },
+    "group:5:2f70d85f2f4e48550674dbd459b62880bf43526aecfb793317f86214744005eb": {
+      "source_hash": "2f70d85f2f4e48550674dbd459b62880bf43526aecfb793317f86214744005eb",
+      "status": "translated",
+      "text": "Ледяной клык"
+    },
     "group:5:2fd478c88ca0e81b2d75642c55fc2ac47eef23f24ee2f6d89d1c1af8c5ca4c43": {
       "source_hash": "2fd478c88ca0e81b2d75642c55fc2ac47eef23f24ee2f6d89d1c1af8c5ca4c43",
       "status": "translated",
@@ -10584,6 +10734,11 @@
       "source_hash": "30832fa2c960bf42526a7f10c14f5cb8861abbd054a9bde93080ebd668c92b1b",
       "status": "translated",
       "text": "Бросок предмета"
+    },
+    "group:5:3178343265f799678160133b6b714cb4ac88aa0733b339257d3713efdce1dd1b": {
+      "source_hash": "3178343265f799678160133b6b714cb4ac88aa0733b339257d3713efdce1dd1b",
+      "status": "translated",
+      "text": "Бомба из семян"
     },
     "group:5:31bbe05d43158cd2f6cec70821ac4571c76d77eda3cfe8889f81cd785150b1c0": {
       "source_hash": "31bbe05d43158cd2f6cec70821ac4571c76d77eda3cfe8889f81cd785150b1c0",
@@ -10600,20 +10755,55 @@
       "status": "translated",
       "text": "Колесо ауры"
     },
+    "group:5:355352019210d5d06d716706dc08ef59d99e1682bbcac66078fc1955ea3fd1e2": {
+      "source_hash": "355352019210d5d06d716706dc08ef59d99e1682bbcac66078fc1955ea3fd1e2",
+      "status": "translated",
+      "text": "Гигапоглощение"
+    },
     "group:5:35f02c1e6393bfc17b42fd2ab6adb5e3d4ea153d98850b7d5a60f5837a5a4837": {
       "source_hash": "35f02c1e6393bfc17b42fd2ab6adb5e3d4ea153d98850b7d5a60f5837a5a4837",
       "status": "translated",
       "text": "Свет небытия"
+    },
+    "group:5:36377943535aae5e7e18ff66140e0e2d782e6ba48631668769b4858f8d82652d": {
+      "source_hash": "36377943535aae5e7e18ff66140e0e2d782e6ba48631668769b4858f8d82652d",
+      "status": "translated",
+      "text": "Теневая кость"
     },
     "group:5:36e8982467d1180e881c44f696ac3b7e2e981c285713c62e12db1a513d6d7f2d": {
       "source_hash": "36e8982467d1180e881c44f696ac3b7e2e981c285713c62e12db1a513d6d7f2d",
       "status": "translated",
       "text": "Захват челюстями"
     },
+    "group:5:3726cf87488704aa0690d4402c052ead0bda9056d8738a4fc1d674a1edb6a4fb": {
+      "source_hash": "3726cf87488704aa0690d4402c052ead0bda9056d8738a4fc1d674a1edb6a4fb",
+      "status": "translated",
+      "text": "Холодный приём"
+    },
     "group:5:377eef40ae505dcb9fb722301ef7b9d23039281f7804b63f22df738b9fce9da8": {
       "source_hash": "377eef40ae505dcb9fb722301ef7b9d23039281f7804b63f22df738b9fce9da8",
       "status": "translated",
       "text": "Смертельное жало"
+    },
+    "group:5:380ffb9474200aef01ab1a70b030aabbf278684a006aeca73f557322a8fb83b6": {
+      "source_hash": "380ffb9474200aef01ab1a70b030aabbf278684a006aeca73f557322a8fb83b6",
+      "status": "translated",
+      "text": "Прокладывание тропы"
+    },
+    "group:5:38a06dfe42978fd487084f07cf2ed07a4dcd776307540730253b27cb1b55185c": {
+      "source_hash": "38a06dfe42978fd487084f07cf2ed07a4dcd776307540730253b27cb1b55185c",
+      "status": "translated",
+      "text": "Яблоко Ньютона"
+    },
+    "group:5:38b295e5c975c245fd847689f125a4c7cf1811b0da37e8d91adc697cd4bb2333": {
+      "source_hash": "38b295e5c975c245fd847689f125a4c7cf1811b0da37e8d91adc697cd4bb2333",
+      "status": "translated",
+      "text": "Полтергейст"
+    },
+    "group:5:3a9bf08fc49799bab4131aa9dafb86d33884b8fcf0c3a6f82f2fd08b826ad59a": {
+      "source_hash": "3a9bf08fc49799bab4131aa9dafb86d33884b8fcf0c3a6f82f2fd08b826ad59a",
+      "status": "translated",
+      "text": "Клинки пропасти"
     },
     "group:5:3b439567997b03617938fd2b0048bb122fcf93edc85c2ea4e96f8a3d2fab9211": {
       "source_hash": "3b439567997b03617938fd2b0048bb122fcf93edc85c2ea4e96f8a3d2fab9211",
@@ -10670,10 +10860,30 @@
       "status": "translated",
       "text": "Порошок"
     },
+    "group:5:40e5e60eb816c98b2a6cc034290cfb9b68016c2c6e6084495d599cea8f8cb8b0": {
+      "source_hash": "40e5e60eb816c98b2a6cc034290cfb9b68016c2c6e6084495d599cea8f8cb8b0",
+      "status": "translated",
+      "text": "Колесо пламени"
+    },
     "group:5:41e62cfb0efcb3f8aa097823c5b6f52d8c8f26970a88f00181f621ef19e23fc2": {
       "source_hash": "41e62cfb0efcb3f8aa097823c5b6f52d8c8f26970a88f00181f621ef19e23fc2",
       "status": "translated",
       "text": "Грозовая клетка"
+    },
+    "group:5:42e02992e54040fe6ad32ff0e1685692a1d19f327fa5c924be93ebd62fbb70a0": {
+      "source_hash": "42e02992e54040fe6ad32ff0e1685692a1d19f327fa5c924be93ebd62fbb70a0",
+      "status": "translated",
+      "text": "Морозная сушка"
+    },
+    "group:5:446ab35f4c5401bd481143a02f7de3a5de55175a50ca225f39b788727b8a5604": {
+      "source_hash": "446ab35f4c5401bd481143a02f7de3a5de55175a50ca225f39b788727b8a5604",
+      "status": "translated",
+      "text": "Трещина"
+    },
+    "group:5:44bdc27d17cfae87a5e1a9259717dd2fcdedcba1d807fbf39583eb4f1af02e6e": {
+      "source_hash": "44bdc27d17cfae87a5e1a9259717dd2fcdedcba1d807fbf39583eb4f1af02e6e",
+      "status": "translated",
+      "text": "Лошадиная сила"
     },
     "group:5:44f60761ae99167e724b4bb911d25883ee6cdc546eea0df5321077ea8fb901dd": {
       "source_hash": "44f60761ae99167e724b4bb911d25883ee6cdc546eea0df5321077ea8fb901dd",
@@ -10690,6 +10900,21 @@
       "status": "translated",
       "text": "Быстрая защита"
     },
+    "group:5:49303a11c5694d06f3f57b6711af94add5b7935c5221ef37c942c985c887b622": {
+      "source_hash": "49303a11c5694d06f3f57b6711af94add5b7935c5221ef37c942c985c887b622",
+      "status": "translated",
+      "text": "Раскалённый таран"
+    },
+    "group:5:499205e61496866b4246cd7a7e85a8c44ff6d61a88b7856fa4d7391c37b3798d": {
+      "source_hash": "499205e61496866b4246cd7a7e85a8c44ff6d61a88b7856fa4d7391c37b3798d",
+      "status": "translated",
+      "text": "Призрачная сила"
+    },
+    "group:5:4beb97d0b0cf06133d80985789bc5adadfc84c3dd1c852b149268f3aeb5f6245": {
+      "source_hash": "4beb97d0b0cf06133d80985789bc5adadfc84c3dd1c852b149268f3aeb5f6245",
+      "status": "translated",
+      "text": "Солнечный клинок"
+    },
     "group:5:4c1d79b7e5538303b11739f7c931d6d9f09052c792ad443c0ba3b7a4b34ad055": {
       "source_hash": "4c1d79b7e5538303b11739f7c931d6d9f09052c792ad443c0ba3b7a4b34ad055",
       "status": "translated",
@@ -10700,15 +10925,35 @@
       "status": "translated",
       "text": "Клевок"
     },
+    "group:5:4c2ce13ba553252db5042d194bbc7ec82397a536058bd672347be9b2a9da729c": {
+      "source_hash": "4c2ce13ba553252db5042d194bbc7ec82397a536058bd672347be9b2a9da729c",
+      "status": "translated",
+      "text": "Воздушный ас"
+    },
     "group:5:4c46d1a19ede00f8d4c4cb738f105a6d9426cf7e9eeed16a2e7c523b83335ced": {
       "source_hash": "4c46d1a19ede00f8d4c4cb738f105a6d9426cf7e9eeed16a2e7c523b83335ced",
       "status": "translated",
       "text": "Удар карате"
     },
+    "group:5:4d00b661931aa9fad3317b46aaa728d0d1c8754327f156517bef2d128acbf310": {
+      "source_hash": "4d00b661931aa9fad3317b46aaa728d0d1c8754327f156517bef2d128acbf310",
+      "status": "translated",
+      "text": "Астральный обстрел"
+    },
+    "group:5:4e00ad2bdbffd737174b244f2bdfd718ba7633673a7e38548636477b0ddaf42d": {
+      "source_hash": "4e00ad2bdbffd737174b244f2bdfd718ba7633673a7e38548636477b0ddaf42d",
+      "status": "translated",
+      "text": "Метель"
+    },
     "group:5:4eaeb7aa64113bd985ca38d5e4c6d8a2c718a2c497cd7f266714224c489cdb25": {
       "source_hash": "4eaeb7aa64113bd985ca38d5e4c6d8a2c718a2c497cd7f266714224c489cdb25",
       "status": "translated",
       "text": "Последняя ставка"
+    },
+    "group:5:4ef61872a6940aa7f2725233bb017823eb9bc33233d67e081ca7166648e224c3": {
+      "source_hash": "4ef61872a6940aa7f2725233bb017823eb9bc33233d67e081ca7166648e224c3",
+      "status": "translated",
+      "text": "Гнев земли"
     },
     "group:5:4f083799af0b7b52abed17bccb24a1f7190e9ba5e8e0e85c510cfc0453f96a6a": {
       "source_hash": "4f083799af0b7b52abed17bccb24a1f7190e9ba5e8e0e85c510cfc0453f96a6a",
@@ -10719,6 +10964,11 @@
       "source_hash": "5068e07d8c765ed69f0c686964d1ebc6a41f7859dffab65acbeeb8b06b7a7933",
       "status": "translated",
       "text": "Сопротивление насекомого"
+    },
+    "group:5:50dac817af47d170ff06a9b3d20ebf715084877684af5306cf1f130d1b32d56a": {
+      "source_hash": "50dac817af47d170ff06a9b3d20ebf715084877684af5306cf1f130d1b32d56a",
+      "status": "translated",
+      "text": "Укоренение"
     },
     "group:5:5165ea6048d9fe58e21022ca393c3343cdfff90c2e07c81d5649e35ea25e43e5": {
       "source_hash": "5165ea6048d9fe58e21022ca393c3343cdfff90c2e07c81d5649e35ea25e43e5",
@@ -10735,6 +10985,21 @@
       "status": "translated",
       "text": "Гром"
     },
+    "group:5:51c93e837cf948807d3f6ddaee83203dddcc29176cf54949c3d782b83b7532b1": {
+      "source_hash": "51c93e837cf948807d3f6ddaee83203dddcc29176cf54949c3d782b83b7532b1",
+      "status": "translated",
+      "text": "Парализующие споры"
+    },
+    "group:5:51f125b152183df7489b2f2ff359929e53fe8c965f359fce0192abc25e1f6aa4": {
+      "source_hash": "51f125b152183df7489b2f2ff359929e53fe8c965f359fce0192abc25e1f6aa4",
+      "status": "translated",
+      "text": "Последняя почесть"
+    },
+    "group:5:529404ccafb80cbd363af1caad87eafa044b2943c30811b45a35a43104304074": {
+      "source_hash": "529404ccafb80cbd363af1caad87eafa044b2943c30811b45a35a43104304074",
+      "status": "translated",
+      "text": "Жгучая зависть"
+    },
     "group:5:529bc3b07127ecb7e53a4dcf1991d9152c24537d919178022b2c42657f79a26b": {
       "source_hash": "529bc3b07127ecb7e53a4dcf1991d9152c24537d919178022b2c42657f79a26b",
       "status": "translated",
@@ -10745,10 +11010,25 @@
       "status": "translated",
       "text": "Небесный апперкот"
     },
+    "group:5:532bd78c061907ab2be7e3865498f7835cbb90a4404876399aad1363600f377e": {
+      "source_hash": "532bd78c061907ab2be7e3865498f7835cbb90a4404876399aad1363600f377e",
+      "status": "translated",
+      "text": "Сила тени"
+    },
     "group:5:53422879b946f89ebe85bdf05e13e435e2ab4c734531bbf613d832f1cb0d535f": {
       "source_hash": "53422879b946f89ebe85bdf05e13e435e2ab4c734531bbf613d832f1cb0d535f",
       "status": "translated",
       "text": "Ядовитое жало"
+    },
+    "group:5:5372adcb600e7934868580e00340a8ddbba593ff82e407eac96bbde0381db99a": {
+      "source_hash": "5372adcb600e7934868580e00340a8ddbba593ff82e407eac96bbde0381db99a",
+      "status": "translated",
+      "text": "Бесстрашная птица"
+    },
+    "group:5:53f602dca6747403fed0400efe69a45d0f0d2aa7084617bd8273b379916dfa37": {
+      "source_hash": "53f602dca6747403fed0400efe69a45d0f0d2aa7084617bd8273b379916dfa37",
+      "status": "translated",
+      "text": "Песчаная атака"
     },
     "group:5:5401aebb927fa0d487c50113c47c1603145242879555e1fc7f31746133edd065": {
       "source_hash": "5401aebb927fa0d487c50113c47c1603145242879555e1fc7f31746133edd065",
@@ -10759,6 +11039,11 @@
       "source_hash": "543e7b7d65ed0d0705d30e810eab6eb54897f4bbb1f853bc75bac56d3ad8bf5f",
       "status": "translated",
       "text": "Динамакс-пушка"
+    },
+    "group:5:544512e30e9f0f0093caf8c8401c62c095faed5404253834f837be26b94c98ca": {
+      "source_hash": "544512e30e9f0f0093caf8c8401c62c095faed5404253834f837be26b94c98ca",
+      "status": "translated",
+      "text": "Сила земли"
     },
     "group:5:545ccf9da752a3748dc926f971a4c7573af793fb7be6f02aaf4c8e51e8deaae2": {
       "source_hash": "545ccf9da752a3748dc926f971a4c7573af793fb7be6f02aaf4c8e51e8deaae2",
@@ -10780,25 +11065,65 @@
       "status": "translated",
       "text": "Чарующий голос"
     },
+    "group:5:56641ba3237b169f1162793d2424cc3f1db41dd983ceee018605c9b0b662aea1": {
+      "source_hash": "56641ba3237b169f1162793d2424cc3f1db41dd983ceee018605c9b0b662aea1",
+      "status": "translated",
+      "text": "Игольчатая рука"
+    },
     "group:5:566b6393d8c73fd8d23d6c0591da006f206471f477a9f5ffdf075e65391aa2d2": {
       "source_hash": "566b6393d8c73fd8d23d6c0591da006f206471f477a9f5ffdf075e65391aa2d2",
       "status": "translated",
       "text": "Драконья ярость"
+    },
+    "group:5:577ad4d66a5a9c260a8f94e6d9067ca1eaac2b2a32801ae975188b5a1c924564": {
+      "source_hash": "577ad4d66a5a9c260a8f94e6d9067ca1eaac2b2a32801ae975188b5a1c924564",
+      "status": "translated",
+      "text": "Дымка"
+    },
+    "group:5:57db56578242b934c20c659465e73beeca9909342213e1579f979753596edf8c": {
+      "source_hash": "57db56578242b934c20c659465e73beeca9909342213e1579f979753596edf8c",
+      "status": "translated",
+      "text": "Узы судьбы"
     },
     "group:5:57e2f2d0448c8c8e77c0d245172acb6294617fa1cd9688048d146baa0da6d2ff": {
       "source_hash": "57e2f2d0448c8c8e77c0d245172acb6294617fa1cd9688048d146baa0da6d2ff",
       "status": "translated",
       "text": "Электрификация"
     },
+    "group:5:58fc508fa43164afad1963b4761eea637458929b08c349b7d5d1507bd364e892": {
+      "source_hash": "58fc508fa43164afad1963b4761eea637458929b08c349b7d5d1507bd364e892",
+      "status": "translated",
+      "text": "Клятва травы"
+    },
     "group:5:592fe022411de2246be15b1e8f65f466bd75adf735a2d7ee24e08423e51d8ac6": {
       "source_hash": "592fe022411de2246be15b1e8f65f466bd75adf735a2d7ee24e08423e51d8ac6",
       "status": "translated",
       "text": "Дикий заряд"
     },
+    "group:5:598f01a81ffa28a6b1b361a8d0a7e2eb4674f9e2b561e14c1cec9a779f146116": {
+      "source_hash": "598f01a81ffa28a6b1b361a8d0a7e2eb4674f9e2b561e14c1cec9a779f146116",
+      "status": "translated",
+      "text": "Луч полярного сияния"
+    },
+    "group:5:59a8763c76879533b6684b28dc3682d8146f8c3006ed0366f65075c6bca26f16": {
+      "source_hash": "59a8763c76879533b6684b28dc3682d8146f8c3006ed0366f65075c6bca26f16",
+      "status": "translated",
+      "text": "Снежная пудра"
+    },
     "group:5:59fd6fd28abb8fae941b8c389c75f706d57f2cfce9482ccbfcf5a70a7c4afc79": {
       "source_hash": "59fd6fd28abb8fae941b8c389c75f706d57f2cfce9482ccbfcf5a70a7c4afc79",
       "status": "translated",
       "text": "Танец бабочки"
+    },
+    "group:5:5b5a726a7d34f1579befddb81c31e39e3ba53075a8e8a64f54e33488d1ad965b": {
+      "source_hash": "5b5a726a7d34f1579befddb81c31e39e3ba53075a8e8a64f54e33488d1ad965b",
+      "status": "translated",
+      "text": "Теневой коготь"
+    },
+    "group:5:5be3847129b4c08ead7b996f6ace6918340ba6fa694eebbf1ce5339f40f07f1d": {
+      "source_hash": "5be3847129b4c08ead7b996f6ace6918340ba6fa694eebbf1ce5339f40f07f1d",
+      "status": "translated",
+      "text": "Огненный клык"
     },
     "group:5:5c3069ba75cb3735d4d62b2949181bb3e0ddeadc252be8e6b7c203c8c3f6f34f": {
       "source_hash": "5c3069ba75cb3735d4d62b2949181bb3e0ddeadc252be8e6b7c203c8c3f6f34f",
@@ -10814,6 +11139,16 @@
       "source_hash": "5c825f5156f9126c2d1eb4660ca3e13bb3fef617bc2a5d63f97f8f3fde2879ea",
       "status": "translated",
       "text": "Удар топором"
+    },
+    "group:5:5c95e5814e6c3e6b4577eee399a30e081c57b3fae3a724940bad7db34998164f": {
+      "source_hash": "5c95e5814e6c3e6b4577eee399a30e081c57b3fae3a724940bad7db34998164f",
+      "status": "translated",
+      "text": "Рассеивание тумана"
+    },
+    "group:5:5d4868a5f45d899ed36b991b55906c30a90c281a1357f1fefaf81d934bd1e4b9": {
+      "source_hash": "5d4868a5f45d899ed36b991b55906c30a90c281a1357f1fefaf81d934bd1e4b9",
+      "status": "translated",
+      "text": "Семя тревоги"
     },
     "group:5:5dc8a0f68fb9bbd187f909c6e9fda878c7aa76677feb31c0136ab82890b0075c": {
       "source_hash": "5dc8a0f68fb9bbd187f909c6e9fda878c7aa76677feb31c0136ab82890b0075c",
@@ -10840,6 +11175,11 @@
       "status": "translated",
       "text": "Метеоритный натиск"
     },
+    "group:5:5f22e26360f2c91730b5301c67d32b027d27afbc6d0936684c3a71c8262f534d": {
+      "source_hash": "5f22e26360f2c91730b5301c67d32b027d27afbc6d0936684c3a71c8262f534d",
+      "status": "translated",
+      "text": "Буйство растений"
+    },
     "group:5:60a0dad92f37075011702f2ea26d75f948f9d8790a0852f13194bca6d3aa6015": {
       "source_hash": "60a0dad92f37075011702f2ea26d75f948f9d8790a0852f13194bca6d3aa6015",
       "status": "translated",
@@ -10850,15 +11190,50 @@
       "status": "translated",
       "text": "Заражение"
     },
+    "group:5:6189a8d9b26817ad59b068a243a84ef96b1a74da07e5000bd10c6a8cb5d70826": {
+      "source_hash": "6189a8d9b26817ad59b068a243a84ef96b1a74da07e5000bd10c6a8cb5d70826",
+      "status": "translated",
+      "text": "Горный шквал"
+    },
     "group:5:6295bc8123faa091b1451577a75210dbe8377be7e6a9e2e5ac245dd4ae524f1b": {
       "source_hash": "6295bc8123faa091b1451577a75210dbe8377be7e6a9e2e5ac245dd4ae524f1b",
       "status": "translated",
       "text": "Ближний бой"
     },
+    "group:5:62d78a1824a090ce43fed2cb856f6914e32a7ed30f5811e859cf2f1c1d425417": {
+      "source_hash": "62d78a1824a090ce43fed2cb856f6914e32a7ed30f5811e859cf2f1c1d425417",
+      "status": "translated",
+      "text": "Споры"
+    },
+    "group:5:63073cb6ab05bc1f6d62cc087f7fd077d03ed5f4176976457b442f99b0ae8c3e": {
+      "source_hash": "63073cb6ab05bc1f6d62cc087f7fd077d03ed5f4176976457b442f99b0ae8c3e",
+      "status": "translated",
+      "text": "Мистический огонь"
+    },
     "group:5:631cb8a984d071a33e4623c901ac4dea69a058f1892675484b74900ecf77873d": {
       "source_hash": "631cb8a984d071a33e4623c901ac4dea69a058f1892675484b74900ecf77873d",
       "status": "translated",
       "text": "Месть"
+    },
+    "group:5:667309b9c7fbc913fcef79315e53dd32f5590e9e196b4caaaebb2e8fe278eb03": {
+      "source_hash": "667309b9c7fbc913fcef79315e53dd32f5590e9e196b4caaaebb2e8fe278eb03",
+      "status": "translated",
+      "text": "Ледяной луч"
+    },
+    "group:5:687a84e6540818541dd4aaecbe686da6cbb47db3540f363aa107506176bcd874": {
+      "source_hash": "687a84e6540818541dd4aaecbe686da6cbb47db3540f363aa107506176bcd874",
+      "status": "translated",
+      "text": "Режущий ветер"
+    },
+    "group:5:6899f30182e7949def4c6ddd3397decf55b73604107573ff8dc030f2f66bf772": {
+      "source_hash": "6899f30182e7949def4c6ddd3397decf55b73604107573ff8dc030f2f66bf772",
+      "status": "translated",
+      "text": "Тысяча волн"
+    },
+    "group:5:69493e6f1a6957cad7e3ece5267a57e8a8ed035b5ea5fd7e360ce9eb2405c30b": {
+      "source_hash": "69493e6f1a6957cad7e3ece5267a57e8a8ed035b5ea5fd7e360ce9eb2405c30b",
+      "status": "translated",
+      "text": "Порча"
     },
     "group:5:6b2eb58b762485cf187f2df2d39dc7260007ee65099032b4cf34aae1c4a97de8": {
       "source_hash": "6b2eb58b762485cf187f2df2d39dc7260007ee65099032b4cf34aae1c4a97de8",
@@ -10879,6 +11254,11 @@
       "source_hash": "6c6bfe5188b6485f21d179419a48d3c9163a364a8199dbb5efcc82bc9671dd6e",
       "status": "translated",
       "text": "Заточка когтей"
+    },
+    "group:5:6dd29316d8a37b00ffb8cd5cfaed4bf8d685d99fced13ed2e07e57dc91496bdf": {
+      "source_hash": "6dd29316d8a37b00ffb8cd5cfaed4bf8d685d99fced13ed2e07e57dc91496bdf",
+      "status": "translated",
+      "text": "Палящие пески"
     },
     "group:5:6e5597953e98e07b763c9f7c837239daf41a26a239b0616631539b9a04b559ad": {
       "source_hash": "6e5597953e98e07b763c9f7c837239daf41a26a239b0616631539b9a04b559ad",
@@ -10915,6 +11295,16 @@
       "status": "translated",
       "text": "Драконий импульс"
     },
+    "group:5:723387c9b834e1fd7d5f4b5fed08136aa43c7fe3afd0d208b44e962c48e61ac7": {
+      "source_hash": "723387c9b834e1fd7d5f4b5fed08136aa43c7fe3afd0d208b44e962c48e61ac7",
+      "status": "translated",
+      "text": "Воздушный разрез"
+    },
+    "group:5:728d2c6e2c522cb58e245af77c3f00d7c078a2e3d4aaa128e8157f7ca7c2fef8": {
+      "source_hash": "728d2c6e2c522cb58e245af77c3f00d7c078a2e3d4aaa128e8157f7ca7c2fef8",
+      "status": "translated",
+      "text": "Блуждающий огонёк"
+    },
     "group:5:735400422a9fe7870f6f50a544b9ed6d8fbeb80e49803d788e09713bf4e90985": {
       "source_hash": "735400422a9fe7870f6f50a544b9ed6d8fbeb80e49803d788e09713bf4e90985",
       "status": "translated",
@@ -10930,15 +11320,40 @@
       "status": "translated",
       "text": "Электрошок"
     },
+    "group:5:75aa936af3b185893c4ef7c41b96bf802588ede6f70bb2feaa828e8a0bc6a608": {
+      "source_hash": "75aa936af3b185893c4ef7c41b96bf802588ede6f70bb2feaa828e8a0bc6a608",
+      "status": "translated",
+      "text": "Вихрь листьев"
+    },
     "group:5:75ba0966875dc5505ad8981267ceda7b44f2b228e463e64b33fa5550b094b309": {
       "source_hash": "75ba0966875dc5505ad8981267ceda7b44f2b228e463e64b33fa5550b094b309",
       "status": "translated",
       "text": "Огненный гнев"
     },
+    "group:5:75d7f16b75a6b56fce0234c7494ae25bc0575cafbee94a3ab1d6c482672ab138": {
+      "source_hash": "75d7f16b75a6b56fce0234c7494ae25bc0575cafbee94a3ab1d6c482672ab138",
+      "status": "translated",
+      "text": "Аэровзрыв"
+    },
+    "group:5:76e4d221845baf3f80e708f7311bee68291655eff1fbe18e6a688295ae33b4f5": {
+      "source_hash": "76e4d221845baf3f80e708f7311bee68291655eff1fbe18e6a688295ae33b4f5",
+      "status": "translated",
+      "text": "Травяное поле"
+    },
     "group:5:7788b1c002f624a5504f54d05160b008f3e95ea57c4b2c57dd4f6a9d8d77ed7a": {
       "source_hash": "7788b1c002f624a5504f54d05160b008f3e95ea57c4b2c57dd4f6a9d8d77ed7a",
       "status": "translated",
       "text": "Каток"
+    },
+    "group:5:77af34c088c172480aa8eae29b1cd2a5a6094481a1e9def76bb793608d4b9ea3": {
+      "source_hash": "77af34c088c172480aa8eae29b1cd2a5a6094481a1e9def76bb793608d4b9ea3",
+      "status": "translated",
+      "text": "Ледяной шар"
+    },
+    "group:5:78b60968c436b147a077509e8f8a1b0cca9d008562a66441c47906a058aeef65": {
+      "source_hash": "78b60968c436b147a077509e8f8a1b0cca9d008562a66441c47906a058aeef65",
+      "status": "translated",
+      "text": "Деревянный молот"
     },
     "group:5:78d5f185d421ea868416c7f4f5b5368f57e9969bcb9efbd5135937d1bc75bcd2": {
       "source_hash": "78d5f185d421ea868416c7f4f5b5368f57e9969bcb9efbd5135937d1bc75bcd2",
@@ -10985,6 +11400,11 @@
       "status": "translated",
       "text": "Разрыв пространства"
     },
+    "group:5:7c7cab9f90d66b25a2ea447b1734a93c438ab3d754aba9d25e4fee24c0275023": {
+      "source_hash": "7c7cab9f90d66b25a2ea447b1734a93c438ab3d754aba9d25e4fee24c0275023",
+      "status": "translated",
+      "text": "Тройной аксель"
+    },
     "group:5:7cbe5ad1b86d0e180f76e50d6d8781669043bb4d1dc2807581166ddecc922c21": {
       "source_hash": "7cbe5ad1b86d0e180f76e50d6d8781669043bb4d1dc2807581166ddecc922c21",
       "status": "translated",
@@ -10994,6 +11414,31 @@
       "source_hash": "7d7019a245e1775534d745ce3e6be582ac0370bd94465a7932710876c91bcce7",
       "status": "translated",
       "text": "Хруст"
+    },
+    "group:5:7db5a2a8a808a4ea321ee85f6a167a173f032c86c0e3fc5ef67bcb38c6dfb35e": {
+      "source_hash": "7db5a2a8a808a4ea321ee85f6a167a173f032c86c0e3fc5ef67bcb38c6dfb35e",
+      "status": "translated",
+      "text": "Сверлящий клевок"
+    },
+    "group:5:7de5a138fd9bbeda7a7b4dea75b30584e0cf3f6b3278c2e478f38e1f3fdf723b": {
+      "source_hash": "7de5a138fd9bbeda7a7b4dea75b30584e0cf3f6b3278c2e478f38e1f3fdf723b",
+      "status": "translated",
+      "text": "Синтез"
+    },
+    "group:5:7e4097c75bcfaf9146dc2a45175822ea12a32fbe1fd3360bd4d5eb4a5b22b9bb": {
+      "source_hash": "7e4097c75bcfaf9146dc2a45175822ea12a32fbe1fd3360bd4d5eb4a5b22b9bb",
+      "status": "translated",
+      "text": "Грязевая бомба"
+    },
+    "group:5:7e480aa68d3c4798fc031df91c6d08a4db9d423e595985a1458a62e56059b039": {
+      "source_hash": "7e480aa68d3c4798fc031df91c6d08a4db9d423e595985a1458a62e56059b039",
+      "status": "translated",
+      "text": "Огненный вихрь"
+    },
+    "group:5:7e5bc313157586f1095f933ab8b926968d75e0680df1a60292db1ef3f3d5c89d": {
+      "source_hash": "7e5bc313157586f1095f933ab8b926968d75e0680df1a60292db1ef3f3d5c89d",
+      "status": "translated",
+      "text": "Укрепление песком"
     },
     "group:5:7ed8b67072f8600b51a2127d47cbe21876ca1f210dbdf6e3bedf9b860f9f7d56": {
       "source_hash": "7ed8b67072f8600b51a2127d47cbe21876ca1f210dbdf6e3bedf9b860f9f7d56",
@@ -11010,6 +11455,11 @@
       "status": "translated",
       "text": "Вакуумная волна"
     },
+    "group:5:7f65878d43af16310996ef79311257baa270193adc507db7bb98fcf5cb50f671": {
+      "source_hash": "7f65878d43af16310996ef79311257baa270193adc507db7bb98fcf5cb50f671",
+      "status": "translated",
+      "text": "Землетрясение"
+    },
     "group:5:7fb29c29db16522fc9b8c935e8d1535e1c76d4fd14278b431281956bdf5cad76": {
       "source_hash": "7fb29c29db16522fc9b8c935e8d1535e1c76d4fd14278b431281956bdf5cad76",
       "status": "translated",
@@ -11019,6 +11469,11 @@
       "source_hash": "7fee49df06f9b47cf153fcc083101d573ef1198fde89347731931190227ed669",
       "status": "translated",
       "text": "Переворот"
+    },
+    "group:5:8012ad4927d027a58f5a418acd4a9cb7ae2a99bbdbbcda56ff0ae8b5a0e60152": {
+      "source_hash": "8012ad4927d027a58f5a418acd4a9cb7ae2a99bbdbbcda56ff0ae8b5a0e60152",
+      "status": "translated",
+      "text": "Ледяной ветер"
     },
     "group:5:8034aeaf98dda5bd7ac16e54a95f306ea90e9ae0b70101917a189877fab96f47": {
       "source_hash": "8034aeaf98dda5bd7ac16e54a95f306ea90e9ae0b70101917a189877fab96f47",
@@ -11045,15 +11500,45 @@
       "status": "translated",
       "text": "Ночной разрез"
     },
+    "group:5:85781d58099fa4638e09f95caf17d638fc57a65a3000a20c34284f45c2dd6935": {
+      "source_hash": "85781d58099fa4638e09f95caf17d638fc57a65a3000a20c34284f45c2dd6935",
+      "status": "translated",
+      "text": "Огненный рывок"
+    },
     "group:5:859781827f0cc86d7a55eb3b59cec9eef899fe3bcd41f2393aedb48bc17dfcec": {
       "source_hash": "859781827f0cc86d7a55eb3b59cec9eef899fe3bcd41f2393aedb48bc17dfcec",
       "status": "translated",
       "text": "Психоволна"
     },
+    "group:5:85b1f97ef8c7ebd5d0d011ba37b85dcd233ba6971c45a91a67d6ab47c515e54c": {
+      "source_hash": "85b1f97ef8c7ebd5d0d011ba37b85dcd233ba6971c45a91a67d6ab47c515e54c",
+      "status": "translated",
+      "text": "Острый экстракт"
+    },
+    "group:5:85eba7929123bc17de61bb882624da0a009b7655bc09c0a2603def84b3d032b4": {
+      "source_hash": "85eba7929123bc17de61bb882624da0a009b7655bc09c0a2603def84b3d032b4",
+      "status": "translated",
+      "text": "Топающий гнев"
+    },
     "group:5:86383fd4a42e14cef76cc3365445c11c673ba81085d500bb3f49b1a229c6822e": {
       "source_hash": "86383fd4a42e14cef76cc3365445c11c673ba81085d500bb3f49b1a229c6822e",
       "status": "translated",
       "text": "Обманный удар"
+    },
+    "group:5:864e8d565eac5de10aced470ce96018502bebf4262bbb9eb7e3eca8c0e045d10": {
+      "source_hash": "864e8d565eac5de10aced470ce96018502bebf4262bbb9eb7e3eca8c0e045d10",
+      "status": "translated",
+      "text": "Кошмар"
+    },
+    "group:5:869b92f150a43beb1b22cc2b6d0f74e5fe91ea223c08788fd24b9c281833b356": {
+      "source_hash": "869b92f150a43beb1b22cc2b6d0f74e5fe91ea223c08788fd24b9c281833b356",
+      "status": "translated",
+      "text": "Хлопковый щит"
+    },
+    "group:5:86a90834e01c8c21c146a774b2f4a6303c9b2fa7a9699b09a16433a25f3da3c8": {
+      "source_hash": "86a90834e01c8c21c146a774b2f4a6303c9b2fa7a9699b09a16433a25f3da3c8",
+      "status": "translated",
+      "text": "Оковы духа"
     },
     "group:5:86b80e5507a9934669f6723ef29c3dfaa2f49694ab82ab2390a97c33a49a8444": {
       "source_hash": "86b80e5507a9934669f6723ef29c3dfaa2f49694ab82ab2390a97c33a49a8444",
@@ -11069,6 +11554,11 @@
       "source_hash": "87574abc47e8df9f8699f5cd2885fd70a90da789eb8912a2985009440de9d1bb",
       "status": "translated",
       "text": "Тройной удар ногой"
+    },
+    "group:5:88b3d8eed54f6ff0f810aacca7226460fdb72ab34c99e5c4d002192a463a2e72": {
+      "source_hash": "88b3d8eed54f6ff0f810aacca7226460fdb72ab34c99e5c4d002192a463a2e72",
+      "status": "translated",
+      "text": "Проклятие"
     },
     "group:5:8913bfd736181dd03c090ded970893c5e79bbcdd7d2d0c53582914fd3492ca5d": {
       "source_hash": "8913bfd736181dd03c090ded970893c5e79bbcdd7d2d0c53582914fd3492ca5d",
@@ -11095,25 +11585,55 @@
       "status": "translated",
       "text": "Сладкий поцелуй"
     },
+    "group:5:8b2fa4f92d28cafff90ac52895254b79793f3e933437fdfe3532d8d56ac1f3b9": {
+      "source_hash": "8b2fa4f92d28cafff90ac52895254b79793f3e933437fdfe3532d8d56ac1f3b9",
+      "status": "translated",
+      "text": "Ледяной ожог"
+    },
     "group:5:8b69af1a6c2413ff6b8b643c65c656e4309af4b5101e68633691dda256037ff4": {
       "source_hash": "8b69af1a6c2413ff6b8b643c65c656e4309af4b5101e68633691dda256037ff4",
       "status": "translated",
       "text": "Залп чешуёй"
+    },
+    "group:5:8c6a7cfd714bf1fb82fda2dce41a4aa3fd240342967aa2e15cc9ebd04e3e15ec": {
+      "source_hash": "8c6a7cfd714bf1fb82fda2dce41a4aa3fd240342967aa2e15cc9ebd04e3e15ec",
+      "status": "translated",
+      "text": "Вспышка гнева"
     },
     "group:5:8cabc8c114b9aa48271c3ebbd7cd433449335bd1f370499548a8716e56014b78": {
       "source_hash": "8cabc8c114b9aa48271c3ebbd7cd433449335bd1f370499548a8716e56014b78",
       "status": "translated",
       "text": "Погибель"
     },
+    "group:5:8cb23b14b50c1ec59194c6dad31b586397d074f5ecbd94eb66dab68964d1e985": {
+      "source_hash": "8cb23b14b50c1ec59194c6dad31b586397d074f5ecbd94eb66dab68964d1e985",
+      "status": "translated",
+      "text": "Лизок"
+    },
     "group:5:8d11f7f3b359a9a01cfc1d1ac4abf016895ef363dd8d2b4fa2e25f7ff2b8f1e4": {
       "source_hash": "8d11f7f3b359a9a01cfc1d1ac4abf016895ef363dd8d2b4fa2e25f7ff2b8f1e4",
       "status": "translated",
       "text": "Захват"
     },
+    "group:5:8d18b8c122d3964a3225c89da1cf015284045a78b51c5d7727ff2d8006db1f64": {
+      "source_hash": "8d18b8c122d3964a3225c89da1cf015284045a78b51c5d7727ff2d8006db1f64",
+      "status": "translated",
+      "text": "Танец перьев"
+    },
     "group:5:8d99ac30a8cd0bb7b31ab6fc2b9db8afa5f8ceb940fef4d6ddf203774d1ce40c": {
       "source_hash": "8d99ac30a8cd0bb7b31ab6fc2b9db8afa5f8ceb940fef4d6ddf203774d1ce40c",
       "status": "translated",
       "text": "Жестокий взмах"
+    },
+    "group:5:8e33279bdb3eca490efa4b33897039df48d7121cf1aec7a922f619dd035a08b2": {
+      "source_hash": "8e33279bdb3eca490efa4b33897039df48d7121cf1aec7a922f619dd035a08b2",
+      "status": "translated",
+      "text": "Ураган"
+    },
+    "group:5:90131527b8a9d416967845b7f5d509684b21b4c4fb1c4806df6c45328b55ae19": {
+      "source_hash": "90131527b8a9d416967845b7f5d509684b21b4c4fb1c4806df6c45328b55ae19",
+      "status": "translated",
+      "text": "Вспашка"
     },
     "group:5:906d49d3577bef3c8fe005b9049d6829e3ff471d2791fadf6723bf5b980758e9": {
       "source_hash": "906d49d3577bef3c8fe005b9049d6829e3ff471d2791fadf6723bf5b980758e9",
@@ -11125,10 +11645,40 @@
       "status": "translated",
       "text": "Осьминожий захват"
     },
+    "group:5:938925a3f0330bb8511163884113777933b306029d1c0b1b4ce8810948a4b107": {
+      "source_hash": "938925a3f0330bb8511163884113777933b306029d1c0b1b4ce8810948a4b107",
+      "status": "translated",
+      "text": "Огненный кулак"
+    },
+    "group:5:93ccf4a04222adbd61db565ce07b24bcbe42a6cf03edc5ff3ab1d63feb45bad5": {
+      "source_hash": "93ccf4a04222adbd61db565ce07b24bcbe42a6cf03edc5ff3ab1d63feb45bad5",
+      "status": "translated",
+      "text": "Лавина"
+    },
+    "group:5:93f52fd9b6f91234b0238835526f961940130eec7b37fa0fd8fcb92e47fa06df": {
+      "source_hash": "93f52fd9b6f91234b0238835526f961940130eec7b37fa0fd8fcb92e47fa06df",
+      "status": "translated",
+      "text": "Всплеск пламени"
+    },
+    "group:5:943a063656a5ab85eae9088e94ff3582bf8b309a93530f5cd56d4995d7fa1737": {
+      "source_hash": "943a063656a5ab85eae9088e94ff3582bf8b309a93530f5cd56d4995d7fa1737",
+      "status": "translated",
+      "text": "Листва"
+    },
     "group:5:94a94e89f2caf11749b863781798f4d1353ba8ae0e88fac9b076d778ca5ea415": {
       "source_hash": "94a94e89f2caf11749b863781798f4d1353ba8ae0e88fac9b076d778ca5ea415",
       "status": "translated",
       "text": "Колючий разряд"
+    },
+    "group:5:94b748109638be2d5b64f7e046d4cd1f4d53729b29a3908b4171ec9de8048384": {
+      "source_hash": "94b748109638be2d5b64f7e046d4cd1f4d53729b29a3908b4171ec9de8048384",
+      "status": "translated",
+      "text": "Шипы"
+    },
+    "group:5:94bec3194d75a60ab93110618a1ee684761b62df5f2835a627fcfc21ec776fe2": {
+      "source_hash": "94bec3194d75a60ab93110618a1ee684761b62df5f2835a627fcfc21ec776fe2",
+      "status": "translated",
+      "text": "Проклятие леса"
     },
     "group:5:94ccbea7c427617fbbb1f30a9f03cce8274f3d77f55efdfa67a22b1bdf9b649b": {
       "source_hash": "94ccbea7c427617fbbb1f30a9f03cce8274f3d77f55efdfa67a22b1bdf9b649b",
@@ -11145,6 +11695,16 @@
       "status": "translated",
       "text": "Электрошар"
     },
+    "group:5:962c9c1debad8c299dbf5adcff0b3e797f45c409c347f9e1ce5b56319e828262": {
+      "source_hash": "962c9c1debad8c299dbf5adcff0b3e797f45c409c347f9e1ce5b56319e828262",
+      "status": "translated",
+      "text": "Семена-пули"
+    },
+    "group:5:9655c57e80c0bcabcc480d04cf97dd3683414b6c303deb2e9d15fc5dcafea88f": {
+      "source_hash": "9655c57e80c0bcabcc480d04cf97dd3683414b6c303deb2e9d15fc5dcafea88f",
+      "status": "translated",
+      "text": "Ароматерапия"
+    },
     "group:5:96bd41f856a9dd7eb05f65ba5849bb89c894785c5c0daaf7acb09871cd99cb9f": {
       "source_hash": "96bd41f856a9dd7eb05f65ba5849bb89c894785c5c0daaf7acb09871cd99cb9f",
       "status": "translated",
@@ -11154,6 +11714,11 @@
       "source_hash": "96fc8ec9d0c370a7582d90167a3100fc67da335c70649e0bc2384b29c7a4175e",
       "status": "translated",
       "text": "Разрушение кирпичей"
+    },
+    "group:5:97037cfd871a2ea2063b317d0b8eb748e440df43349f5459b41a70c5ce09d3a8": {
+      "source_hash": "97037cfd871a2ea2063b317d0b8eb748e440df43349f5459b41a70c5ce09d3a8",
+      "status": "translated",
+      "text": "Магнитуда"
     },
     "group:5:978715c58123fcc7e006fa6bfe9c850a4cf5fcc4ee0c4d8c00c95925d74c01c0": {
       "source_hash": "978715c58123fcc7e006fa6bfe9c850a4cf5fcc4ee0c4d8c00c95925d74c01c0",
@@ -11165,6 +11730,11 @@
       "status": "translated",
       "text": "Порошок ярости"
     },
+    "group:5:9983022089fb0502cb87439c6984651df085c7882294ece7c123fa0d6d618124": {
+      "source_hash": "9983022089fb0502cb87439c6984651df085c7882294ece7c123fa0d6d618124",
+      "status": "translated",
+      "text": "Грязевые игры"
+    },
     "group:5:99976f3a961876f5e5a45fa0ee899279cd12982297953e039f55ce0905267fe2": {
       "source_hash": "99976f3a961876f5e5a45fa0ee899279cd12982297953e039f55ce0905267fe2",
       "status": "translated",
@@ -11175,10 +11745,20 @@
       "status": "translated",
       "text": "Мегарог"
     },
+    "group:5:9a8c47e5a38ead5f0161e829eb9600527bc3cb70839bb076d5eb6a331eeb7cd7": {
+      "source_hash": "9a8c47e5a38ead5f0161e829eb9600527bc3cb70839bb076d5eb6a331eeb7cd7",
+      "status": "translated",
+      "text": "Попутный ветер"
+    },
     "group:5:9c0dd0095131f98bd75dc5fd82129d8b6a0bb33e36300e29e6f3172ffff22061": {
       "source_hash": "9c0dd0095131f98bd75dc5fd82129d8b6a0bb33e36300e29e6f3172ffff22061",
       "status": "translated",
       "text": "Толчок"
+    },
+    "group:5:9cea1c4bf63e856fb83426b7eac115065f47a1602d34878c99a83103cefbcbc7": {
+      "source_hash": "9cea1c4bf63e856fb83426b7eac115065f47a1602d34878c99a83103cefbcbc7",
+      "status": "translated",
+      "text": "Танец лепестков"
     },
     "group:5:9eb17d8828b4d30a9bed389fb09ac54d2ba1dfee62867e0de30fc80facc74cbc": {
       "source_hash": "9eb17d8828b4d30a9bed389fb09ac54d2ba1dfee62867e0de30fc80facc74cbc",
@@ -11190,6 +11770,11 @@
       "status": "translated",
       "text": "Удар ногой в прыжке"
     },
+    "group:5:a0fe3dabcf459619978c22bd73d7cb7ee72ddd460ff405d6f45ea3cd5636b35c": {
+      "source_hash": "a0fe3dabcf459619978c22bd73d7cb7ee72ddd460ff405d6f45ea3cd5636b35c",
+      "status": "translated",
+      "text": "Горькая злоба"
+    },
     "group:5:a1478e615ad7d4a0728ff69ea046e044ce200f2477eb863a6c36e86f2dbc58bf": {
       "source_hash": "a1478e615ad7d4a0728ff69ea046e044ce200f2477eb863a6c36e86f2dbc58bf",
       "status": "translated",
@@ -11200,10 +11785,25 @@
       "status": "translated",
       "text": "Звон чешуи"
     },
+    "group:5:a1ce4c0132ce3d6887a2d42498228e11fca0142074f90821dd0ec40287e1b194": {
+      "source_hash": "a1ce4c0132ce3d6887a2d42498228e11fca0142074f90821dd0ec40287e1b194",
+      "status": "translated",
+      "text": "Магический лист"
+    },
+    "group:5:a1d61aa2c9a0ef2851e9f03637448bd46e8a1f2252c3a81e603aee855c0288f0": {
+      "source_hash": "a1d61aa2c9a0ef2851e9f03637448bd46e8a1f2252c3a81e603aee855c0288f0",
+      "status": "translated",
+      "text": "Травяной свист"
+    },
     "group:5:a22226495956236014e3331c1b8cc4d532f6748e088bc9f0b66250fd23f2b1ab": {
       "source_hash": "a22226495956236014e3331c1b8cc4d532f6748e088bc9f0b66250fd23f2b1ab",
       "status": "translated",
       "text": "Выстрел нитью"
+    },
+    "group:5:a24063b52964901397563877a1cec3c2b9342acbdc9086525b8ad263ae0d1bcb": {
+      "source_hash": "a24063b52964901397563877a1cec3c2b9342acbdc9086525b8ad263ae0d1bcb",
+      "status": "translated",
+      "text": "Ледяной кулак"
     },
     "group:5:a2750b71f7443db852eaab3f301e2200ec14c97515edd33eb515ca10ecf9e1d7": {
       "source_hash": "a2750b71f7443db852eaab3f301e2200ec14c97515edd33eb515ca10ecf9e1d7",
@@ -11220,10 +11820,30 @@
       "status": "translated",
       "text": "Туманный взрыв"
     },
+    "group:5:a31dab5fdceb489880a449cf1058f10f3febb97ddeac45055843b6bcbb7d87ff": {
+      "source_hash": "a31dab5fdceb489880a449cf1058f10f3febb97ddeac45055843b6bcbb7d87ff",
+      "status": "translated",
+      "text": "Выстрел грязью"
+    },
+    "group:5:a408d0edbecd64b9542f50c1dbb3e15a2c43f954ed2faa8f3721cf1f987a7b6a": {
+      "source_hash": "a408d0edbecd64b9542f50c1dbb3e15a2c43f954ed2faa8f3721cf1f987a7b6a",
+      "status": "translated",
+      "text": "Удар крылом"
+    },
+    "group:5:a54e7b298a69aa29e20146c5e0d29c32d65ba8a28c97f079cf134188c8c574b8": {
+      "source_hash": "a54e7b298a69aa29e20146c5e0d29c32d65ba8a28c97f079cf134188c8c574b8",
+      "status": "translated",
+      "text": "Злопамятство"
+    },
     "group:5:a6583674d3ec803684fd5efa7d04d60f9d98850ce788fd82daec6c1a2d52a616": {
       "source_hash": "a6583674d3ec803684fd5efa7d04d60f9d98850ce788fd82daec6c1a2d52a616",
       "status": "translated",
       "text": "Молния"
+    },
+    "group:5:a6e15d1f501b3ec51b587f83f4b5c5bc42d9e33a93275bc7ec275c9f53083f25": {
+      "source_hash": "a6e15d1f501b3ec51b587f83f4b5c5bc42d9e33a93275bc7ec275c9f53083f25",
+      "status": "translated",
+      "text": "Костяная дубинка"
     },
     "group:5:a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33": {
       "source_hash": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33",
@@ -11235,6 +11855,11 @@
       "status": "translated",
       "text": "Испепеляющий взрыв"
     },
+    "group:5:a7c98c5088a96971095f888f3d2a3cd7c5f6091d13967114bbce089c9191c3d4": {
+      "source_hash": "a7c98c5088a96971095f888f3d2a3cd7c5f6091d13967114bbce089c9191c3d4",
+      "status": "translated",
+      "text": "Пылающий заслон"
+    },
     "group:5:a7f749eeecf09ff446ec8bd25c0edccd91e9a5035b9e33f581a4c3a313db3084": {
       "source_hash": "a7f749eeecf09ff446ec8bd25c0edccd91e9a5035b9e33f581a4c3a313db3084",
       "status": "translated",
@@ -11244,6 +11869,11 @@
       "source_hash": "a85274b96a9e2bf9d3882484c8133397a115e064919c5d2700c659c69c94bdeb",
       "status": "translated",
       "text": "Нарастающее напряжение"
+    },
+    "group:5:a915beef664172ccc797fc964d894b0ae20b4031484bc5e83a342fc02c0173cd": {
+      "source_hash": "a915beef664172ccc797fc964d894b0ae20b4031484bc5e83a342fc02c0173cd",
+      "status": "translated",
+      "text": "Песчаная могила"
     },
     "group:5:a993dee9509eaaf0b416688cf78392bd20cfc9852ab5e8dd831be832effbad68": {
       "source_hash": "a993dee9509eaaf0b416688cf78392bd20cfc9852ab5e8dd831be832effbad68",
@@ -11275,10 +11905,25 @@
       "status": "translated",
       "text": "Украшение"
     },
+    "group:5:ac9cfd1c485bc6a3ed0ec2fb265cc54d6020df8e69395cff62ddb7722e194583": {
+      "source_hash": "ac9cfd1c485bc6a3ed0ec2fb265cc54d6020df8e69395cff62ddb7722e194583",
+      "status": "translated",
+      "text": "Костемеранг"
+    },
     "group:5:acdf6f5695d383252a6d059b888c5bd79ef37aa98075741f943f9ae76da2edda": {
       "source_hash": "acdf6f5695d383252a6d059b888c5bd79ef37aa98075741f943f9ae76da2edda",
       "status": "translated",
       "text": "Вольтовый таран"
+    },
+    "group:5:adec53c979b5ea97701d63310fe9b9f921f524eac506670a211e8f3d68519838": {
+      "source_hash": "adec53c979b5ea97701d63310fe9b9f921f524eac506670a211e8f3d68519838",
+      "status": "translated",
+      "text": "Передышка"
+    },
+    "group:5:ae0d677a8a1ddb9b07805bb9f68acb5064765435b9a1c27bc400e05c9ec56fef": {
+      "source_hash": "ae0d677a8a1ddb9b07805bb9f68acb5064765435b9a1c27bc400e05c9ec56fef",
+      "status": "translated",
+      "text": "Тысяча стрел"
     },
     "group:5:aea38384dcc0484c2d0c22b0c45b08d79d35b1a5f8e04346f56eb32411b62e2b": {
       "source_hash": "aea38384dcc0484c2d0c22b0c45b08d79d35b1a5f8e04346f56eb32411b62e2b",
@@ -11290,10 +11935,25 @@
       "status": "translated",
       "text": "Хитрый щит"
     },
+    "group:5:af99b717d3697dda41dca27468e08d319d674a088c3b8425f632d050502a9d99": {
+      "source_hash": "af99b717d3697dda41dca27468e08d319d674a088c3b8425f632d050502a9d99",
+      "status": "translated",
+      "text": "Ледяной разряд"
+    },
     "group:5:b00bb3dc92aaa501022e3af8ddaf12780a3d1355117abd11fdc07db54d753b30": {
       "source_hash": "b00bb3dc92aaa501022e3af8ddaf12780a3d1355117abd11fdc07db54d753b30",
       "status": "translated",
       "text": "Перехват"
+    },
+    "group:5:b23980b17e03aaa52e9253bcf378c2134c1e14f71845e7a472f39c9f24dabb47": {
+      "source_hash": "b23980b17e03aaa52e9253bcf378c2134c1e14f71845e7a472f39c9f24dabb47",
+      "status": "translated",
+      "text": "Ночная тень"
+    },
+    "group:5:b38f10ac6bd8e921b0a55af354c3b0a6165cb02c4f32b7073e49dc6be8c7f5e3": {
+      "source_hash": "b38f10ac6bd8e921b0a55af354c3b0a6165cb02c4f32b7073e49dc6be8c7f5e3",
+      "status": "translated",
+      "text": "Тропический удар ногой"
     },
     "group:5:b3eebd93836cf7b82c5fa2fc7f447ec466416c3035c69612c19bfd08a2428f52": {
       "source_hash": "b3eebd93836cf7b82c5fa2fc7f447ec466416c3035c69612c19bfd08a2428f52",
@@ -11309,6 +11969,11 @@
       "source_hash": "b987bff6507ea42652ef79de2101cc784f5e37da7383925d93277fee4017fd1b",
       "status": "translated",
       "text": "Удар"
+    },
+    "group:5:b9eab7d401c0bca4f3675568b332bdac62c6e9d9be762f35e58381e71bbb3562": {
+      "source_hash": "b9eab7d401c0bca4f3675568b332bdac62c6e9d9be762f35e58381e71bbb3562",
+      "status": "translated",
+      "text": "Ледяное копьё"
     },
     "group:5:bb7325abb4cab0a16b54872d5cc8c4103244ed9b0b5362b52fd4ad0e333c09a1": {
       "source_hash": "bb7325abb4cab0a16b54872d5cc8c4103244ed9b0b5362b52fd4ad0e333c09a1",
@@ -11340,6 +12005,26 @@
       "status": "translated",
       "text": "Высокий удар ногой в прыжке"
     },
+    "group:5:bd02fd88e2240aa83f42021574ee0adca5fe3dda144240c00a1627459a3ad3f4": {
+      "source_hash": "bd02fd88e2240aa83f42021574ee0adca5fe3dda144240c00a1627459a3ad3f4",
+      "status": "translated",
+      "text": "Морозное дыхание"
+    },
+    "group:5:bd785000f8420f1240b55df898d125b60048cc95d1831aee6f558da61b7c6931": {
+      "source_hash": "bd785000f8420f1240b55df898d125b60048cc95d1831aee6f558da61b7c6931",
+      "status": "translated",
+      "text": "Небесный сброс"
+    },
+    "group:5:bdb4d9620e09c7b2373d7e0432ec3413962ea1bae085b18d7c1320c4372cdb10": {
+      "source_hash": "bdb4d9620e09c7b2373d7e0432ec3413962ea1bae085b18d7c1320c4372cdb10",
+      "status": "translated",
+      "text": "Листовой клинок"
+    },
+    "group:5:bdd1ee7c782f4df9ec91b70baf8473a9e270287668e554753bd49c4d4cf29172": {
+      "source_hash": "bdd1ee7c782f4df9ec91b70baf8473a9e270287668e554753bd49c4d4cf29172",
+      "status": "translated",
+      "text": "Капкан"
+    },
     "group:5:be40033e1b24bf6f863305f0d864fc20fb98c36f72ae977c1ab666d0bb5b706b": {
       "source_hash": "be40033e1b24bf6f863305f0d864fc20fb98c36f72ae977c1ab666d0bb5b706b",
       "status": "translated",
@@ -11370,10 +12055,20 @@
       "status": "translated",
       "text": "Серебряный ветер"
     },
+    "group:5:c2ad938ce28b2ec8e6f89fef8767150516d290019541fde8ed5c1f003bf2a0da": {
+      "source_hash": "c2ad938ce28b2ec8e6f89fef8767150516d290019541fde8ed5c1f003bf2a0da",
+      "status": "translated",
+      "text": "Солнечный луч"
+    },
     "group:5:c2efc3ba0382b290704a66e6d4fd06ca827a47e89b6b1766b0bf15a4f892b38d": {
       "source_hash": "c2efc3ba0382b290704a66e6d4fd06ca827a47e89b6b1766b0bf15a4f892b38d",
       "status": "translated",
       "text": "Двойной удар"
+    },
+    "group:5:c323ec49b4e12cdf7af6c1c307675f14b5ed5c2a461feadf22b14ca4c035af08": {
+      "source_hash": "c323ec49b4e12cdf7af6c1c307675f14b5ed5c2a461feadf22b14ca4c035af08",
+      "status": "translated",
+      "text": "Взрывной клюв"
     },
     "group:5:c4c17d0336c9477668ac1e51ad7e67adf7148ddd92174c8ae0504874b75d39a4": {
       "source_hash": "c4c17d0336c9477668ac1e51ad7e67adf7148ddd92174c8ae0504874b75d39a4",
@@ -11389,6 +12084,16 @@
       "source_hash": "c4fdf6b89bdcabbcb692f511afd5ffa4d10fdc19d3374e5b84b8cb5ac75306d8",
       "status": "translated",
       "text": "Кислота"
+    },
+    "group:5:c5845d5834c55b6f0247bdfb1fcc205eeb8cb156bc09cec39ebc808e488b435b": {
+      "source_hash": "c5845d5834c55b6f0247bdfb1fcc205eeb8cb156bc09cec39ebc808e488b435b",
+      "status": "translated",
+      "text": "Оледенение"
+    },
+    "group:5:c5aae236db303ea10664505992915cd6f0e2e0409f0cffda666ef305b00e5f59": {
+      "source_hash": "c5aae236db303ea10664505992915cd6f0e2e0409f0cffda666ef305b00e5f59",
+      "status": "translated",
+      "text": "Скольжение по траве"
     },
     "group:5:c5b44f89692011d3f78eae8e3ee148afbc68019535b9b1cd482ef46655f25743": {
       "source_hash": "c5b44f89692011d3f78eae8e3ee148afbc68019535b9b1cd482ef46655f25743",
@@ -11420,6 +12125,16 @@
       "status": "translated",
       "text": "Шустрый удар"
     },
+    "group:5:ca08df290bd8497fb9af254998f5f3f46036a157b67efe3e3a5a9c2d0517e309": {
+      "source_hash": "ca08df290bd8497fb9af254998f5f3f46036a157b67efe3e3a5a9c2d0517e309",
+      "status": "translated",
+      "text": "Попался на маття"
+    },
+    "group:5:ca96233a4c2788315bd31e98e9f46d4454581e01676288b31ad7daae670710ed": {
+      "source_hash": "ca96233a4c2788315bd31e98e9f46d4454581e01676288b31ad7daae670710ed",
+      "status": "translated",
+      "text": "Сладость или гадость"
+    },
     "group:5:cb1655db847dad4c82840dd4673a6af736cc3cc437db70c23f357ac82b47cc43": {
       "source_hash": "cb1655db847dad4c82840dd4673a6af736cc3cc437db70c23f357ac82b47cc43",
       "status": "translated",
@@ -11430,10 +12145,25 @@
       "status": "translated",
       "text": "Очарование"
     },
+    "group:5:cbafb8479a6ebf25afae4d6f45f59ee5182ce79423ee297b839c3fb9c7a86ff6": {
+      "source_hash": "cbafb8479a6ebf25afae4d6f45f59ee5182ce79423ee297b839c3fb9c7a86ff6",
+      "status": "translated",
+      "text": "Вспышка семян"
+    },
     "group:5:ccf9ce44dd884f2d27059592dbac091e5025caa8b6c5ba6085897dbf9e9cd7f0": {
       "source_hash": "ccf9ce44dd884f2d27059592dbac091e5025caa8b6c5ba6085897dbf9e9cd7f0",
       "status": "translated",
       "text": "Драконьи дротики"
+    },
+    "group:5:cd40b2b0a0f065b592cea03e8b1ab202388b0281310059c24e550e6c0ae3872a": {
+      "source_hash": "cd40b2b0a0f065b592cea03e8b1ab202388b0281310059c24e550e6c0ae3872a",
+      "status": "translated",
+      "text": "Зловещий ветер"
+    },
+    "group:5:cda4589f51b52780272f5a9b1db1a1de9e9e57e13ffaa05ab668af2de34c1de9": {
+      "source_hash": "cda4589f51b52780272f5a9b1db1a1de9e9e57e13ffaa05ab668af2de34c1de9",
+      "status": "translated",
+      "text": "Испепеление"
     },
     "group:5:cdfb8926317d378376a1cfaa3d76345bf521110dab791af8c9f586102113bd47": {
       "source_hash": "cdfb8926317d378376a1cfaa3d76345bf521110dab791af8c9f586102113bd47",
@@ -11460,10 +12190,20 @@
       "status": "translated",
       "text": "Шлейф лавы"
     },
+    "group:5:d160cd9b4b40f14e11169472221432930a0133880eb05523e899fa19c224f37a": {
+      "source_hash": "d160cd9b4b40f14e11169472221432930a0133880eb05523e899fa19c224f37a",
+      "status": "translated",
+      "text": "Завеса сияния"
+    },
     "group:5:d1966970e3e95cc4fae4e9effd418a7d0527d82c1beb1cba7c0ec455fb7d59f0": {
       "source_hash": "d1966970e3e95cc4fae4e9effd418a7d0527d82c1beb1cba7c0ec455fb7d59f0",
       "status": "translated",
       "text": "Коварный замысел"
+    },
+    "group:5:d1987cd9ad43accf14514d58ed62708adb46a493b3f1b694574e7de0cad06ad5": {
+      "source_hash": "d1987cd9ad43accf14514d58ed62708adb46a493b3f1b694574e7de0cad06ad5",
+      "status": "translated",
+      "text": "Щебет"
     },
     "group:5:d2151ac87a234842043796654cb2449ead68a8d2d33c2fad1705e4c97a1e05db": {
       "source_hash": "d2151ac87a234842043796654cb2449ead68a8d2d33c2fad1705e4c97a1e05db",
@@ -11495,6 +12235,11 @@
       "status": "translated",
       "text": "Приказ лечиться"
     },
+    "group:5:d71e5ddf60fb2085760ecf33c472b4285125ea8ce8e8d5f6e6f83b16a6eab517": {
+      "source_hash": "d71e5ddf60fb2085760ecf33c472b4285125ea8ce8e8d5f6e6f83b16a6eab517",
+      "status": "translated",
+      "text": "Шквальный шторм"
+    },
     "group:5:d774340896009bfaa71a25b13f537c4330694ae69fafadc2b6c055fbb08b1eba": {
       "source_hash": "d774340896009bfaa71a25b13f537c4330694ae69fafadc2b6c055fbb08b1eba",
       "status": "translated",
@@ -11504,6 +12249,11 @@
       "source_hash": "d7fa170b8bba9beffddd2e1304198c2863e7a1282784aa7f75025184ecd2f00e",
       "status": "translated",
       "text": "Шёлковая ловушка"
+    },
+    "group:5:d85d2ffd0f01017b0de03749868d2e0d0a251792b8e920c69368c97d2cf3d7df": {
+      "source_hash": "d85d2ffd0f01017b0de03749868d2e0d0a251792b8e920c69368c97d2cf3d7df",
+      "status": "translated",
+      "text": "Травяной узел"
     },
     "group:5:d9e0e15d62e89b5c38ad4e44e675ceff944acee36b999f7bef499683cc5d1339": {
       "source_hash": "d9e0e15d62e89b5c38ad4e44e675ceff944acee36b999f7bef499683cc5d1339",
@@ -11535,6 +12285,11 @@
       "status": "translated",
       "text": "Паутина"
     },
+    "group:5:dbcea9f40e68f020ade111a30c24c0661281fb006413f98a36faae2343a6d2df": {
+      "source_hash": "dbcea9f40e68f020ade111a30c24c0661281fb006413f98a36faae2343a6d2df",
+      "status": "translated",
+      "text": "Высасывающий рог"
+    },
     "group:5:dbdd74cd53ec94942e3d8c14493c155bdc59f5989660364c523387e57f3abdbf": {
       "source_hash": "dbdd74cd53ec94942e3d8c14493c155bdc59f5989660364c523387e57f3abdbf",
       "status": "translated",
@@ -11545,6 +12300,16 @@
       "status": "translated",
       "text": "Грозовой таран"
     },
+    "group:5:dd9bf1772479266ea1de1f41c59a059e81edad1c58fe7e968370925c515e0665": {
+      "source_hash": "dd9bf1772479266ea1de1f41c59a059e81edad1c58fe7e968370925c515e0665",
+      "status": "translated",
+      "text": "Факельная песня"
+    },
+    "group:5:ddad6eabae409095d2ed8f33769165f413ceab38b8d4d3bef109b8dc415785b9": {
+      "source_hash": "ddad6eabae409095d2ed8f33769165f413ceab38b8d4d3bef109b8dc415785b9",
+      "status": "translated",
+      "text": "Метель лепестков"
+    },
     "group:5:debb0b1b8f38af9cc24bd716b46de16bb10ef8b07d196b28c894e0f5327ed986": {
       "source_hash": "debb0b1b8f38af9cc24bd716b46de16bb10ef8b07d196b28c894e0f5327ed986",
       "status": "translated",
@@ -11554,6 +12319,16 @@
       "source_hash": "defa6dd1729947f6d9e0cea0edea319d5a4b4591aace0fd69f4b4b06068f273a",
       "status": "translated",
       "text": "Рычание"
+    },
+    "group:5:df37fc838bb93c5d03c1a69b98b8530eacd20be7c145104850c8950efb7a763d": {
+      "source_hash": "df37fc838bb93c5d03c1a69b98b8530eacd20be7c145104850c8950efb7a763d",
+      "status": "translated",
+      "text": "Тычок веткой"
+    },
+    "group:5:dfc10caf05d8abd9e1b6218407c92f70604c843a3ee65f687217ebc0ca4a36fb": {
+      "source_hash": "dfc10caf05d8abd9e1b6218407c92f70604c843a3ee65f687217ebc0ca4a36fb",
+      "status": "translated",
+      "text": "Выщипывание"
     },
     "group:5:e1561611f94e55e04165b8d090726ff17646f75b8a48fefb2e2ef4d869dabfaa": {
       "source_hash": "e1561611f94e55e04165b8d090726ff17646f75b8a48fefb2e2ef4d869dabfaa",
@@ -11580,6 +12355,11 @@
       "status": "translated",
       "text": "Огненный мяч"
     },
+    "group:5:e640799e1dc1d1d9be9b2e296e80858d6f831bac646706cd33acc134dba6df46": {
+      "source_hash": "e640799e1dc1d1d9be9b2e296e80858d6f831bac646706cd33acc134dba6df46",
+      "status": "translated",
+      "text": "Барабанная дробь"
+    },
     "group:5:e7ca5761e2d9adf93495bdceed070b1b1ff814ae9a4dace646afc7f82984d57e": {
       "source_hash": "e7ca5761e2d9adf93495bdceed070b1b1ff814ae9a4dace646afc7f82984d57e",
       "status": "translated",
@@ -11590,10 +12370,25 @@
       "status": "translated",
       "text": "Приказ атаковать"
     },
+    "group:5:e8f1fc9432c389d10d15f20cd718fdcd9f63b5caff9be923cf30c2d2dee37b91": {
+      "source_hash": "e8f1fc9432c389d10d15f20cd718fdcd9f63b5caff9be923cf30c2d2dee37b91",
+      "status": "translated",
+      "text": "Лист-лезвие"
+    },
     "group:5:e9ceda2738151781354dff2e757dfc6c4589e14027097e51a59a1c1669e95047": {
       "source_hash": "e9ceda2738151781354dff2e757dfc6c4589e14027097e51a59a1c1669e95047",
       "status": "translated",
       "text": "Перегрев"
+    },
+    "group:5:eaae3408200c7fcf423244b05af04f235a81e7c8d93262246ca4f62283d2787f": {
+      "source_hash": "eaae3408200c7fcf423244b05af04f235a81e7c8d93262246ca4f62283d2787f",
+      "status": "translated",
+      "text": "Туман"
+    },
+    "group:5:eaba80e20a120005401fee587f251df785db8f1534aaadf6c96544a5ae57546e": {
+      "source_hash": "eaba80e20a120005401fee587f251df785db8f1534aaadf6c96544a5ae57546e",
+      "status": "translated",
+      "text": "Вытягивание сил"
     },
     "group:5:eb08ab88543871f1d73459c6720b06889bf228431802a779375e38c87c1b6192": {
       "source_hash": "eb08ab88543871f1d73459c6720b06889bf228431802a779375e38c87c1b6192",
@@ -11610,6 +12405,11 @@
       "status": "translated",
       "text": "Сейсмический бросок"
     },
+    "group:5:ec817f947bb361f581f146e878385d9cb98e184853f95508071a2fd66f0dda79": {
+      "source_hash": "ec817f947bb361f581f146e878385d9cb98e184853f95508071a2fd66f0dda79",
+      "status": "translated",
+      "text": "Хлопковые споры"
+    },
     "group:5:ec96b1eb31259058ec69184df69d57b11260048b2b0d08335423246b06f31326": {
       "source_hash": "ec96b1eb31259058ec69184df69d57b11260048b2b0d08335423246b06f31326",
       "status": "translated",
@@ -11619,6 +12419,16 @@
       "source_hash": "ed3bab66ccef870119402a4abb2519ad3b524c21fc34e8a3b4881e5153733b9e",
       "status": "translated",
       "text": "Опьянение силой"
+    },
+    "group:5:ed99909570f7a23e994314632cb33a96a6abcae1408d1182c35f53d3cde2cc43": {
+      "source_hash": "ed99909570f7a23e994314632cb33a96a6abcae1408d1182c35f53d3cde2cc43",
+      "status": "translated",
+      "text": "Плющевая дубинка"
+    },
+    "group:5:edf605999eb6ebe1087b0085d09899277361a3accaa4cf668a173b4a3ce26d91": {
+      "source_hash": "edf605999eb6ebe1087b0085d09899277361a3accaa4cf668a173b4a3ce26d91",
+      "status": "translated",
+      "text": "Луч замешательства"
     },
     "group:5:edf88155214d560e84b650f7a3a04a6f723210b129be885af99c6f38916608e9": {
       "source_hash": "edf88155214d560e84b650f7a3a04a6f723210b129be885af99c6f38916608e9",
@@ -11630,6 +12440,11 @@
       "status": "translated",
       "text": "Клюв-молния"
     },
+    "group:5:ee30b35226271e9593323a9d4e015407b3c237611bc19b571df0973283dbff4c": {
+      "source_hash": "ee30b35226271e9593323a9d4e015407b3c237611bc19b571df0973283dbff4c",
+      "status": "translated",
+      "text": "Пощёчина грязью"
+    },
     "group:5:eefa1ce43193d4c39eb9bd8ab9ed1ae7e05210c2bce2666e595f2a8a70ed8f8c": {
       "source_hash": "eefa1ce43193d4c39eb9bd8ab9ed1ae7e05210c2bce2666e595f2a8a70ed8f8c",
       "status": "translated",
@@ -11640,10 +12455,30 @@
       "status": "translated",
       "text": "Волна жара"
     },
+    "group:5:f06a1a605bcac3e773c46f0e9f74d8e4c088fc19be3d2e32f73d0d7238af9728": {
+      "source_hash": "f06a1a605bcac3e773c46f0e9f74d8e4c088fc19be3d2e32f73d0d7238af9728",
+      "status": "translated",
+      "text": "Взлёт дракона"
+    },
+    "group:5:f0a42564a160e4cd58f5132f40af895c0752d96774821ee2a7c0bded5fd13165": {
+      "source_hash": "f0a42564a160e4cd58f5132f40af895c0752d96774821ee2a7c0bded5fd13165",
+      "status": "translated",
+      "text": "Затаённая обида"
+    },
+    "group:5:f0bf3109fb2383c564d20987070c906dd3ee9e0ff0f62638b882e8f21c5dc74a": {
+      "source_hash": "f0bf3109fb2383c564d20987070c906dd3ee9e0ff0f62638b882e8f21c5dc74a",
+      "status": "translated",
+      "text": "Листовой шторм"
+    },
     "group:5:f0e518eb0ee98d8c682a01e038b6df7d3f726c4a9237a5007f83674ba53a3c33": {
       "source_hash": "f0e518eb0ee98d8c682a01e038b6df7d3f726c4a9237a5007f83674ba53a3c33",
       "status": "translated",
       "text": "Священный меч"
+    },
+    "group:5:f27b54c6fd877ab04c4b9483707125eede0e022d8803a3ac9baa76f7a7bd7ba1": {
+      "source_hash": "f27b54c6fd877ab04c4b9483707125eede0e022d8803a3ac9baa76f7a7bd7ba1",
+      "status": "translated",
+      "text": "Ледяной осколок"
     },
     "group:5:f2892066ee7b20b237f82874607f79ce9858a3a6f0ad60b4ed3b0aee07d1df5f": {
       "source_hash": "f2892066ee7b20b237f82874607f79ce9858a3a6f0ad60b4ed3b0aee07d1df5f",
@@ -11655,6 +12490,11 @@
       "status": "translated",
       "text": "Заказ готов"
     },
+    "group:5:f4925ae31cd3783f5f8e390eda6782337df5e295e75fa241048871a4d89e5f62": {
+      "source_hash": "f4925ae31cd3783f5f8e390eda6782337df5e295e75fa241048871a4d89e5f62",
+      "status": "translated",
+      "text": "Хлоровзрыв"
+    },
     "group:5:f4cd04b7d61b9ad913e99f5c627a6a4762f8411b1e9e86f3ed3b96cf43679a90": {
       "source_hash": "f4cd04b7d61b9ad913e99f5c627a6a4762f8411b1e9e86f3ed3b96cf43679a90",
       "status": "translated",
@@ -11665,10 +12505,25 @@
       "status": "translated",
       "text": "Пристальный взгляд"
     },
+    "group:5:f5cc007528e237b25d5f5d7bce3a2b347b5f248a7940484eaa77e430e0763347": {
+      "source_hash": "f5cc007528e237b25d5f5d7bce3a2b347b5f248a7940484eaa77e430e0763347",
+      "status": "translated",
+      "text": "Град"
+    },
     "group:5:f680be897ae960e618537b89d31fe5f17021463154215719dcb16cc3c07b4243": {
       "source_hash": "f680be897ae960e618537b89d31fe5f17021463154215719dcb16cc3c07b4243",
       "status": "translated",
       "text": "Извержение"
+    },
+    "group:5:f87de40109f662665cad10d8b8028da82628a627ac74075d25dff33304545ba0": {
+      "source_hash": "f87de40109f662665cad10d8b8028da82628a627ac74075d25dff33304545ba0",
+      "status": "translated",
+      "text": "Шар энергии"
+    },
+    "group:5:f8bea4d4e35567e5cdf5e0a26a339764e823d460c8e95d605dcfdf520bb89999": {
+      "source_hash": "f8bea4d4e35567e5cdf5e0a26a339764e823d460c8e95d605dcfdf520bb89999",
+      "status": "translated",
+      "text": "Буровой рывок"
     },
     "group:5:f8ef620dc5fbcfd6e099fc7072a282642bc6080c18d9ea72718c74862955a83a": {
       "source_hash": "f8ef620dc5fbcfd6e099fc7072a282642bc6080c18d9ea72718c74862955a83a",
@@ -11680,25 +12535,90 @@
       "status": "translated",
       "text": "Крестовой разрез"
     },
+    "group:5:f9f27ee1ada7b3b8971053354e7dd713235daa795c604e0665ec92767032481a": {
+      "source_hash": "f9f27ee1ada7b3b8971053354e7dd713235daa795c604e0665ec92767032481a",
+      "status": "translated",
+      "text": "Сиропная бомба"
+    },
+    "group:5:fa425698255fdeddc0cea605e85a1448daeb1a549f34edaf6941b9f8733aa210": {
+      "source_hash": "fa425698255fdeddc0cea605e85a1448daeb1a549f34edaf6941b9f8733aa210",
+      "status": "translated",
+      "text": "Теневой шар"
+    },
     "group:5:faa7a7b6afb79ab6c20eb6f86d9171609bdd64e88823eefd88b85732413ea04c": {
       "source_hash": "faa7a7b6afb79ab6c20eb6f86d9171609bdd64e88823eefd88b85732413ea04c",
       "status": "translated",
       "text": "Подавление"
+    },
+    "group:5:faa824e363179df4aad1d9727e5631aef30a55e20a53b9ac83d1423602d587da": {
+      "source_hash": "faa824e363179df4aad1d9727e5631aef30a55e20a53b9ac83d1423602d587da",
+      "status": "translated",
+      "text": "Бульдозер"
+    },
+    "group:5:fb953b0244d561abbc70c69a191c179072e7be7733a2922de4e2103d8af4de6a": {
+      "source_hash": "fb953b0244d561abbc70c69a191c179072e7be7733a2922de4e2103d8af4de6a",
+      "status": "translated",
+      "text": "Семя-пиявка"
+    },
+    "group:5:fd000ed630fa5fb6b29f73f94a98b1a853d24683105b0da5705e24b24d28fbb3": {
+      "source_hash": "fd000ed630fa5fb6b29f73f94a98b1a853d24683105b0da5705e24b24d28fbb3",
+      "status": "translated",
+      "text": "Двойной взмах"
+    },
+    "group:5:fe2abcdd7e821be12c98ae0c221f27642b8a73af37298c6d4c2d187209d63366": {
+      "source_hash": "fe2abcdd7e821be12c98ae0c221f27642b8a73af37298c6d4c2d187209d63366",
+      "status": "translated",
+      "text": "Цветочный фокус"
     },
     "group:5:ff9f88ce353a222860a9f826971a2b2ee3da6b06c696d67537285890506d4bda": {
       "source_hash": "ff9f88ce353a222860a9f826971a2b2ee3da6b06c696d67537285890506d4bda",
       "status": "translated",
       "text": "Зарядка"
     },
+    "group:6:019cb118d3835a2e3a3e6c715c20eaab0e1dba35d821479e3b78410d48668ee2": {
+      "source_hash": "019cb118d3835a2e3a3e6c715c20eaab0e1dba35d821479e3b78410d48668ee2",
+      "status": "translated",
+      "text": "Покемон обрушивает на цели поток гневных криков. Также снижает их спец. атаку."
+    },
+    "group:6:02c387ed8a55bb3732fc58ac2500986f587ad468d3a9bfbd1fcea75fd3adbfac": {
+      "source_hash": "02c387ed8a55bb3732fc58ac2500986f587ad468d3a9bfbd1fcea75fd3adbfac",
+      "status": "translated",
+      "text": "Покемон низко кланяется, усыпляя бдительность цели, а затем наносит ей режущий удар. Эта атака не промахивается."
+    },
+    "group:6:03c72df343f8497d8439c87f10e97ab5783f4b046a3aa384eda59cd813b43385": {
+      "source_hash": "03c72df343f8497d8439c87f10e97ab5783f4b046a3aa384eda59cd813b43385",
+      "status": "translated",
+      "text": "Лесть сбивает цель с толку, но при этом повышает её спец. атаку."
+    },
     "group:6:094f476c8051a883d3fe2e8b91d523861c0c9fdfaa776640752f40d52c716408": {
       "source_hash": "094f476c8051a883d3fe2e8b91d523861c0c9fdfaa776640752f40d52c716408",
       "status": "translated",
       "text": "Покемон призывает подчинённых защищать его тело, повышая защиту и спец. защиту."
     },
+    "group:6:0fffadfdb120efa7d17144944d671d28fd3548aa89eee0f358b525021b208a76": {
+      "source_hash": "0fffadfdb120efa7d17144944d671d28fd3548aa89eee0f358b525021b208a76",
+      "status": "translated",
+      "text": "Покемон зовёт на помощь всю команду, чтобы атаковать цель. Чем больше покемонов в команде, тем больше ударов."
+    },
     "group:6:251eac3d1f9b1f6e1dba0580da75512c3675360fa66b75942e67578a87f08e5f": {
       "source_hash": "251eac3d1f9b1f6e1dba0580da75512c3675360fa66b75942e67578a87f08e5f",
       "status": "translated",
       "text": "Покемон атакует цель чешуйками, которые разносит ветер. Может повысить все его характеристики."
+    },
+    "group:6:2d2513304fd8b0f0c45b970723871e9e070aa0466b331e2c6705b13b0d5d94b5": {
+      "source_hash": "2d2513304fd8b0f0c45b970723871e9e070aa0466b331e2c6705b13b0d5d94b5",
+      "status": "translated",
+      "text": "Покемон теряет сознание, но резко снижает атаку и спец. атаку цели."
+    },
+    "group:6:2e7ce110a4d726eeec2bdf2f6ffc96e5a2adf129803caa777e004c4b6980335a": {
+      "source_hash": "2e7ce110a4d726eeec2bdf2f6ffc96e5a2adf129803caa777e004c4b6980335a",
+      "status": "translated",
+      "text": "Покемон изводит цель, не позволяя ей дважды подряд использовать один и тот же приём."
+    },
+    "group:6:34d6cc6173c6a10edc3588da9eaaee47cc4056a7c2d0034403685e7da8a0d588": {
+      "source_hash": "34d6cc6173c6a10edc3588da9eaaee47cc4056a7c2d0034403685e7da8a0d588",
+      "status": "translated",
+      "text": "Покемон наносит режущий удар, как только представится возможность. Вероятность критического удара повышена."
     },
     "group:6:357810cfbab7830d2e0aa28389fe9b7ed282dcd52e63282be02931c9dcad28f3": {
       "source_hash": "357810cfbab7830d2e0aa28389fe9b7ed282dcd52e63282be02931c9dcad28f3",
@@ -11715,10 +12635,25 @@
       "status": "translated",
       "text": "Покемон проворно забегает за спину цели и атакует. Также снижает её спец. атаку."
     },
+    "group:6:4008b22edbf74256b1d3121fa51cdd23c688474800ee536edafc3db2475bfdd6": {
+      "source_hash": "4008b22edbf74256b1d3121fa51cdd23c688474800ee536edafc3db2475bfdd6",
+      "status": "translated",
+      "text": "Чем сильнее повышены характеристики цели, тем мощнее эта атака."
+    },
+    "group:6:413f826c4837c7fd4e232bddb864ca8ec902feb46be779df8d42d894fc0293e4": {
+      "source_hash": "413f826c4837c7fd4e232bddb864ca8ec902feb46be779df8d42d894fc0293e4",
+      "status": "translated",
+      "text": "Угрожая напоследок, покемон снижает атаку и спец. атаку цели, а затем меняется местами с другим покемоном команды."
+    },
     "group:6:431f90d89c2906b78ee3ff237648d8ae94c8c91d8621c504c297fe3eeb141018": {
       "source_hash": "431f90d89c2906b78ee3ff237648d8ae94c8c91d8621c504c297fe3eeb141018",
       "status": "translated",
       "text": "Покемон сворачивается и прокатывается по цели, сминая её. Может заставить цель вздрогнуть."
+    },
+    "group:6:433b7421572d3c534474ac9e9a15ee4de10bb55c24b511147d617b1819b7831f": {
+      "source_hash": "433b7421572d3c534474ac9e9a15ee4de10bb55c24b511147d617b1819b7831f",
+      "status": "translated",
+      "text": "Покемон перехватывает эффект приёма, которым кто-то пытается восстановить ОЗ или изменить характеристики."
     },
     "group:6:441ffd6bebec5eb3af9c9c1802d4e7daa25fca881758a1454e473b741fe001a2": {
       "source_hash": "441ffd6bebec5eb3af9c9c1802d4e7daa25fca881758a1454e473b741fe001a2",
@@ -11729,6 +12664,11 @@
       "source_hash": "4838a3dee1c39e0f9e1174302e8e35b53f0e8c684682761bc1dae004c56e9cc4",
       "status": "translated",
       "text": "Покемон дважды поражает цель острыми иглами. Может также отравить её."
+    },
+    "group:6:4a12cbbb2e4d1e88ad208fea1b3c8b28e4e3557fc7d96b89bae0efb667f2674c": {
+      "source_hash": "4a12cbbb2e4d1e88ad208fea1b3c8b28e4e3557fc7d96b89bae0efb667f2674c",
+      "status": "translated",
+      "text": "Покемон бьёт цель в горло, лишая её возможности использовать звуковые приёмы на два хода."
     },
     "group:6:513b68780c87e956d75a08ed9911bfe287f4f6f02a53cf9d99488d2bea09cefa": {
       "source_hash": "513b68780c87e956d75a08ed9911bfe287f4f6f02a53cf9d99488d2bea09cefa",
@@ -11745,20 +12685,70 @@
       "status": "translated",
       "text": "Покемон исполняет лёгкий мистический танец, повышая свою спец. атаку, спец. защиту и скорость."
     },
+    "group:6:5c432dab1a16013b45cd687eef10926efbdf7f5efe55309ed8ef77cddd63d14f": {
+      "source_hash": "5c432dab1a16013b45cd687eef10926efbdf7f5efe55309ed8ef77cddd63d14f",
+      "status": "translated",
+      "text": "Покемон может атаковать цель, даже если она пытается смениться. В этом случае мощность удваивается."
+    },
     "group:6:5f95ed0b4ac21ee648b3208bc6f47fd4d268409733f2f250ae9b2c455a0df741": {
       "source_hash": "5f95ed0b4ac21ee648b3208bc6f47fd4d268409733f2f250ae9b2c455a0df741",
       "status": "translated",
       "text": "Покемон атакует цель зловещим лучом света. Может вызвать у неё замешательство."
+    },
+    "group:6:61396913e4044c8dc2cbc42198e4979b72b09264eb55a576d8f072a7ec37270f": {
+      "source_hash": "61396913e4044c8dc2cbc42198e4979b72b09264eb55a576d8f072a7ec37270f",
+      "status": "translated",
+      "text": "Противников затягивает в мир непроглядной тьмы, где они засыпают."
+    },
+    "group:6:62c74c6d4ccacf2ded9ebf296d3aed580f147ac4a0345d8550fa537ca5cc6731": {
+      "source_hash": "62c74c6d4ccacf2ded9ebf296d3aed580f147ac4a0345d8550fa537ca5cc6731",
+      "status": "translated",
+      "text": "Покемон атакует и одновременно крадёт удерживаемый предмет цели. Если у самого покемона уже есть предмет, кража не удаётся."
     },
     "group:6:633586b00b916d1a15afaef23fbf2c88e718651e965d2a6f1d13b0dfe5bebfda": {
       "source_hash": "633586b00b916d1a15afaef23fbf2c88e718651e965d2a6f1d13b0dfe5bebfda",
       "status": "translated",
       "text": "Покемон покрывает цель горючим порошком. Если цель использует огненную атаку, порошок взрывается и наносит ей урон."
     },
+    "group:6:66e6a716229a3aca7c8cae84255fab9e1e8e2c35e147335971049a01b892bfb5": {
+      "source_hash": "66e6a716229a3aca7c8cae84255fab9e1e8e2c35e147335971049a01b892bfb5",
+      "status": "translated",
+      "text": "Покемон так быстро меняется с целью удерживаемыми предметами, что глаз не успевает заметить обмен."
+    },
+    "group:6:67dd36895e6a6b423020d7af7f65b211a419b1865aa79a85e2e5c774be42f60c": {
+      "source_hash": "67dd36895e6a6b423020d7af7f65b211a419b1865aa79a85e2e5c774be42f60c",
+      "status": "translated",
+      "text": "Провокация приводит цель в ярость: три хода она может использовать только атакующие приёмы."
+    },
     "group:6:6b11855bee94e5c1e7a7e3827bb590fa316f16993b88c6306f1133258059a5ce": {
       "source_hash": "6b11855bee94e5c1e7a7e3827bb590fa316f16993b88c6306f1133258059a5ce",
       "status": "translated",
       "text": "Покемон призывает подчинённых исцелить его, восстанавливая до половины максимальных ОЗ."
+    },
+    "group:6:6c3c79baead75a98b561d7f51e384b1f0954ba1d87e73c5de4e80eaf985e9b8d": {
+      "source_hash": "6c3c79baead75a98b561d7f51e384b1f0954ba1d87e73c5de4e80eaf985e9b8d",
+      "status": "translated",
+      "text": "Покемон вонзает в цель острые клыки. Может снизить её защиту."
+    },
+    "group:6:6ea70e8eaa5a9b913b2ad7aa5e9e47e1674de720400227fb6e962d7d3a886c81": {
+      "source_hash": "6ea70e8eaa5a9b913b2ad7aa5e9e47e1674de720400227fb6e962d7d3a886c81",
+      "status": "translated",
+      "text": "Покемон притворяется, что плачет, чтобы вывести цель из равновесия. Резко снижает её спец. защиту."
+    },
+    "group:6:70d7ed788da479b8fc22e00d06266ec9f9fd826f86e4e4d3be4d4b366c489569": {
+      "source_hash": "70d7ed788da479b8fc22e00d06266ec9f9fd826f86e4e4d3be4d4b366c489569",
+      "status": "translated",
+      "text": "Покемон подавляет цель, заставляя её действовать последней в этом ходу."
+    },
+    "group:6:7357b4d2541a10b2c27ae91fcb0c8c5bb0252ebd5ddf4f392deb0d3c735fb9b0": {
+      "source_hash": "7357b4d2541a10b2c27ae91fcb0c8c5bb0252ebd5ddf4f392deb0d3c735fb9b0",
+      "status": "translated",
+      "text": "Покемон точит когти, повышая свою атаку и точность."
+    },
+    "group:6:756b1e6cb11b1255e76d3e2126b976f4fdcdd18f0440fadf199e2eb9495787e9": {
+      "source_hash": "756b1e6cb11b1255e76d3e2126b976f4fdcdd18f0440fadf199e2eb9495787e9",
+      "status": "translated",
+      "text": "Покемон рассекает цель клинком из раковины. Осколки раковины остаются под целью в виде шипов."
     },
     "group:6:770958d9365600ae0766bcd152dc7aae2cbef9039c009c22c5aac9eafb7c25db": {
       "source_hash": "770958d9365600ae0766bcd152dc7aae2cbef9039c009c22c5aac9eafb7c25db",
@@ -11770,6 +12760,16 @@
       "status": "translated",
       "text": "Покемон быстро выпускает в цель острые иглы. Атака попадает от двух до пяти раз подряд."
     },
+    "group:6:820554fde6447413c8a1c43a042c28d0d8399ea9fe0b44f61aa0450784afaf8d": {
+      "source_hash": "820554fde6447413c8a1c43a042c28d0d8399ea9fe0b44f61aa0450784afaf8d",
+      "status": "translated",
+      "text": "Покемон защищается от всех атак, наносящих урон. При прямом контакте защита атакующего резко снижается."
+    },
+    "group:6:8230b7b862543ea6df7e656d778e7694d2d4dba30387568811f928098476c583": {
+      "source_hash": "8230b7b862543ea6df7e656d778e7694d2d4dba30387568811f928098476c583",
+      "status": "translated",
+      "text": "Цель не может использовать удерживаемый предмет пять ходов. Её тренер также не может применять к ней предметы."
+    },
     "group:6:836d926b2a0ea9c208840636327e5f025b4ab81eb088d42da5888b867f537071": {
       "source_hash": "836d926b2a0ea9c208840636327e5f025b4ab81eb088d42da5888b867f537071",
       "status": "translated",
@@ -11780,6 +12780,16 @@
       "status": "translated",
       "text": "Цель подвергается нападению в течение четырёх-пяти ходов и не может сбежать в это время."
     },
+    "group:6:8a1f1552c111aa76657c9efe98cfd26764ad24e411b853cae9120a4dfe175d28": {
+      "source_hash": "8a1f1552c111aa76657c9efe98cfd26764ad24e411b853cae9120a4dfe175d28",
+      "status": "translated",
+      "text": "Ни покемон, ни цель не могут смениться, пока один из них не потеряет сознание. Эффект исчезает, если кто-то из них покинет поле боя."
+    },
+    "group:6:8dfc658c148292f437ae54e9e3694b65d50df506db695dcfdf6b78bb1058afc9": {
+      "source_hash": "8dfc658c148292f437ae54e9e3694b65d50df506db695dcfdf6b78bb1058afc9",
+      "status": "translated",
+      "text": "Покемон выбивает у цели удерживаемый предмет, лишая её возможности использовать его до конца боя. Если цель держит предмет, урон выше."
+    },
     "group:6:95278c9019693711dd6ddf193b4e4fc91edc3fc6c730abd9e85d09bfbf8874b6": {
       "source_hash": "95278c9019693711dd6ddf193b4e4fc91edc3fc6c730abd9e85d09bfbf8874b6",
       "status": "translated",
@@ -11789,6 +12799,11 @@
       "source_hash": "99c66f25d7a7eb38c5249770ca3cb3f0d4525c4a1e615140d8bf8c1ca0c8d531",
       "status": "translated",
       "text": "Покемон плетёт шёлковую ловушку, защищающую его от урона и снижающую скорость атакующих при прямом контакте."
+    },
+    "group:6:a9389fd943b16376fabf7734e4bfbdb066c8be862899ae1015f91b91ac818eee": {
+      "source_hash": "a9389fd943b16376fabf7734e4bfbdb066c8be862899ae1015f91b91ac818eee",
+      "status": "translated",
+      "text": "Покемон бросает в цель удерживаемый предмет. Мощность и эффекты зависят от предмета."
     },
     "group:6:abd991af0960f46d09c1d1c65cfd53829aefe7f337997ef8809cb8908e7044c7": {
       "source_hash": "abd991af0960f46d09c1d1c65cfd53829aefe7f337997ef8809cb8908e7044c7",
@@ -11805,6 +12820,36 @@
       "status": "translated",
       "text": "Покемон выпускает изо рта шёлковые нити, которые опутывают противников и резко снижают их скорость."
     },
+    "group:6:b1cae84f94c276618e104dd8196673d00f0a07b19fe7fd8290e6047c90a274a7": {
+      "source_hash": "b1cae84f94c276618e104dd8196673d00f0a07b19fe7fd8290e6047c90a274a7",
+      "status": "translated",
+      "text": "Покемон копит силы, а затем атакует. Мощность удваивается, если он ходит после цели."
+    },
+    "group:6:b1d31535cb30a63e2ef30680b2bf11dcb60e222da6eb33867de2570bc2da5ec4": {
+      "source_hash": "b1d31535cb30a63e2ef30680b2bf11dcb60e222da6eb33867de2570bc2da5ec4",
+      "status": "translated",
+      "text": "Покемон навлекает разрушительное бедствие, сокращающее ОЗ цели вдвое."
+    },
+    "group:6:b48d7f06557f32c41fbfafc9778876857704ef77fea8a068b0ce09fd0dc672cc": {
+      "source_hash": "b48d7f06557f32c41fbfafc9778876857704ef77fea8a068b0ce09fd0dc672cc",
+      "status": "translated",
+      "text": "Покемон приближается, не вызывая подозрений, и внезапно бьёт кулаком. Эта атака не промахивается."
+    },
+    "group:6:c12698fba399d41df769244b04b8cab50858df87c020ecd7021024a1f6d30a1f": {
+      "source_hash": "c12698fba399d41df769244b04b8cab50858df87c020ecd7021024a1f6d30a1f",
+      "status": "translated",
+      "text": "Овладев тёмным стилем, покемон наносит цели яростный удар. Он всегда становится критическим."
+    },
+    "group:6:c5e1a85802ccab8e50826b8dd15d07d5869bf630608c987b78d85a78fd530a99": {
+      "source_hash": "c5e1a85802ccab8e50826b8dd15d07d5869bf630608c987b78d85a78fd530a99",
+      "status": "translated",
+      "text": "Мощность удваивается, если цель уже получила урон в этом ходу."
+    },
+    "group:6:c9ca2567873156daac4f1126adb67bb8e834b2e5ef4509477848bea6811fe497": {
+      "source_hash": "c9ca2567873156daac4f1126adb67bb8e834b2e5ef4509477848bea6811fe497",
+      "status": "translated",
+      "text": "Покемон выпускает ужасную ауру, полную злых намерений. Может заставить цель вздрогнуть."
+    },
     "group:6:cde3a40465648b173e120fb5a669b36256dc88c2000234f1c62627c492483762": {
       "source_hash": "cde3a40465648b173e120fb5a669b36256dc88c2000234f1c62627c492483762",
       "status": "translated",
@@ -11815,10 +12860,30 @@
       "status": "translated",
       "text": "Покемон яростно сопротивляется противникам. Также снижает их спец. атаку."
     },
+    "group:6:d0f032a287d28d28701a3fd1da96e2a6cc4bd9c05c02a832d26d116775ca6397": {
+      "source_hash": "d0f032a287d28d28701a3fd1da96e2a6cc4bd9c05c02a832d26d116775ca6397",
+      "status": "translated",
+      "text": "Все изменения характеристик цели становятся противоположными. Этот приём не промахивается."
+    },
     "group:6:d1fd1c142c39cc5100b0326c4d86c2d324ca1cdc1f405164377b73a4007de547": {
       "source_hash": "d1fd1c142c39cc5100b0326c4d86c2d324ca1cdc1f405164377b73a4007de547",
       "status": "translated",
       "text": "Покемон кусает цель. Если она держит ягоду, покемон съедает её и получает соответствующий эффект."
+    },
+    "group:6:d34db5a90fa6c6ea9c88b9678a9ac67096571a3b05ea58092222c130ab47c1bb": {
+      "source_hash": "d34db5a90fa6c6ea9c88b9678a9ac67096571a3b05ea58092222c130ab47c1bb",
+      "status": "translated",
+      "text": "Покемон атакует первым. Приём не срабатывает, если цель не собирается атаковать."
+    },
+    "group:6:d5e1852b42638d8102f574e07ae61ea10d7205379ce07b35205c4f96aef85a6d": {
+      "source_hash": "d5e1852b42638d8102f574e07ae61ea10d7205379ce07b35205c4f96aef85a6d",
+      "status": "translated",
+      "text": "Покемон яростно вращается всем телом, нанося урон всем вокруг."
+    },
+    "group:6:db809b73b2f96dd6ccb8d7363e90b1e3ad677e7bad07989f5ec03ef7b48d735b": {
+      "source_hash": "db809b73b2f96dd6ccb8d7363e90b1e3ad677e7bad07989f5ec03ef7b48d735b",
+      "status": "translated",
+      "text": "Покемон подстёгивает свой разум дурными мыслями. Резко повышает спец. атаку."
     },
     "group:6:e03e88dde21bb4d1f3f8da3e6a767a29ef81b9ae974007a58122dc8b151e8fa4": {
       "source_hash": "e03e88dde21bb4d1f3f8da3e6a767a29ef81b9ae974007a58122dc8b151e8fa4",
@@ -11829,6 +12894,11 @@
       "source_hash": "e075047a2178e1cd2b861bce27b75b6342ee4b54b46a18537bdc7ae1333b4ecb",
       "status": "translated",
       "text": "Покемон сосредотачивается на мерцающих огнях, значительно повышая спец. атаку."
+    },
+    "group:6:e368776964f672b6e72accbb743907ef1def9fcfc95d214d5875887083941bc1": {
+      "source_hash": "e368776964f672b6e72accbb743907ef1def9fcfc95d214d5875887083941bc1",
+      "status": "translated",
+      "text": "Покемон поражает цель угольно-чёрной ударной волной. Может снизить её точность."
     },
     "group:6:e4c1116a1b4bc376e2ea57ba2e3039192993e2df44e13f33445352314c2056b1": {
       "source_hash": "e4c1116a1b4bc376e2ea57ba2e3039192993e2df44e13f33445352314c2056b1",
@@ -11850,6 +12920,11 @@
       "status": "translated",
       "text": "Покемон бьёт цель взмахом обеих рук. Изменения характеристик цели не влияют на урон этой атаки."
     },
+    "group:6:ea39ddf71133ee55acf1434c5cb47524584452fa38b7d88bdcc1048404a68590": {
+      "source_hash": "ea39ddf71133ee55acf1434c5cb47524584452fa38b7d88bdcc1048404a68590",
+      "status": "translated",
+      "text": "Покемон хвастается своей силой и поражает цель. Чем сильнее повышены его характеристики, тем мощнее атака."
+    },
     "group:6:ed3c58dc3478cf339aff3c91652b9f52a1a1836b0c0c278e09aff4c8b245631f": {
       "source_hash": "ed3c58dc3478cf339aff3c91652b9f52a1a1836b0c0c278e09aff4c8b245631f",
       "status": "translated",
@@ -11860,10 +12935,30 @@
       "status": "translated",
       "text": "Покемон вибрирует, создавая звуковую волну, которая наносит урон и может снизить спец. защиту цели."
     },
+    "group:6:f44c468dddf3a574510929713d81f560d38b3a12dea170eeaa092915b123e5bc": {
+      "source_hash": "f44c468dddf3a574510929713d81f560d38b3a12dea170eeaa092915b123e5bc",
+      "status": "translated",
+      "text": "Покемон срывает на цели свою злость. Мощность удваивается, если в этом ходу его характеристики снизились."
+    },
     "group:6:f8b05800c7a62981e834f230aeb0d22f6a7aebb4b34fb91b16e5711c41b21816": {
       "source_hash": "f8b05800c7a62981e834f230aeb0d22f6a7aebb4b34fb91b16e5711c41b21816",
       "status": "translated",
       "text": "После атаки покемон быстро возвращается и меняется местами с другим покемоном в команде."
+    },
+    "group:6:fca151d4294ff6bd433a28d301823d79be119cfc79ffdb14960dc788ef4bf0e5": {
+      "source_hash": "fca151d4294ff6bd433a28d301823d79be119cfc79ffdb14960dc788ef4bf0e5",
+      "status": "translated",
+      "text": "Покемон с гораздо большей силой мстит противнику, который последним нанёс ему урон."
+    },
+    "group:6:fe21fd88dfab02e736281498283502bc1060ff5fa7c1884eb960dbfe9db3f667": {
+      "source_hash": "fe21fd88dfab02e736281498283502bc1060ff5fa7c1884eb960dbfe9db3f667",
+      "status": "translated",
+      "text": "Покемон кусает цель острыми клыками. Может заставить её вздрогнуть."
+    },
+    "group:6:febcf00146ba03835114321cdb1fb1e193eafadd92a04335b87c617463b1b173": {
+      "source_hash": "febcf00146ba03835114321cdb1fb1e193eafadd92a04335b87c617463b1b173",
+      "status": "translated",
+      "text": "Покемон делает вид, что кланяется, а потом пронзает цель взъерошенными волосами. Эта атака не промахивается."
     },
     "group:7:040830c014f336da57e800f11f2d5248bcf402c2fe173d12e03225280a83c5da": {
       "source_hash": "040830c014f336da57e800f11f2d5248bcf402c2fe173d12e03225280a83c5da",
