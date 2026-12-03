@@ -1,6 +1,6 @@
 {
   "language": "ru",
-  "last_entry": "group:24:10e8b9d39e76ff2194b7bc4b93fcf7a62b58dcb7739ade189229fb4e7573de3b",
+  "last_entry": "group:24:0d098b21ccd1fb5e20adb5f34168eb103db0c9a1e287d563fe3498adb098aa37",
   "schema_version": 1,
   "snapshot": {
     "categories": {
@@ -131,9 +131,9 @@
           "review": 0,
           "stale": 0,
           "total": 9442,
-          "translated": 4137,
+          "translated": 4336,
           "unchanged": 13,
-          "untranslated": 5292
+          "untranslated": 5093
         }
       },
       "group:25": {
@@ -983,9 +983,9 @@
       "review": 0,
       "stale": 0,
       "total": 18671,
-      "translated": 12564,
+      "translated": 12763,
       "unchanged": 43,
-      "untranslated": 6064
+      "untranslated": 5865
     },
     "source_digest": "a690481bee786fbb0993febc5e5b057c5b70a5f07e6225053c392dce3339374f"
   },
@@ -9940,6 +9940,11 @@
       "status": "translated",
       "text": "У тебя есть подходящий {1}, но он не на первом месте в команде. Переставить его автоматически и продолжить?"
     },
+    "group:24:002d1d97af8f48c6b76245c2e3d1b723ac69b5013d4e6966b01ebeee4f8256e8": {
+      "source_hash": "002d1d97af8f48c6b76245c2e3d1b723ac69b5013d4e6966b01ebeee4f8256e8",
+      "status": "translated",
+      "text": "\\tg[Lisa]Ой, да, совсем не вовремя! Сейчас, дай посмотрю..."
+    },
     "group:24:004f74e4ab01600f65efa04aac22a95997db956c2eb3110596e426cee1a6bf6e": {
       "source_hash": "004f74e4ab01600f65efa04aac22a95997db956c2eb3110596e426cee1a6bf6e",
       "status": "translated",
@@ -10064,6 +10069,11 @@
       "source_hash": "0183ed84f8f9f205740f288be3ab92aeaa305d0ec2e448d15e93977eab37ed28",
       "status": "translated",
       "text": "Авторы «{1}» версии {2}:"
+    },
+    "group:24:01a3069ee6cc080d2100686f8efc5ebc702cac674535be418f597b2170c42945": {
+      "source_hash": "01a3069ee6cc080d2100686f8efc5ebc702cac674535be418f597b2170c42945",
+      "status": "translated",
+      "text": "\\tg[Lisa]Нет, это же... это всё равно что позволить кому-то владеть тобой. Ты бы на такое не пошёл... Ты бы сказал что-нибудь вроде: «Бу-ха-ха! Я принадлежу всем!»"
     },
     "group:24:01accca2412a4f63ddf356a7b7c319a9a8786a7dd2ac7a341c92cdf738e9bfff": {
       "source_hash": "01accca2412a4f63ddf356a7b7c319a9a8786a7dd2ac7a341c92cdf738e9bfff",
@@ -10605,6 +10615,11 @@
       "status": "translated",
       "text": "О! Появились дикие покемоны {1} и {2}!"
     },
+    "group:24:080dd6b88b9d1814dd4713f532b34e96fa5a109095eeec63e12b57013fef8410": {
+      "source_hash": "080dd6b88b9d1814dd4713f532b34e96fa5a109095eeec63e12b57013fef8410",
+      "status": "translated",
+      "text": "\\tg[L]Сразитесь со мной. Хочу увидеть, на что вы способны, когда выкладываетесь по полной."
+    },
     "group:24:0817ad9d42912262f4937cfae3691ebcd4dcadabc9217e1cf08b1f85ec2a291b": {
       "source_hash": "0817ad9d42912262f4937cfae3691ebcd4dcadabc9217e1cf08b1f85ec2a291b",
       "status": "translated",
@@ -10660,6 +10675,11 @@
       "status": "translated",
       "text": "\\tg[Lisa]Ой... А выросла больше, чем я думала..."
     },
+    "group:24:0894f1cd1832aa1d99ea70658b81ed3ffd00a12d46a4693c08fd396ec3876f4b": {
+      "source_hash": "0894f1cd1832aa1d99ea70658b81ed3ffd00a12d46a4693c08fd396ec3876f4b",
+      "status": "translated",
+      "text": "\\ib\\obНекрозма пойман! От твоего выбора покебола он даже чуть покраснел."
+    },
     "group:24:08957785715bdf82536a468937f8c8ca8eb578d4680a2883662d93d48e2fd7ca": {
       "source_hash": "08957785715bdf82536a468937f8c8ca8eb578d4680a2883662d93d48e2fd7ca",
       "status": "translated",
@@ -10679,6 +10699,11 @@
       "source_hash": "08c509f798442d3ba23472ae9b2e308ec760a5bc12b59f1ed3036e212b5e8cfc",
       "status": "translated",
       "text": "\\tg[Gyra]Блестящий шарик. Уточнять отказываюсь."
+    },
+    "group:24:08dc26feccd5f386044cd9e654d8f6b40e9bf6c939ee2c33b8d1661bf47ad1f7": {
+      "source_hash": "08dc26feccd5f386044cd9e654d8f6b40e9bf6c939ee2c33b8d1661bf47ad1f7",
+      "status": "translated",
+      "text": "\\ob\\tg[Lusamine]Но если он и правда согласен и позволит себя поймать, помех быть не должно!"
     },
     "group:24:08ee52ae125a0a90df4b11a13ef422a0837c8d1a9e5c2883cb7779352ca17d62": {
       "source_hash": "08ee52ae125a0a90df4b11a13ef422a0837c8d1a9e5c2883cb7779352ca17d62",
@@ -10735,6 +10760,11 @@
       "status": "translated",
       "text": "Эффект «{2}» у {1} избавляет {3} от отравления!"
     },
+    "group:24:0931d229e20eadbce6f4fae188ede4b6bfc762b0a5dd15790d01b048ed9ce712": {
+      "source_hash": "0931d229e20eadbce6f4fae188ede4b6bfc762b0a5dd15790d01b048ed9ce712",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Как только {1} снова ослабеет, сразу надень на него браслет. Ясно!?"
+    },
     "group:24:09327b86e40e7aada8e92f851fcfb2ffa36dd81968a5cf405972a27e6200ff58": {
       "source_hash": "09327b86e40e7aada8e92f851fcfb2ffa36dd81968a5cf405972a27e6200ff58",
       "status": "translated",
@@ -10744,6 +10774,11 @@
       "source_hash": "0941aa7378be3be302b022140465c0eda2dcabd0a93926f9c5b90c5bf32af59f",
       "status": "translated",
       "text": "Серьёзно?? Правда?"
+    },
+    "group:24:0946691d1d994e7d45a2a40afc5ca51f85889095e3d06c1ef82d4ec995ab2e7d": {
+      "source_hash": "0946691d1d994e7d45a2a40afc5ca51f85889095e3d06c1ef82d4ec995ab2e7d",
+      "status": "translated",
+      "text": "\\tg[Lisa]Ты ведь ещё не оправился, да? Может, тебе стоит ещё немного полежать."
     },
     "group:24:094e9c27405c4a1a9145b488786ab6760aeee4f24f31ba04191077f9c07007be": {
       "source_hash": "094e9c27405c4a1a9145b488786ab6760aeee4f24f31ba04191077f9c07007be",
@@ -11025,6 +11060,11 @@
       "status": "translated",
       "text": "ОЗ: {1}"
     },
+    "group:24:0d098b21ccd1fb5e20adb5f34168eb103db0c9a1e287d563fe3498adb098aa37": {
+      "source_hash": "0d098b21ccd1fb5e20adb5f34168eb103db0c9a1e287d563fe3498adb098aa37",
+      "status": "translated",
+      "text": "\\tg[Squishy]Теперь, когда мы остались одни, я хочу кое-что тебе рассказать... Тебя ведь зовут \\PN?"
+    },
     "group:24:0d17326a3511b18283ab64db0f8696a033c0db9dde286bd9f5003e16a47a8ffb": {
       "source_hash": "0d17326a3511b18283ab64db0f8696a033c0db9dde286bd9f5003e16a47a8ffb",
       "status": "translated",
@@ -11074,6 +11114,11 @@
       "source_hash": "0d6d55c072be696fc6db17d14db4aec53335fac71e365797adb645f795c49c4b",
       "status": "translated",
       "text": "\\tg[Poipole]Пой..."
+    },
+    "group:24:0d74a3d25a7021d1397052d1d60c2d4bda93976984807bba252fbbaafd66ac16": {
+      "source_hash": "0d74a3d25a7021d1397052d1d60c2d4bda93976984807bba252fbbaafd66ac16",
+      "status": "translated",
+      "text": "А это можно скопировать у нас в городе, просто добавив в начало «Ультра»?"
     },
     "group:24:0d9380242184a24383e676ae34ab30593da77af8af89273d4d144e0f73be5768": {
       "source_hash": "0d9380242184a24383e676ae34ab30593da77af8af89273d4d144e0f73be5768",
@@ -11134,6 +11179,11 @@
       "source_hash": "0e29cfc69aff6bdc849e996ef445f2662c42ff9e2fbf3db4f1f3a5f453713e1e",
       "status": "translated",
       "text": "\\ob\\tg[Sophy]Возвращайся в любое время."
+    },
+    "group:24:0e449b97f94e3a064cd70a220f6eb96c3a973307ff268f7debbd1c73f8ac2a3c": {
+      "source_hash": "0e449b97f94e3a064cd70a220f6eb96c3a973307ff268f7debbd1c73f8ac2a3c",
+      "status": "translated",
+      "text": "Пора на второй раунд!"
     },
     "group:24:0e4eb1ec55d797773601dda0f72dd6485a9508a33cb13910e0cbcc21e2611524": {
       "source_hash": "0e4eb1ec55d797773601dda0f72dd6485a9508a33cb13910e0cbcc21e2611524",
@@ -11255,6 +11305,11 @@
       "status": "translated",
       "text": "Нет??"
     },
+    "group:24:0fa80958522d95aa26b905acf3bff8c76b75c5aab6a6bcf99301ddbaaefe367d": {
+      "source_hash": "0fa80958522d95aa26b905acf3bff8c76b75c5aab6a6bcf99301ddbaaefe367d",
+      "status": "translated",
+      "text": "\\tg[Squishy]Звучит странно... А я ведь только устроился поудобнее в шапке."
+    },
     "group:24:0fa88caac3a90ed21f32e9bbe134b8445fa803e4b5b1a7b1648a23339d5efd6a": {
       "source_hash": "0fa88caac3a90ed21f32e9bbe134b8445fa803e4b5b1a7b1648a23339d5efd6a",
       "status": "translated",
@@ -11274,6 +11329,11 @@
       "source_hash": "0fdec90c340d709b57ccc7cd7f2fb46b9f1b17cce1e4d6bb5191b0e42171c6af",
       "status": "translated",
       "text": "Испеку тебе целый противень!!"
+    },
+    "group:24:0fdf20406162abb59ad811c93dcc2f22077cb0ced95792ade49fc31755333095": {
+      "source_hash": "0fdf20406162abb59ad811c93dcc2f22077cb0ced95792ade49fc31755333095",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Вроде ни царапины... Какое облегчение!"
     },
     "group:24:0fe103a11f7e0f6867af5d653e9a59f9a1d42dff31cab49111692fec8cf49e16": {
       "source_hash": "0fe103a11f7e0f6867af5d653e9a59f9a1d42dff31cab49111692fec8cf49e16",
@@ -11320,6 +11380,11 @@
       "status": "translated",
       "text": "Ты куда?"
     },
+    "group:24:107d6cd5d0c437c93c38e6b1f223ba293fa08d38c6b7a211867908ae9c682193": {
+      "source_hash": "107d6cd5d0c437c93c38e6b1f223ba293fa08d38c6b7a211867908ae9c682193",
+      "status": "translated",
+      "text": "\\tg[Lisa]\\PN, у тебя есть ягоды, которые ему можно дать?"
+    },
     "group:24:10859f6e69dddbb991b56a9cbb5eb62b35a07f34b5ec6efc2d870c44f36a0821": {
       "source_hash": "10859f6e69dddbb991b56a9cbb5eb62b35a07f34b5ec6efc2d870c44f36a0821",
       "status": "translated",
@@ -11349,6 +11414,11 @@
       "source_hash": "11375815cc400527029be400226cc923170d64d8ad03331901b5f7d31419145e",
       "status": "translated",
       "text": "\\tg[Necrozma]С этим ведь наверняка можно что-то сделать? Очень надеюсь!"
+    },
+    "group:24:113db67ec316f60effb93448a3cf9162f7be7ac74ec8407d3d06cb5dcd0957ec": {
+      "source_hash": "113db67ec316f60effb93448a3cf9162f7be7ac74ec8407d3d06cb5dcd0957ec",
+      "status": "translated",
+      "text": "Ещё как! Только вот прозвище..."
     },
     "group:24:114604c77603d23b97026323b41c62a0a7d818948fe27e4d5940992c7cc6480d": {
       "source_hash": "114604c77603d23b97026323b41c62a0a7d818948fe27e4d5940992c7cc6480d",
@@ -11389,6 +11459,11 @@
       "source_hash": "1217139dcc4820b70daaa224a105e8bff35f695f6214c3f3173da788becbe806",
       "status": "translated",
       "text": "Нет сохранённых номеров."
+    },
+    "group:24:121abeb935050c1194b55211a4c3d5874cc588d442ea8464acc1dd8d38c0e67e": {
+      "source_hash": "121abeb935050c1194b55211a4c3d5874cc588d442ea8464acc1dd8d38c0e67e",
+      "status": "translated",
+      "text": "\\tg[Lisa]Да {1} прекрасно себя чувствует. Руки прочь от {2}, извращенец!"
     },
     "group:24:121bab2f7b2a5438fc2b6fec32ab77869915d2fd0cd334cd43c2d5fd58a1cf20": {
       "source_hash": "121bab2f7b2a5438fc2b6fec32ab77869915d2fd0cd334cd43c2d5fd58a1cf20",
@@ -11595,6 +11670,11 @@
       "status": "translated",
       "text": "\\tg[L]Он менял форму. Поэтому видели то одного, то другого, но никогда обоих вместе."
     },
+    "group:24:145987fb4d6ed59c793364af13b08d2f224b20bbef031c6489db6483839fbb86": {
+      "source_hash": "145987fb4d6ed59c793364af13b08d2f224b20bbef031c6489db6483839fbb86",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Я, эм..."
+    },
     "group:24:1485fb0752cbe7e907e707045b81145ca644886c09c74c29b07225726a545ad2": {
       "source_hash": "1485fb0752cbe7e907e707045b81145ca644886c09c74c29b07225726a545ad2",
       "status": "translated",
@@ -11714,6 +11794,11 @@
       "source_hash": "15bdc6a01bb004461ab863ed02b42f14e0f3ff0358d627484c09e7c6d32d0ecf",
       "status": "translated",
       "text": "{1} получает покемона."
+    },
+    "group:24:15d70ad2ad955e6d2107c145a59fb49c6fe5afc12e07a5983714ff7284b7e187": {
+      "source_hash": "15d70ad2ad955e6d2107c145a59fb49c6fe5afc12e07a5983714ff7284b7e187",
+      "status": "translated",
+      "text": "\\tg[Lisa]Наверное..."
     },
     "group:24:15d86240b5e3f18c9c480360873c3b3a818c57e262c76f2e2878be0315869c5a": {
       "source_hash": "15d86240b5e3f18c9c480360873c3b3a818c57e262c76f2e2878be0315869c5a",
@@ -11860,6 +11945,11 @@
       "status": "translated",
       "text": "Могу предложить ${1}.\nПодходит?"
     },
+    "group:24:170bfb9c8af04c0a017aba83161bb274f2a84e2891804dea89a07f3e9b814fed": {
+      "source_hash": "170bfb9c8af04c0a017aba83161bb274f2a84e2891804dea89a07f3e9b814fed",
+      "status": "translated",
+      "text": "\\tg[Gladion]Что за шум... А, снова вы двое."
+    },
     "group:24:17117c0aee22de75e874b6ff420f47e474d9fbb0dae88dcbe11669028c2f414b": {
       "source_hash": "17117c0aee22de75e874b6ff420f47e474d9fbb0dae88dcbe11669028c2f414b",
       "status": "translated",
@@ -11935,6 +12025,11 @@
       "status": "translated",
       "text": "\\obСейчас примерно {1}, а значит, у нас утро!"
     },
+    "group:24:18215249f72a0499b7013d4d3f535304ce6e550b6d97ddedf1e81bc892e863f5": {
+      "source_hash": "18215249f72a0499b7013d4d3f535304ce6e550b6d97ddedf1e81bc892e863f5",
+      "status": "translated",
+      "text": "\\tg[L]Это алтарь Пони. Я слышал, что при определённых условиях здесь можно высвободить огромную силу."
+    },
     "group:24:182754dd521c17f4702d748481136b91c5082a2c6f08703b64e5effc065b013a": {
       "source_hash": "182754dd521c17f4702d748481136b91c5082a2c6f08703b64e5effc065b013a",
       "status": "translated",
@@ -11959,6 +12054,11 @@
       "source_hash": "186348ccc32d56ea02f2ac317553f4c055935e86225d0cef2f546e1ca2360571",
       "status": "translated",
       "text": "Файлов нет."
+    },
+    "group:24:186ea94a825cbbe129e54e1487f4133a001d726ac01001a18777ebd6128f3136": {
+      "source_hash": "186ea94a825cbbe129e54e1487f4133a001d726ac01001a18777ebd6128f3136",
+      "status": "translated",
+      "text": "\\tg[Lisa]Вот именно! По сути, это состязание, чтобы узнать, у кого самые сильные {1}."
     },
     "group:24:18716d0f53c134eb61f24b84de17ac3ee3c66b5df117962386f23783002efa0e": {
       "source_hash": "18716d0f53c134eb61f24b84de17ac3ee3c66b5df117962386f23783002efa0e",
@@ -12095,6 +12195,11 @@
       "status": "translated",
       "text": "Не удалось сохранить игру."
     },
+    "group:24:19cfc025eb252134790a37be013dbcf18e433255fdb75afb5d5bd3b8f6c7927a": {
+      "source_hash": "19cfc025eb252134790a37be013dbcf18e433255fdb75afb5d5bd3b8f6c7927a",
+      "status": "translated",
+      "text": "\\tg[Gladion]Мама дала одну мне, а другую моей сестре. Полагаю, вам нужны обе."
+    },
     "group:24:19d061a962eacf0b22dc058b6c57431de007b7265b3afeb4672b01c09dc0906c": {
       "source_hash": "19d061a962eacf0b22dc058b6c57431de007b7265b3afeb4672b01c09dc0906c",
       "status": "translated",
@@ -12160,6 +12265,11 @@
       "status": "translated",
       "text": "\\tg[Faba]Какого…?"
     },
+    "group:24:1a83c4312ca79706b7033953b1e07517697a3b093096c403a49c4be3317ba7c6": {
+      "source_hash": "1a83c4312ca79706b7033953b1e07517697a3b093096c403a49c4be3317ba7c6",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Другого выхода и правда нет... да?"
+    },
     "group:24:1a869f486535a2cc7247908510d76ac492aac9eb006d677e8d2f5d02d4f403d4": {
       "source_hash": "1a869f486535a2cc7247908510d76ac492aac9eb006d677e8d2f5d02d4f403d4",
       "status": "translated",
@@ -12179,6 +12289,11 @@
       "source_hash": "1aa7052f1bcc1c4b2af096164e2babba400f9640aab7cad39aba2b75efd1ef7c",
       "status": "translated",
       "text": "\\tg[Faba]А-ага…"
+    },
+    "group:24:1aae7346a445b4d295f734831cb05a68c59effdd6e6d2e7399496c09574c0cb4": {
+      "source_hash": "1aae7346a445b4d295f734831cb05a68c59effdd6e6d2e7399496c09574c0cb4",
+      "status": "translated",
+      "text": "Мякиш может стать человеком!?"
     },
     "group:24:1ab7cfdc9e62a53a0f0ae6efed44f3603d3856b16366ad1beaa61ce8bc22c1a9": {
       "source_hash": "1ab7cfdc9e62a53a0f0ae6efed44f3603d3856b16366ad1beaa61ce8bc22c1a9",
@@ -12200,6 +12315,16 @@
       "status": "translated",
       "text": "Осталось: {1}"
     },
+    "group:24:1ae0946fbbd33e093f6f51fe4b51c9e2468db9c78b7d92ad07e6e916d6a525b6": {
+      "source_hash": "1ae0946fbbd33e093f6f51fe4b51c9e2468db9c78b7d92ad07e6e916d6a525b6",
+      "status": "translated",
+      "text": "\\tg[Lisa]Обычно сначала нужно пройти так называемое Испытание островов, но... весь регион только что спасён благодаря тебе. Для тебя наверняка сделают исключение."
+    },
+    "group:24:1ae329114aae2d2670f5550da568c19a49e6fc1c4c05ed7ac082b365d46d7ee4": {
+      "source_hash": "1ae329114aae2d2670f5550da568c19a49e6fc1c4c05ed7ac082b365d46d7ee4",
+      "status": "translated",
+      "text": "Ну, например... человеческая!?"
+    },
     "group:24:1af77ee273cbdaaec500c36db6130612d94fc3450a9b4665433508954070fde9": {
       "source_hash": "1af77ee273cbdaaec500c36db6130612d94fc3450a9b4665433508954070fde9",
       "status": "translated",
@@ -12219,6 +12344,11 @@
       "source_hash": "1b17869e03ecc1b0f86b003c199606eb68eaceb18927e3843a935cf7f6157152",
       "status": "translated",
       "text": "Зима"
+    },
+    "group:24:1b2b19cd1d58a4e52eef30c1fbd1d354f2864fbd04d9ec0e2ce98fb349dfdb6b": {
+      "source_hash": "1b2b19cd1d58a4e52eef30c1fbd1d354f2864fbd04d9ec0e2ce98fb349dfdb6b",
+      "status": "translated",
+      "text": "\\tg[Gladion]Вам больше заняться нечем? Зайгард сеет хаос по всему острову."
     },
     "group:24:1b2d57dd70fdc344b66d39dea320d5b483fdcf0efc08fa166420a9d9fe837afc": {
       "source_hash": "1b2d57dd70fdc344b66d39dea320d5b483fdcf0efc08fa166420a9d9fe837afc",
@@ -12404,6 +12534,11 @@
       "source_hash": "1d57b03259b0a964d44746b96a6d2f56247786fac44ba3d4ec3d10c74081395d",
       "status": "translated",
       "text": "Если снять письмо, его текст будет утерян. Продолжить?"
+    },
+    "group:24:1d640a04b4b23a61a09b7bcffce638bb5f2b7f41c7cefaa8ad08a1281cd9fc81": {
+      "source_hash": "1d640a04b4b23a61a09b7bcffce638bb5f2b7f41c7cefaa8ad08a1281cd9fc81",
+      "status": "translated",
+      "text": "\\tg[L]А к вам... у меня есть просьба, если не возражаете."
     },
     "group:24:1d6521cb5b0a753a96e502404ba9d00a84f76b921f8e346491e6bd301ab60df7": {
       "source_hash": "1d6521cb5b0a753a96e502404ba9d00a84f76b921f8e346491e6bd301ab60df7",
@@ -12610,6 +12745,11 @@
       "status": "translated",
       "text": "\\ob\\tg[Gladion]Попробуй. Хочу посмотреть на тебя в деле."
     },
+    "group:24:2018a4740fc6b65eaf8385151773aa2434b5e82f53605c2c0a5f6b37a39ea4e1": {
+      "source_hash": "2018a4740fc6b65eaf8385151773aa2434b5e82f53605c2c0a5f6b37a39ea4e1",
+      "status": "translated",
+      "text": "\\ib\\tg[L]Это вы двое. Удалось осуществить ваш план?"
+    },
     "group:24:2022579f82a1ed70f98fef02c9225024baa9237596ce1c77b546bddd452e57a1": {
       "source_hash": "2022579f82a1ed70f98fef02c9225024baa9237596ce1c77b546bddd452e57a1",
       "status": "translated",
@@ -12669,6 +12809,11 @@
       "source_hash": "20ae527aa121ba973cd8839c7c61622faaef55413ee14aa26be9886097bc0eab",
       "status": "translated",
       "text": "Это ультраредкая вещь! Её перестали выпускать сразу после первой партии"
+    },
+    "group:24:20ba9e5919c161da2c813b6804e3e16d24f6b96ff36e90dc834d80968d53d197": {
+      "source_hash": "20ba9e5919c161da2c813b6804e3e16d24f6b96ff36e90dc834d80968d53d197",
+      "status": "translated",
+      "text": "Я зову его Мякишем."
     },
     "group:24:20c30cf70892fe24ba978dc05fe76b1b8c9c442d96b1eaa7c5ab9b2cb8383475": {
       "source_hash": "20c30cf70892fe24ba978dc05fe76b1b8c9c442d96b1eaa7c5ab9b2cb8383475",
@@ -12830,6 +12975,11 @@
       "status": "translated",
       "text": "Там начальник меня не найдёт"
     },
+    "group:24:226703dad6d5e33241342f98edc042d418dbf83987c70cfee731cb79b654313c": {
+      "source_hash": "226703dad6d5e33241342f98edc042d418dbf83987c70cfee731cb79b654313c",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Но сейчас... так будет лучше. Вам будет спокойнее, ведь \\PN сможет меня контролировать."
+    },
     "group:24:226c25ccb606086403ae721d98e868d1ac48af24a653d64beca55a7f4690deea": {
       "source_hash": "226c25ccb606086403ae721d98e868d1ac48af24a653d64beca55a7f4690deea",
       "status": "translated",
@@ -12874,6 +13024,11 @@
       "source_hash": "22d4a8b6e488b95d7f6b79b21159bb765c49ab0f10044c337871d531c58718e5",
       "status": "translated",
       "text": "\\tg[{1}]Т-ты и правда всех угадываешь…"
+    },
+    "group:24:22dee8790e0357ad8a06966e8f3ca3140445192ecd5b6236e534e3632bb04e6e": {
+      "source_hash": "22dee8790e0357ad8a06966e8f3ca3140445192ecd5b6236e534e3632bb04e6e",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Пожалуйста, береги себя!"
     },
     "group:24:22e7c250627b399220c44c55fc92c46256fe62da4be74ea80960f9a1fc3dd6f0": {
       "source_hash": "22e7c250627b399220c44c55fc92c46256fe62da4be74ea80960f9a1fc3dd6f0",
@@ -13160,6 +13315,11 @@
       "status": "translated",
       "text": "Снег прекратился."
     },
+    "group:24:26669c03c2b5421545f455a562ee3e9502b0ea14b8ced6a624ec19ab4d9eacf5": {
+      "source_hash": "26669c03c2b5421545f455a562ee3e9502b0ea14b8ced6a624ec19ab4d9eacf5",
+      "status": "translated",
+      "text": "\\ob\\tg[Necrozma]Теперь я понимаю: пусть я когда-то и принёс свет Алоле, неудивительно, что меня сочли чудовищем."
+    },
     "group:24:266990c70f61449fbcdb95db3756d73134cbe26b9b2f27a5ea65b90aab7d07d6": {
       "source_hash": "266990c70f61449fbcdb95db3756d73134cbe26b9b2f27a5ea65b90aab7d07d6",
       "status": "translated",
@@ -13260,6 +13420,11 @@
       "status": "translated",
       "text": "ЗАЩИТА"
     },
+    "group:24:275fbb78a70869920254775ac50e2e29076309ef6069ec6a1c8f1f8cfe1a419f": {
+      "source_hash": "275fbb78a70869920254775ac50e2e29076309ef6069ec6a1c8f1f8cfe1a419f",
+      "status": "translated",
+      "text": "\\tg[Lisa]М-м-м... Понятно. Ну что мне с тобой делать?"
+    },
     "group:24:279720c02ecf28d0f97d56f21a283870a7b1b75d59cb4616e2965344f7a03a72": {
       "source_hash": "279720c02ecf28d0f97d56f21a283870a7b1b75d59cb4616e2965344f7a03a72",
       "status": "translated",
@@ -13300,6 +13465,11 @@
       "status": "translated",
       "text": "Странности?.."
     },
+    "group:24:27d234eb35ec636ddb864e7d0c943894a3c1714e7a2f90becfb485e89a50722d": {
+      "source_hash": "27d234eb35ec636ddb864e7d0c943894a3c1714e7a2f90becfb485e89a50722d",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Ну что... выберешь для меня покебол?"
+    },
     "group:24:27fe9dcef31d5c165dd690a24d60f5f3eac65803a9ef7451db8face4729eb710": {
       "source_hash": "27fe9dcef31d5c165dd690a24d60f5f3eac65803a9ef7451db8face4729eb710",
       "status": "translated",
@@ -13324,6 +13494,11 @@
       "source_hash": "284fa27c4af163d5eb2ba5beb5b234aea84e7cddc21bd575be2b28541c617d47",
       "status": "translated",
       "text": "Не заставляй меня ждать."
+    },
+    "group:24:28572b8d46f81f98169560c894c933b923fcac17e297a8146ceb382395f8f89b": {
+      "source_hash": "28572b8d46f81f98169560c894c933b923fcac17e297a8146ceb382395f8f89b",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Какого... Откуда такая силища!?"
     },
     "group:24:285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe": {
       "source_hash": "285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe",
@@ -13355,6 +13530,11 @@
       "status": "translated",
       "text": "Новая игра"
     },
+    "group:24:290d72e724bf0bfe7f223a77545580d2dd1593427144f710376dd89ffcaa9244": {
+      "source_hash": "290d72e724bf0bfe7f223a77545580d2dd1593427144f710376dd89ffcaa9244",
+      "status": "translated",
+      "text": "\\tg[Lisa]Признаю, тогда я поступила, ну, совсем безрассудно. Хотела показать своему ребёнку мир, полный света, и старалась сделать всё как можно гуманнее."
+    },
     "group:24:291d2a97565f2e9c3316bc5251922883bf205e277124f408875d30ffd6a5d92f": {
       "source_hash": "291d2a97565f2e9c3316bc5251922883bf205e277124f408875d30ffd6a5d92f",
       "status": "translated",
@@ -13379,6 +13559,11 @@
       "source_hash": "293860d6b1980959a557908dc54e7e6da75e60c5e3a8b4be80451aac9cd3e1e0",
       "status": "translated",
       "text": "\\tg[Lusamine]Ой, прости! Не стоит мне говорить с тобой о таком. Что там было ещё…"
+    },
+    "group:24:295ee4743a72b169e63634af95048f18a0e92df7b73d0d1ca4d7d2d6ba922170": {
+      "source_hash": "295ee4743a72b169e63634af95048f18a0e92df7b73d0d1ca4d7d2d6ba922170",
+      "status": "translated",
+      "text": "\\tg[Lisa]Но в его состоянии это было слишком рискованно. PRSM не только давала ему шанс вернуть прежнюю форму, но и должна была заменить его, если он окончательно потеряет рассудок."
     },
     "group:24:29666396db632aa6f6e9c4ef8473f5d7fb07e8ce84c7f14801e6a762b8c52078": {
       "source_hash": "29666396db632aa6f6e9c4ef8473f5d7fb07e8ce84c7f14801e6a762b8c52078",
@@ -13564,6 +13749,11 @@
       "source_hash": "2b2032daccbc7be5665e0fd8ced9a447568bfb4a465796175e4d51420ac540e7",
       "status": "translated",
       "text": "Провокация больше не действует на {1}!"
+    },
+    "group:24:2b2e01110849f0c8416b041ee1ab822bcf8c7739cbb740c658c017b751ebb10d": {
+      "source_hash": "2b2e01110849f0c8416b041ee1ab822bcf8c7739cbb740c658c017b751ebb10d",
+      "status": "translated",
+      "text": "\\tg[Squishy]Конечно. Прости за всё беспокойство и спасибо. Собирать клетки, наверное, было утомительно."
     },
     "group:24:2b3c1349494eaf75a53d61c1cf3a1b47a32982d4307bf0d688912ecfa6c7d9c6": {
       "source_hash": "2b3c1349494eaf75a53d61c1cf3a1b47a32982d4307bf0d688912ecfa6c7d9c6",
@@ -13755,6 +13945,16 @@
       "status": "translated",
       "text": "Выбери предмет для обмена."
     },
+    "group:24:2df04462e496f7fa65b23d7b7fe4a44855043d05aa6b551c25395afc53c8b016": {
+      "source_hash": "2df04462e496f7fa65b23d7b7fe4a44855043d05aa6b551c25395afc53c8b016",
+      "status": "translated",
+      "text": "\\tg[Lisa]...значит, выбор пал на то, чего я хотела с самого начала. Да?"
+    },
+    "group:24:2e09ecf300ed633dea8de48aa16f58b40f618a13a6552bb75c055467a0aca461": {
+      "source_hash": "2e09ecf300ed633dea8de48aa16f58b40f618a13a6552bb75c055467a0aca461",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Вообще-то да! Я не против!"
+    },
     "group:24:2e0e960ab3204127b1dce399c9984c81f52a79f4d85cb0c3afddcfcfe8a2b48c": {
       "source_hash": "2e0e960ab3204127b1dce399c9984c81f52a79f4d85cb0c3afddcfcfe8a2b48c",
       "status": "translated",
@@ -13870,6 +14070,11 @@
       "status": "translated",
       "text": "А для чего плейлисты?"
     },
+    "group:24:2f8bab31c3241cc53d3647075160f4241ded15aef3772bb2e311424e84f36268": {
+      "source_hash": "2f8bab31c3241cc53d3647075160f4241ded15aef3772bb2e311424e84f36268",
+      "status": "translated",
+      "text": "Кажется, ему удобно у меня в шапке."
+    },
     "group:24:2f8dbca46d16221a7b0f21845e75f6c7730360532ac0e7e545e8fb523a2187c5": {
       "source_hash": "2f8dbca46d16221a7b0f21845e75f6c7730360532ac0e7e545e8fb523a2187c5",
       "status": "translated",
@@ -13909,6 +14114,11 @@
       "source_hash": "2fda3ff3a5e3d098c2483a0c66f1a8f66d3be28d611f1794a3d23452cfa32f86",
       "status": "translated",
       "text": "[НОВЫЙ ПРЕДМЕТ]"
+    },
+    "group:24:2fdbd77e54a4f80696e124d2ea196a5093dadc0d9983e91b28a8b468f8a293a3": {
+      "source_hash": "2fdbd77e54a4f80696e124d2ea196a5093dadc0d9983e91b28a8b468f8a293a3",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Ты, наверное, знаешь, что Солгалео и Лунала — ультрачудовища, в которых заключено огромное количество света. Вот я и... набросился на Луналу и поглотил её силу."
     },
     "group:24:2fe396779f417761286023b2939595b89b2f60af7fbd6b2115819f6dfea3cecd": {
       "source_hash": "2fe396779f417761286023b2939595b89b2f60af7fbd6b2115819f6dfea3cecd",
@@ -13995,6 +14205,11 @@
       "status": "translated",
       "text": "Форма тела: {1}!"
     },
+    "group:24:307f386c3cee415f01b1768f2f4814ea2393fa01c01e8fca72f4e4bb510873ec": {
+      "source_hash": "307f386c3cee415f01b1768f2f4814ea2393fa01c01e8fca72f4e4bb510873ec",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Э-это просто нелепо..."
+    },
     "group:24:307f79893168f438062c24c0b6e8d68f2d11f0fb183188c4131d8f801878ed83": {
       "source_hash": "307f79893168f438062c24c0b6e8d68f2d11f0fb183188c4131d8f801878ed83",
       "status": "translated",
@@ -14059,6 +14274,11 @@
       "source_hash": "313edb6a9c80768a6b07ba2586c7277968c6d5449ab310084b5156c7ed6eed5e",
       "status": "translated",
       "text": "Характеристика «{2}» у {1} уже на минимуме!"
+    },
+    "group:24:3146cf355d6b4483318c8a50446f57b4c6c27a69b4e2acaf18e64082c8f8d74d": {
+      "source_hash": "3146cf355d6b4483318c8a50446f57b4c6c27a69b4e2acaf18e64082c8f8d74d",
+      "status": "translated",
+      "text": "\\tg[Lisa]Как ты можешь ему так доверять!? Ты же знаешь, сколько мы из-за него пережили!"
     },
     "group:24:314b8dffae8c2b6c210d7ecb4e599644ccf0917e367a15989fdcd92c6c4f0f13": {
       "source_hash": "314b8dffae8c2b6c210d7ecb4e599644ccf0917e367a15989fdcd92c6c4f0f13",
@@ -14159,6 +14379,11 @@
       "source_hash": "325b51cf8a57484df01951e0859dc2c5fa70758843419983c840433863c8c190",
       "status": "translated",
       "text": "\\ib\\tg[???]Ах ты, вредное создание! Я заметил это первым!"
+    },
+    "group:24:3281c6d4dfb68ae221dfb839439bc35ca420b97410cd6b4890a304b45dcde449": {
+      "source_hash": "3281c6d4dfb68ae221dfb839439bc35ca420b97410cd6b4890a304b45dcde449",
+      "status": "translated",
+      "text": "\\tg[Necrozma]\\PN, беги! Немедленно!"
     },
     "group:24:328559f8b1b44a9ec77dc83be4c924fceae5ed137b75d4b4ac850e70c2a84822": {
       "source_hash": "328559f8b1b44a9ec77dc83be4c924fceae5ed137b75d4b4ac850e70c2a84822",
@@ -14320,6 +14545,11 @@
       "status": "translated",
       "text": "Белый"
     },
+    "group:24:349f0e4e6a5bb55b425c0548e68ae95ca17c710255a537f3359c7615b6bd018f": {
+      "source_hash": "349f0e4e6a5bb55b425c0548e68ae95ca17c710255a537f3359c7615b6bd018f",
+      "status": "translated",
+      "text": "Мы пытаемся его сюда выманить."
+    },
     "group:24:34a190224ae2abe44f4843ab5d75f7e2093da8404e9d2515eec0a980fa31ba65": {
       "source_hash": "34a190224ae2abe44f4843ab5d75f7e2093da8404e9d2515eec0a980fa31ba65",
       "status": "translated",
@@ -14415,6 +14645,16 @@
       "status": "translated",
       "text": "Яд больше не действует на {1}!"
     },
+    "group:24:35dd32de6244e298a2b9933519d91922ff8d15689ae3ab818f5e5ea200500de8": {
+      "source_hash": "35dd32de6244e298a2b9933519d91922ff8d15689ae3ab818f5e5ea200500de8",
+      "status": "translated",
+      "text": "\\tg[L]Некрозма, \\PN... пожалуйста, помогите Зайгарду."
+    },
+    "group:24:35dfb8d1ad8274e9ae600188d1b73e070d5bc0c7a7c3589e9e56ee9a66db1818": {
+      "source_hash": "35dfb8d1ad8274e9ae600188d1b73e070d5bc0c7a7c3589e9e56ee9a66db1818",
+      "status": "translated",
+      "text": "\\tg[Lisa]...Поверить не могу..."
+    },
     "group:24:35ef82c630b160476766ced4949bfa8f40ac7af8de0757ee2e853206c35a2036": {
       "source_hash": "35ef82c630b160476766ced4949bfa8f40ac7af8de0757ee2e853206c35a2036",
       "status": "translated",
@@ -14429,6 +14669,11 @@
       "source_hash": "35fbd5126da2b4cd6dfdca957942c9687c8e85a6274149bdb29f7db797257b83",
       "status": "translated",
       "text": "Определяем, кто ходит первым…"
+    },
+    "group:24:362b95226e2060572dd5c180849fcfbe664b9007d4f8047c2feb861480f78c75": {
+      "source_hash": "362b95226e2060572dd5c180849fcfbe664b9007d4f8047c2feb861480f78c75",
+      "status": "translated",
+      "text": "\\tg[Lisa]Ой, и если вдруг захочется, приходи крепко обнять маму, ладно? Мне так хочется проводить с тобой больше времени!"
     },
     "group:24:363332de6e6376ae39ab7972e4645af14a9d348bc7522f3fcecec600fb03b0e2": {
       "source_hash": "363332de6e6376ae39ab7972e4645af14a9d348bc7522f3fcecec600fb03b0e2",
@@ -14595,6 +14840,11 @@
       "status": "translated",
       "text": "Яйцо"
     },
+    "group:24:37d9d04819495bfa8981f9c5db34853327b31d7a42b0f68241eadcac4c999fba": {
+      "source_hash": "37d9d04819495bfa8981f9c5db34853327b31d7a42b0f68241eadcac4c999fba",
+      "status": "translated",
+      "text": "\\tg[Squishy]...Да."
+    },
     "group:24:37db46f3e587a7e30b83a2916cfd6504c745ba704e3aad6e5c46bd7026026740": {
       "source_hash": "37db46f3e587a7e30b83a2916cfd6504c745ba704e3aad6e5c46bd7026026740",
       "status": "translated",
@@ -14670,6 +14920,11 @@
       "status": "translated",
       "text": "Посмотреть команду"
     },
+    "group:24:389531deb38957d2de9f83d6b32f96463f3c56bd0e4b83188da3e362c4b78137": {
+      "source_hash": "389531deb38957d2de9f83d6b32f96463f3c56bd0e4b83188da3e362c4b78137",
+      "status": "translated",
+      "text": "\\ib\\ob\\tg[Necrozma]Что-то не так? Не стесняйся..."
+    },
     "group:24:38bb423dcac497de7741a6dbbe1d8524a4953be1e3a5db2000d6db0c2a195d85": {
       "source_hash": "38bb423dcac497de7741a6dbbe1d8524a4953be1e3a5db2000d6db0c2a195d85",
       "status": "translated",
@@ -14740,6 +14995,16 @@
       "status": "translated",
       "text": "Дай ещё!!"
     },
+    "group:24:396afe68e54b77dce634b6473be73861024418b0f627fba0437a542c04636711": {
+      "source_hash": "396afe68e54b77dce634b6473be73861024418b0f627fba0437a542c04636711",
+      "status": "translated",
+      "text": "\\tg[Gladion]Она у тебя!? Хм... значит, сестра тоже тебе доверяет."
+    },
+    "group:24:396f988daabca08a15cf9cd6f6cf49ca4f65c42f6c704583232ecedf06ec6094": {
+      "source_hash": "396f988daabca08a15cf9cd6f6cf49ca4f65c42f6c704583232ecedf06ec6094",
+      "status": "translated",
+      "text": "\\tg[Necrozma]А я, честно говоря, совсем не против. Я в буквальном смысле обязан {1} жизнью."
+    },
     "group:24:3972d0ee30deee529be8cd5b89332321b623e68b23942daaf372d71479677a63": {
       "source_hash": "3972d0ee30deee529be8cd5b89332321b623e68b23942daaf372d71479677a63",
       "status": "translated",
@@ -14759,6 +15024,11 @@
       "source_hash": "3999ded6cf63d600c911b6d6864e745be01b7e248bdab279ebd5e605c25a4106",
       "status": "translated",
       "text": "{1} накапливает энергию!"
+    },
+    "group:24:39a58e9fe80e2c2a71e438a01bf79d34ac742bb1761afe3311a494de75f4506a": {
+      "source_hash": "39a58e9fe80e2c2a71e438a01bf79d34ac742bb1761afe3311a494de75f4506a",
+      "status": "translated",
+      "text": "Почему в этой игре нет критической поимки!?"
     },
     "group:24:39b3b85b4096e5f838c5267a1f830624fac2ac87d066d06f626a5266cf3b3263": {
       "source_hash": "39b3b85b4096e5f838c5267a1f830624fac2ac87d066d06f626a5266cf3b3263",
@@ -14810,6 +15080,11 @@
       "status": "translated",
       "text": "Часто клюёт носом."
     },
+    "group:24:3a15f0b670918faf8d1f858b933af92304f678bc1a6c2fa5d52e5a3b98dfe5b8": {
+      "source_hash": "3a15f0b670918faf8d1f858b933af92304f678bc1a6c2fa5d52e5a3b98dfe5b8",
+      "status": "translated",
+      "text": "\\tg[Lusamine]Кто-нибудь должен сказать ему, что в Раю Эфира глушат сигнал покеболов..."
+    },
     "group:24:3a1a58084506e808b9ded7cd6a57d595c70c132b834e8910f5926a78c0e60fe9": {
       "source_hash": "3a1a58084506e808b9ded7cd6a57d595c70c132b834e8910f5926a78c0e60fe9",
       "status": "translated",
@@ -14845,6 +15120,11 @@
       "status": "translated",
       "text": "От чего ты улыбаешься?"
     },
+    "group:24:3a59a37816892359d9af8e2b39a2a289e11e3a67ca2dff5a918464abf7dacbc7": {
+      "source_hash": "3a59a37816892359d9af8e2b39a2a289e11e3a67ca2dff5a918464abf7dacbc7",
+      "status": "translated",
+      "text": "\\tg[Squishy]...Спасибо. Пусть будет так, если это поможет тебе каждый раз произносить имя правильно..."
+    },
     "group:24:3a7d9d63701440717cfce00d74c01839ebacdf439d7c3f288a53aa948f56b201": {
       "source_hash": "3a7d9d63701440717cfce00d74c01839ebacdf439d7c3f288a53aa948f56b201",
       "status": "translated",
@@ -14854,6 +15134,11 @@
       "source_hash": "3a7e04ef2e843db6b2997dde1f7632e0e52d76286516a5095808bd085a7fb961",
       "status": "translated",
       "text": "\\tg[Necrozma]Да, так просто."
+    },
+    "group:24:3a87c9481cd35f824d7630017507b2eee9de1402b22677673cd82e853a483290": {
+      "source_hash": "3a87c9481cd35f824d7630017507b2eee9de1402b22677673cd82e853a483290",
+      "status": "translated",
+      "text": "\\tg[L]Вы одолели меня в бою... и раз теперь Зайгард с вами, я хочу, чтобы вы взяли это."
     },
     "group:24:3aa320409f1168c138dd29ed47dd77b3b8a8cc0ac2d2885dd6540fe994604101": {
       "source_hash": "3aa320409f1168c138dd29ed47dd77b3b8a8cc0ac2d2885dd6540fe994604101",
@@ -15035,10 +15320,20 @@
       "status": "translated",
       "text": "{1} не может применить «{2}» из-за Запрета лечения!"
     },
+    "group:24:3c6c0ce3dbb49d453c63fb01dc21d7d9da899f098aa304557409e7e40e311e74": {
+      "source_hash": "3c6c0ce3dbb49d453c63fb01dc21d7d9da899f098aa304557409e7e40e311e74",
+      "status": "translated",
+      "text": "\\tg[Lisa]...Что, прости!?"
+    },
     "group:24:3c7355642e443c6b45111861adf66c604c0cd4d1bf7b25525c153f44080c8b9d": {
       "source_hash": "3c7355642e443c6b45111861adf66c604c0cd4d1bf7b25525c153f44080c8b9d",
       "status": "translated",
       "text": "Удачи!"
+    },
+    "group:24:3c7dc4ace3527111fadc56da4d30a1b3cc224da5bfef88242f7aec68e5defe3f": {
+      "source_hash": "3c7dc4ace3527111fadc56da4d30a1b3cc224da5bfef88242f7aec68e5defe3f",
+      "status": "translated",
+      "text": "\\tg[L]Хм. Если и доступна, то об этом нигде не писали. На такое может ответить только сам Зайгард."
     },
     "group:24:3c8a6b4e9812026c194b27168c1362994de1e4cd161033409cab02724208212b": {
       "source_hash": "3c8a6b4e9812026c194b27168c1362994de1e4cd161033409cab02724208212b",
@@ -15129,6 +15424,11 @@
       "source_hash": "3d67a54593e9806a43b6d992c1149d9616b402fc16478993d656c8e9903fca6f",
       "status": "translated",
       "text": "О нет! Я оставил дома свою карточку SSR «Сияющий Лидер»!"
+    },
+    "group:24:3d833e4ad5c6ce50dbfe91d9a76babaafeb62baddb83f52a97f4ebe0cbcc6408": {
+      "source_hash": "3d833e4ad5c6ce50dbfe91d9a76babaafeb62baddb83f52a97f4ebe0cbcc6408",
+      "status": "translated",
+      "text": "Мама положила трубку."
     },
     "group:24:3d8743dd14ba4d421188fc1a635ceac1d305a21eccc47d433e2db25569ad2f20": {
       "source_hash": "3d8743dd14ba4d421188fc1a635ceac1d305a21eccc47d433e2db25569ad2f20",
@@ -15490,6 +15790,11 @@
       "status": "translated",
       "text": "\\tg[Necrozma]М-м... Неужели меня так легко раскусить? Или мы уже столько времени вместе, что ты меня так хорошо знаешь?"
     },
+    "group:24:415635bc1e80b0f0fd16b26502cfbe5baf49db4b70b0bdb7e7b5071fe22171c0": {
+      "source_hash": "415635bc1e80b0f0fd16b26502cfbe5baf49db4b70b0bdb7e7b5071fe22171c0",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Чёрт... почему этот проклятый браслет не снимается!? Если мы его не остановим, вся Алола...!"
+    },
     "group:24:415637146e867eb2fd6c12e9f4d53c9683ceb977a1ced64219764a2c489f854a": {
       "source_hash": "415637146e867eb2fd6c12e9f4d53c9683ceb977a1ced64219764a2c489f854a",
       "status": "translated",
@@ -15504,6 +15809,11 @@
       "source_hash": "4197ade42e93267caa92dc4551c7fb21afcc38f5b11d02fa9bdf7c64c02bed31",
       "status": "translated",
       "text": "Держит {1}, днём"
+    },
+    "group:24:41a01cf4a7d7acbebb85e440ac99350add1c37d723157d527583656bf344fae3": {
+      "source_hash": "41a01cf4a7d7acbebb85e440ac99350add1c37d723157d527583656bf344fae3",
+      "status": "translated",
+      "text": "\\tg[Squishy]Ну что, нравится?"
     },
     "group:24:41a45f5affbfb9c448e3b2ed90ef23622b7ec59edca7dfd33ca01a3b3ed11aef": {
       "source_hash": "41a45f5affbfb9c448e3b2ed90ef23622b7ec59edca7dfd33ca01a3b3ed11aef",
@@ -15584,6 +15894,11 @@
       "source_hash": "4291980cfb23ce9c645a4f8d4aaea9bff716f638c95f7d9261a92575e59c442b",
       "status": "translated",
       "text": "Доставь $200 000."
+    },
+    "group:24:4292ca50db3cd2d5804a65c99fca86a3e637304131bd129ed17cda3a3ef342cc": {
+      "source_hash": "4292ca50db3cd2d5804a65c99fca86a3e637304131bd129ed17cda3a3ef342cc",
+      "status": "translated",
+      "text": "\\ob\\tg[Necrozma]Сыграем вместе, \\PN!"
     },
     "group:24:42c08fa44000ac9dc77452ec6e94a2e088aeba8f6521ef8cfc6ab8645e796ba9": {
       "source_hash": "42c08fa44000ac9dc77452ec6e94a2e088aeba8f6521ef8cfc6ab8645e796ba9",
@@ -15700,6 +16015,11 @@
       "status": "translated",
       "text": "Да, пожалуйста!"
     },
+    "group:24:447a40bd94651fc3a1b7bd7f789ce1504e5a69db5801011fa2af7e0e3e659697": {
+      "source_hash": "447a40bd94651fc3a1b7bd7f789ce1504e5a69db5801011fa2af7e0e3e659697",
+      "status": "translated",
+      "text": "\\tg[Necrozma]ЭЙ!"
+    },
     "group:24:447f6ba4e9fe096a1a182d7ad0dd46632d94b60d62d26f652aa1c78c398fd38d": {
       "source_hash": "447f6ba4e9fe096a1a182d7ad0dd46632d94b60d62d26f652aa1c78c398fd38d",
       "status": "translated",
@@ -15759,6 +16079,11 @@
       "source_hash": "4549586c5010a935fe9c02a1eb506eb7cd9d8fdb4b8b62d062b51926a5a0491b",
       "status": "translated",
       "text": "Во время экспериментов он всё норовил назвать каждую женщину «прекрасной дамой» или что-то вроде того"
+    },
+    "group:24:4573bc4cd9591bd008fd82992d17b5f197a151e01ee20a87bcba01c7a3508607": {
+      "source_hash": "4573bc4cd9591bd008fd82992d17b5f197a151e01ee20a87bcba01c7a3508607",
+      "status": "translated",
+      "text": "Если Некрозма не вмешается, весь регион будет разрушен!"
     },
     "group:24:45854564c430ba51126724655c203e622e78c8a0fd240efe09794a59ef63c666": {
       "source_hash": "45854564c430ba51126724655c203e622e78c8a0fd240efe09794a59ef63c666",
@@ -15920,6 +16245,11 @@
       "status": "translated",
       "text": "\\tg[Arvio]Без проблем! Здесь всё то, что тебе уже попадалось в сундуках!"
     },
+    "group:24:47c9ccce2ea6683384a36f04536517ca465d3c9954ccbe7c67df0c15d88031fd": {
+      "source_hash": "47c9ccce2ea6683384a36f04536517ca465d3c9954ccbe7c67df0c15d88031fd",
+      "status": "translated",
+      "text": "\\tg[Lisa]И... в глубине души я знаю, что ты ничего этого не хотел."
+    },
     "group:24:47cae86128fffa5bbe7fd5f73fd8946971982402459869b50938f48239dd9b71": {
       "source_hash": "47cae86128fffa5bbe7fd5f73fd8946971982402459869b50938f48239dd9b71",
       "status": "translated",
@@ -15954,6 +16284,11 @@
       "source_hash": "481612b130dcae673888ae95d309d45a8180932929b6caa99f317665299ab274",
       "status": "translated",
       "text": "Разрешаю обращаться к ПРОФЕССИОНАЛУ, то есть ко мне"
+    },
+    "group:24:4816717ee36c0674ccd9ce3a9c1f0696c0fa4ea20ea74f47bd9d3e0f2e303d2e": {
+      "source_hash": "4816717ee36c0674ccd9ce3a9c1f0696c0fa4ea20ea74f47bd9d3e0f2e303d2e",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Эй, хватит! Так меня не поймать!"
     },
     "group:24:4833957e69e1ae5f457e274f2e5b3a8dfa21a9c56ab4839b4b94b2cb9f9e3e74": {
       "source_hash": "4833957e69e1ae5f457e274f2e5b3a8dfa21a9c56ab4839b4b94b2cb9f9e3e74",
@@ -16145,6 +16480,11 @@
       "status": "translated",
       "text": "\\ib\\obТвоя очередь!\\wtnp[5]"
     },
+    "group:24:4a4633bc30dcf805eab2730d79896e74ffc35f2c6685ba262286205052b32bad": {
+      "source_hash": "4a4633bc30dcf805eab2730d79896e74ffc35f2c6685ba262286205052b32bad",
+      "status": "translated",
+      "text": "\\tg[L]С его помощью Зайгард сможет переключаться между формами 10% и 50%."
+    },
     "group:24:4a77ecfc6f1c06b00aa687de679b09a1c37c7fe6514494ae2257db3c215a2d53": {
       "source_hash": "4a77ecfc6f1c06b00aa687de679b09a1c37c7fe6514494ae2257db3c215a2d53",
       "status": "translated",
@@ -16240,6 +16580,11 @@
       "status": "translated",
       "text": "Эффект «{2}» у {1} предотвращает отравление!"
     },
+    "group:24:4b8e777021077a43d8e93948f1ee14f4abd1858d173231ca59e06fb779740456": {
+      "source_hash": "4b8e777021077a43d8e93948f1ee14f4abd1858d173231ca59e06fb779740456",
+      "status": "translated",
+      "text": "Это заслуга Некрозмы."
+    },
     "group:24:4b9edc1dee0b7c8033a6e987a1060bf46dd1ea0047bd1c63228fe757598878d5": {
       "source_hash": "4b9edc1dee0b7c8033a6e987a1060bf46dd1ea0047bd1c63228fe757598878d5",
       "status": "translated",
@@ -16289,6 +16634,11 @@
       "source_hash": "4c3b8a448f4e9186f98948c9b78ab9bd357e9a424cdcd45a1de4a60541be442d",
       "status": "translated",
       "text": "Все противники"
+    },
+    "group:24:4c406d93964fe28590df8c537cdbd14b8901b11108be819c3341d63b234050d1": {
+      "source_hash": "4c406d93964fe28590df8c537cdbd14b8901b11108be819c3341d63b234050d1",
+      "status": "translated",
+      "text": "\\ib\\obНекрозма пойман!"
     },
     "group:24:4c543ba372462d1e6551ad8579fd475c9da6cb6ae5e4c4703534be43fbb10eb5": {
       "source_hash": "4c543ba372462d1e6551ad8579fd475c9da6cb6ae5e4c4703534be43fbb10eb5",
@@ -16585,6 +16935,11 @@
       "status": "translated",
       "text": "\\tg[Necrozma]Больно... Как же больно... Прекратите, пожалуйста..."
     },
+    "group:24:50313a6608eaa833a3dce0fb8dcacc10b62b1019efbff11b1f7b0463033502ee": {
+      "source_hash": "50313a6608eaa833a3dce0fb8dcacc10b62b1019efbff11b1f7b0463033502ee",
+      "status": "translated",
+      "text": "Теперь тебе совсем не подходит это имя..."
+    },
     "group:24:503fe90bdf615657093b4ccaef5ddfbe450023af22f1bef48214b80c1a0f6025": {
       "source_hash": "503fe90bdf615657093b4ccaef5ddfbe450023af22f1bef48214b80c1a0f6025",
       "status": "translated",
@@ -16655,6 +17010,11 @@
       "status": "translated",
       "text": "Ультраказино"
     },
+    "group:24:50fc15270a5d2fa9219954247d97a8f6c7d31c8b8713dabf6eeeffae6ff0432b": {
+      "source_hash": "50fc15270a5d2fa9219954247d97a8f6c7d31c8b8713dabf6eeeffae6ff0432b",
+      "status": "translated",
+      "text": "\\tg[L]Что ж, удачи. Зайгард рыщет по всему острову. Если хотите с ним встретиться, нужно как-то привлечь его внимание."
+    },
     "group:24:5131e391be1cfbbb094691257323b4bb1b24f0922bd155ff3ce2c516385a958f": {
       "source_hash": "5131e391be1cfbbb094691257323b4bb1b24f0922bd155ff3ce2c516385a958f",
       "status": "translated",
@@ -16699,6 +17059,11 @@
       "source_hash": "51e03815cd7420da4b71918f408e35bea74fb371fea22172c91c54a106094a1f",
       "status": "translated",
       "text": "Ага, вижу…"
+    },
+    "group:24:51eacb599582da285b560bcfc1318b2c99fd1fd275a3ab3818b3bd95bb39110d": {
+      "source_hash": "51eacb599582da285b560bcfc1318b2c99fd1fd275a3ab3818b3bd95bb39110d",
+      "status": "translated",
+      "text": "\\ib\\tg[Necrozma]...\\PN, я видел твой бой с PRSM. Я знаю, что тебе по силам. Но всё же..."
     },
     "group:24:51eeaf9f145f9682689c1dc54466c67448a5b5c869bc40754fd9477236e325fc": {
       "source_hash": "51eeaf9f145f9682689c1dc54466c67448a5b5c869bc40754fd9477236e325fc",
@@ -16840,6 +17205,11 @@
       "status": "translated",
       "text": "\\tg[Faba]Невероятно! Вы невыносимы! Все до единого!"
     },
+    "group:24:53f85ca9a05aef3f7f3417f4868c50a5dca23d2043c4437faa8764b3dbfe54d2": {
+      "source_hash": "53f85ca9a05aef3f7f3417f4868c50a5dca23d2043c4437faa8764b3dbfe54d2",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Только что сам отвалился. Наверное, твоя мама что-то сделала."
+    },
     "group:24:5402b8d1289ac4739efb1ba540238652d48fe684171975f9d8488923837b5e69": {
       "source_hash": "5402b8d1289ac4739efb1ba540238652d48fe684171975f9d8488923837b5e69",
       "status": "translated",
@@ -16900,6 +17270,11 @@
       "status": "translated",
       "text": "Письмо перенесено из почтового ящика."
     },
+    "group:24:54fdec5c0c916e6150fd2394684122b846a6f0940cd32a05fcfbde5c65490882": {
+      "source_hash": "54fdec5c0c916e6150fd2394684122b846a6f0940cd32a05fcfbde5c65490882",
+      "status": "translated",
+      "text": "\\tg[Lisa]А теперь? Чем займёшься?"
+    },
     "group:24:5502a5148aa088ca14f63deea97ba96f0eefd6858c8fff093e4c88128abb5ed4": {
       "source_hash": "5502a5148aa088ca14f63deea97ba96f0eefd6858c8fff093e4c88128abb5ed4",
       "status": "translated",
@@ -16939,6 +17314,11 @@
       "source_hash": "5564441fd6c966f4f546adb836e28681d44bcbfa73e2faf2d95e5ed00e3ef404",
       "status": "translated",
       "text": "Характер: {1}, {2}"
+    },
+    "group:24:556674d4179be5239705f6129c7fc45cf84a6d78f1b47dd98ba100edd4541585": {
+      "source_hash": "556674d4179be5239705f6129c7fc45cf84a6d78f1b47dd98ba100edd4541585",
+      "status": "translated",
+      "text": "\\tg[Gladion]А я пока выведу людей в безопасные места."
     },
     "group:24:55688924c92ba147e2f947314cc52aab75f8ee3cd670034dbfb414f2a1999a3a": {
       "source_hash": "55688924c92ba147e2f947314cc52aab75f8ee3cd670034dbfb414f2a1999a3a",
@@ -17265,6 +17645,11 @@
       "status": "translated",
       "text": "После аргумента {1} ожидалась переменная, но её нет."
     },
+    "group:24:59b6121d978f18dc8d0177fa77e31172e1c406b998e570f527667d4965415ed3": {
+      "source_hash": "59b6121d978f18dc8d0177fa77e31172e1c406b998e570f527667d4965415ed3",
+      "status": "translated",
+      "text": "\\tg[L]...Если получится. Значит, Некрозма не сможет вмешаться?"
+    },
     "group:24:59bd3acb37a7b3915f6d18a9026a736c33911cff1b44708a1f3c5b144369c4df": {
       "source_hash": "59bd3acb37a7b3915f6d18a9026a736c33911cff1b44708a1f3c5b144369c4df",
       "status": "translated",
@@ -17379,6 +17764,11 @@
       "source_hash": "5aac5d4b5565ffff3fb322fbe6da5907eefd5c6ff84084b4903afd27d5c5ed3f",
       "status": "translated",
       "text": "Ч-что? Откуда ты здесь? У тебя лицо как у начальницы отделения, Лизы..."
+    },
+    "group:24:5aceaad5b6b94517855ad547d63a49f1376689b638e7d903b54b0822d411986a": {
+      "source_hash": "5aceaad5b6b94517855ad547d63a49f1376689b638e7d903b54b0822d411986a",
+      "status": "translated",
+      "text": "\\tg[Lisa]Даже не думай. Я же сказала: решение окончательное."
     },
     "group:24:5af35db6f8fe39ad7419a02803f002172cf4eb9530b21188e2c81497136783d2": {
       "source_hash": "5af35db6f8fe39ad7419a02803f002172cf4eb9530b21188e2c81497136783d2",
@@ -17700,6 +18090,11 @@
       "status": "translated",
       "text": "Твоя команда заполнена!"
     },
+    "group:24:5ea702928490e85bf37abd0c51d301c0f29ddee8a143f1b45144c48183a4acac": {
+      "source_hash": "5ea702928490e85bf37abd0c51d301c0f29ddee8a143f1b45144c48183a4acac",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Понятно. Какое облегчение..."
+    },
     "group:24:5eac6c2b0f0b3783096237adbc2687a5717471ff88493576505e1521b5393937": {
       "source_hash": "5eac6c2b0f0b3783096237adbc2687a5717471ff88493576505e1521b5393937",
       "status": "translated",
@@ -17709,6 +18104,11 @@
       "source_hash": "5eb0f6279e9749404a0e8087a3e9e3182bc7765b1ebffa069f7bf63d68accea4",
       "status": "translated",
       "text": "{1} снова может использовать приём «{2}»!"
+    },
+    "group:24:5eba7d9bfa486dc11a888e67dabc038990d76e75426adf570383f3860f15b850": {
+      "source_hash": "5eba7d9bfa486dc11a888e67dabc038990d76e75426adf570383f3860f15b850",
+      "status": "translated",
+      "text": "\\tg[Lisa]Как с ним."
     },
     "group:24:5eca9d0bd3813471eebc9f38abb12653bff7becf9e6a2532ae9104087c8fbb19": {
       "source_hash": "5eca9d0bd3813471eebc9f38abb12653bff7becf9e6a2532ae9104087c8fbb19",
@@ -17849,6 +18249,11 @@
       "source_hash": "6167c559939de99fb2f4ed9188433b23a7cdf9144f365278d10857452577a164",
       "status": "translated",
       "text": "И теперь кругом темнота"
+    },
+    "group:24:616c5b5158fdb6bed41c2687c68abd7c02f09e03780b0fb9faeb2eb55fab28b9": {
+      "source_hash": "616c5b5158fdb6bed41c2687c68abd7c02f09e03780b0fb9faeb2eb55fab28b9",
+      "status": "translated",
+      "text": "\\tg[Lisa]Ладно, отойди на пару шагов и послушай... Я ведь говорила, что хочу поговорить?"
     },
     "group:24:617f772f7a893f73847290c12ebe821e05764b657b8593a3c6fc7a1108ada25a": {
       "source_hash": "617f772f7a893f73847290c12ebe821e05764b657b8593a3c6fc7a1108ada25a",
@@ -18200,6 +18605,11 @@
       "status": "translated",
       "text": "Такому типу, как он, будет всё равно"
     },
+    "group:24:6654d9fd4920d0bbf5a5ad7a93d55b2fd8096425e9a83f7b8bfa584f38917894": {
+      "source_hash": "6654d9fd4920d0bbf5a5ad7a93d55b2fd8096425e9a83f7b8bfa584f38917894",
+      "status": "translated",
+      "text": "Он никому не хотел навредить."
+    },
     "group:24:6657a6550ecf96288652d17e81886846062e43bf98eeb7a9bcc1ecd8d08b86bb": {
       "source_hash": "6657a6550ecf96288652d17e81886846062e43bf98eeb7a9bcc1ecd8d08b86bb",
       "status": "translated",
@@ -18330,6 +18740,11 @@
       "status": "translated",
       "text": "\\tg[L]Бог...? Ты?"
     },
+    "group:24:67bab0125c6a4f78276241aebc259e4370b0f593c578d8146b66207b0163f369": {
+      "source_hash": "67bab0125c6a4f78276241aebc259e4370b0f593c578d8146b66207b0163f369",
+      "status": "translated",
+      "text": "А другие формы ему доступны?"
+    },
     "group:24:67c1e7e5dd1d0ae4c0fc91232789a72c2b340934fbec4dfc1eccf15bafd30f57": {
       "source_hash": "67c1e7e5dd1d0ae4c0fc91232789a72c2b340934fbec4dfc1eccf15bafd30f57",
       "status": "translated",
@@ -18379,6 +18794,11 @@
       "source_hash": "6856c61e1d15d9e0564ed3ca460bfea51896eef8847aa35e6e3d0cbb8ee758bc",
       "status": "translated",
       "text": "\\tg[Lisa]Кто сказал, что я тороплюсь?! Я, знаешь ли, хочу снова влюбиться! Не собираюсь хватать первого встречного на улице!"
+    },
+    "group:24:685fb37ff0d33e1b4cbfb1e44e0d52dda5e0ef199fb6bd89e5f9775066b5f5dc": {
+      "source_hash": "685fb37ff0d33e1b4cbfb1e44e0d52dda5e0ef199fb6bd89e5f9775066b5f5dc",
+      "status": "translated",
+      "text": "\\tg[Lusamine]Где {1}? Только не говори, что он, эм..."
     },
     "group:24:6863d6671bfb79b3fa7b6ddb07a50f03a77784f6fbc0dcd27deab8d450fcdc2a": {
       "source_hash": "6863d6671bfb79b3fa7b6ddb07a50f03a77784f6fbc0dcd27deab8d450fcdc2a",
@@ -18440,6 +18860,11 @@
       "status": "translated",
       "text": "{1} отдаёт способность «{2}» покемону {3} и получает «{4}» взамен!"
     },
+    "group:24:68c90c1df9b69a29c7f692c8088c0e6fe98d4d6642e7ad560f5c8de6a1a88b4f": {
+      "source_hash": "68c90c1df9b69a29c7f692c8088c0e6fe98d4d6642e7ad560f5c8de6a1a88b4f",
+      "status": "translated",
+      "text": "Из чистого любопытства... как снять с Некрозмы браслет?"
+    },
     "group:24:68ce98ae67ad9bde726b100f03735c6f7840bd3f59e5da1fc575d6894494c2f4": {
       "source_hash": "68ce98ae67ad9bde726b100f03735c6f7840bd3f59e5da1fc575d6894494c2f4",
       "status": "translated",
@@ -18480,6 +18905,11 @@
       "status": "translated",
       "text": "Я пото-о-ом принесу вкусняшек"
     },
+    "group:24:6923206a9c2ee0396038f20c10ecd13d641ef944571feb53ab78abbe4ee84e39": {
+      "source_hash": "6923206a9c2ee0396038f20c10ecd13d641ef944571feb53ab78abbe4ee84e39",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Буду ждать снаружи!"
+    },
     "group:24:693160f4d2a0535ba84b06a19ba07e71df24184d8dea2d57be08540a46286301": {
       "source_hash": "693160f4d2a0535ba84b06a19ba07e71df24184d8dea2d57be08540a46286301",
       "status": "translated",
@@ -18494,6 +18924,11 @@
       "source_hash": "694e9877e2da32af952bff7ee6c91d53a7568d960f233dde7537e58893d7c561",
       "status": "translated",
       "text": "Но {1} не удаётся уснуть!"
+    },
+    "group:24:6953efd29654dc3ccdb2c43d9701e8565627b35d43e5764f6d1f5ceec5972b5a": {
+      "source_hash": "6953efd29654dc3ccdb2c43d9701e8565627b35d43e5764f6d1f5ceec5972b5a",
+      "status": "translated",
+      "text": "\\tg[Lusamine]И всё благодаря Некрозме и твоему ребёнку!"
     },
     "group:24:6966701cff79ac1e43ac655643394fdef07d21a08073caf88963b5c2866e19b0": {
       "source_hash": "6966701cff79ac1e43ac655643394fdef07d21a08073caf88963b5c2866e19b0",
@@ -18615,6 +19050,11 @@
       "status": "translated",
       "text": "Переместить покемонов из команды в ящики."
     },
+    "group:24:6aaac6c7c73d96887221ee413d7af0805e1ffd1802c0a610a7bb50373dab7799": {
+      "source_hash": "6aaac6c7c73d96887221ee413d7af0805e1ffd1802c0a610a7bb50373dab7799",
+      "status": "translated",
+      "text": "Как быстро."
+    },
     "group:24:6ab11ee515869840bf617b83d8f6483d462b96e7c9f7f92d191e27d7dfd9c998": {
       "source_hash": "6ab11ee515869840bf617b83d8f6483d462b96e7c9f7f92d191e27d7dfd9c998",
       "status": "translated",
@@ -18710,6 +19150,11 @@
       "status": "translated",
       "text": "Поверю тебе на слово."
     },
+    "group:24:6baa2fda2ee76a4d08821540fda439af31cb6e820dbf391ddef54a79fd7480ca": {
+      "source_hash": "6baa2fda2ee76a4d08821540fda439af31cb6e820dbf391ddef54a79fd7480ca",
+      "status": "translated",
+      "text": "Ты прячешь {1} в шапку и решаешь дать ему прозвище. С этого момента он Мякиш."
+    },
     "group:24:6bb0bbbd07b085e6c16da1bee6c0e0507a65196324a4f36d74f3572c03b046f4": {
       "source_hash": "6bb0bbbd07b085e6c16da1bee6c0e0507a65196324a4f36d74f3572c03b046f4",
       "status": "translated",
@@ -18754,6 +19199,11 @@
       "source_hash": "6c0043e60f221a7b7e912c21d45a7d563d5733cdcbee9d3332e0dcd62cb08268",
       "status": "translated",
       "text": "Добавить карту"
+    },
+    "group:24:6c05580f1b18d0bf1c51790c386482fd72cf03f4d06872382f4a7f1b3f2f19c2": {
+      "source_hash": "6c05580f1b18d0bf1c51790c386482fd72cf03f4d06872382f4a7f1b3f2f19c2",
+      "status": "translated",
+      "text": "\\tg[Necrozma]...Спасибо, что доверяете мне, мисс."
     },
     "group:24:6c1620aff23911edf784a843df06d75fff369367d5067e702c746e6a65c7bdd2": {
       "source_hash": "6c1620aff23911edf784a843df06d75fff369367d5067e702c746e6a65c7bdd2",
@@ -18805,6 +19255,11 @@
       "status": "translated",
       "text": "Для {1} вкус «{2}» оказался слишком горьким!"
     },
+    "group:24:6c8bd32c8b3d0c918562a55b7facbbad4fa313621a10d2cc303d921bf49be670": {
+      "source_hash": "6c8bd32c8b3d0c918562a55b7facbbad4fa313621a10d2cc303d921bf49be670",
+      "status": "translated",
+      "text": "Э-э-эй, посмотри сюда."
+    },
     "group:24:6c9fad06c583fb0c7a611c16be510703eb457c84b49ef42c0b2a634064c7c706": {
       "source_hash": "6c9fad06c583fb0c7a611c16be510703eb457c84b49ef42c0b2a634064c7c706",
       "status": "translated",
@@ -18855,6 +19310,11 @@
       "status": "translated",
       "text": "\\tg[Lisa]Некрозма причинил мне страшную боль. Не думаю, что сейчас могу судить о нём беспристрастно, но…"
     },
+    "group:24:6d30dc74b3a8d6c490a6b2b181774ab7d0311194dcdfff7f1c6f440dfdd96f23": {
+      "source_hash": "6d30dc74b3a8d6c490a6b2b181774ab7d0311194dcdfff7f1c6f440dfdd96f23",
+      "status": "translated",
+      "text": "\\tg[Gladion]Ладно. Оставайтесь здесь и попробуйте привлечь внимание Зайгарда."
+    },
     "group:24:6d39bf3fada65f786151101a60abb6bf3a04b12379b4489290d2b2b806e9476d": {
       "source_hash": "6d39bf3fada65f786151101a60abb6bf3a04b12379b4489290d2b2b806e9476d",
       "status": "translated",
@@ -18864,6 +19324,11 @@
       "source_hash": "6d3b491cc4b3b8c942decedece5f1f363e8f996b489f995acb320c18f73b3ca5",
       "status": "translated",
       "text": "Защита"
+    },
+    "group:24:6d3ca31c25c71fa98805e2e5b167a9605149842a60cd8ccb1e453009cc3b068b": {
+      "source_hash": "6d3ca31c25c71fa98805e2e5b167a9605149842a60cd8ccb1e453009cc3b068b",
+      "status": "translated",
+      "text": "Хотим вызвать его на бой."
     },
     "group:24:6d49e704d6acda53f6db2333d20d539613f4b9620b2360905f8a713b11061269": {
       "source_hash": "6d49e704d6acda53f6db2333d20d539613f4b9620b2360905f8a713b11061269",
@@ -19015,6 +19480,11 @@
       "status": "translated",
       "text": "Эффект «{2}» не даёт снизить характеристики {1}!"
     },
+    "group:24:6f045af280da0efdb98fb5df4898e640ff2735c690de3a1ff33b54e1bebcd13b": {
+      "source_hash": "6f045af280da0efdb98fb5df4898e640ff2735c690de3a1ff33b54e1bebcd13b",
+      "status": "translated",
+      "text": "Он не мог это контролировать."
+    },
     "group:24:6f0766bd9729f43ec8185ea535d8f1ff21b68ca3be3b6e2d086c23b4f3fa2e2a": {
       "source_hash": "6f0766bd9729f43ec8185ea535d8f1ff21b68ca3be3b6e2d086c23b4f3fa2e2a",
       "status": "translated",
@@ -19160,6 +19630,11 @@
       "status": "translated",
       "text": "Я выживаю на D△ritos."
     },
+    "group:24:70544e1c0f448a60fc3cbcad0496c7b76f7eac71191edd554f68dc14c79b2021": {
+      "source_hash": "70544e1c0f448a60fc3cbcad0496c7b76f7eac71191edd554f68dc14c79b2021",
+      "status": "translated",
+      "text": "\\ib\\tg[Lisa]...Ну надо же, получилось его поймать!"
+    },
     "group:24:7056a505a92055341e00b5c8183418b0a11c41f0d83724d087d6edf7402d551f": {
       "source_hash": "7056a505a92055341e00b5c8183418b0a11c41f0d83724d087d6edf7402d551f",
       "status": "translated",
@@ -19209,6 +19684,16 @@
       "source_hash": "70ea697052cb951756a0e4862ccdd51dbd7e1bf6807c0356bab38da599a2cbbf",
       "status": "translated",
       "text": "Пошёл снег!"
+    },
+    "group:24:70f046105403baf7dfeb84a48b750f6dde6050a0e148727f1ed39066cf2ca2d2": {
+      "source_hash": "70f046105403baf7dfeb84a48b750f6dde6050a0e148727f1ed39066cf2ca2d2",
+      "status": "translated",
+      "text": "\\tg[Lusamine]Остров Пони почти не пострадал. Бой шёл в основном в небе, так что на земле ничего не задело."
+    },
+    "group:24:7103e31d0942668295222e53c81adc65ee9be52cb81332576b818971bf5bbc4b": {
+      "source_hash": "7103e31d0942668295222e53c81adc65ee9be52cb81332576b818971bf5bbc4b",
+      "status": "translated",
+      "text": "\\tg[Gladion]Наверное, из этих руин можно пустить луч света, но вам понадобится ещё одна такая штука."
     },
     "group:24:712a63a4b558d8ec67e4b9d6e58b7c8166ac4fb3cba29a81d59eb86858474743": {
       "source_hash": "712a63a4b558d8ec67e4b9d6e58b7c8166ac4fb3cba29a81d59eb86858474743",
@@ -19284,6 +19769,11 @@
       "source_hash": "721cc92b5c65f61405d2d6ac98117fd994679d10a06967b84a6ed331484da7c7",
       "status": "translated",
       "text": "Большой валун. Возможно, его можно отодвинуть скрытым приёмом."
+    },
+    "group:24:723785169982206f9ea1929e1d19844a23bdf649f713481e50acf8de85684159": {
+      "source_hash": "723785169982206f9ea1929e1d19844a23bdf649f713481e50acf8de85684159",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Если даже это не привлечёт внимание {1}, то я уж не знаю, что поможет!"
     },
     "group:24:726cbe1d2566f21d84050701ab01a92e229efebb4a89a8ab8a86d9fd4f22075e": {
       "source_hash": "726cbe1d2566f21d84050701ab01a92e229efebb4a89a8ab8a86d9fd4f22075e",
@@ -19529,6 +20019,11 @@
       "source_hash": "750584b45a4cf5c79156a29f6e13844b3fde640f83a9fba2b70edce9fbf80676",
       "status": "translated",
       "text": "…вообще-то нигде, насколько мне известно. Но его можно получить эволюцией, а предыдущая стадия встречается здесь: {1}"
+    },
+    "group:24:75295775bd3b0e0d91c35465de0e5dcbfe86b91c2e9687a3c0e8e348e931aa73": {
+      "source_hash": "75295775bd3b0e0d91c35465de0e5dcbfe86b91c2e9687a3c0e8e348e931aa73",
+      "status": "translated",
+      "text": "\\ob\\tg[Necrozma]Значит, тебе нужно на другую сторону!"
     },
     "group:24:752a7c8081645aa2f5050181c090d4dd8ec12fa196c8bc336342531585f7207b": {
       "source_hash": "752a7c8081645aa2f5050181c090d4dd8ec12fa196c8bc336342531585f7207b",
@@ -19830,6 +20325,11 @@
       "status": "translated",
       "text": "{1} не засыпает благодаря эффекту «{2}»!"
     },
+    "group:24:7898c3d6e5f4a16534834e50b91ff224cbb485630ed7120ac72cc34d223a848f": {
+      "source_hash": "7898c3d6e5f4a16534834e50b91ff224cbb485630ed7120ac72cc34d223a848f",
+      "status": "translated",
+      "text": "Ты освободился!?"
+    },
     "group:24:78a4f9705e04068f48373b803b639a6b4270d52ddfd39bf468caae500da27326": {
       "source_hash": "78a4f9705e04068f48373b803b639a6b4270d52ddfd39bf468caae500da27326",
       "status": "translated",
@@ -19864,6 +20364,11 @@
       "source_hash": "790e831a32e5ab6f4f53fa32c43c0d9e6314f0ff74a9661a5f43ff074e3516f6",
       "status": "translated",
       "text": "От А до Я"
+    },
+    "group:24:791541ef2b5488cb411160fd06112b787eacf3ea76555966224c73ef841c29d2": {
+      "source_hash": "791541ef2b5488cb411160fd06112b787eacf3ea76555966224c73ef841c29d2",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Ай! Какого чёрта ты делаешь!?"
     },
     "group:24:792ec68044c8dfd92e6820d416aacfe1ea186baf352199a0e871e42695439026": {
       "source_hash": "792ec68044c8dfd92e6820d416aacfe1ea186baf352199a0e871e42695439026",
@@ -19944,6 +20449,11 @@
       "source_hash": "7a0baa0de0b075126ac07631dbad2e905239b519110bb27fc647cab131038b03",
       "status": "translated",
       "text": "Очень настойчивый."
+    },
+    "group:24:7a2a8519d6d1affb14076adebaf2fe92f0deaa5096ec404950db22c1bb9c08ed": {
+      "source_hash": "7a2a8519d6d1affb14076adebaf2fe92f0deaa5096ec404950db22c1bb9c08ed",
+      "status": "translated",
+      "text": "\\tg[Necrozma]\\PN, берегись!"
     },
     "group:24:7a3c81ab0ac6a44b4e35bf6fa09ab52c5b0b404947d65cf50eb83ecf4e7e55d9": {
       "source_hash": "7a3c81ab0ac6a44b4e35bf6fa09ab52c5b0b404947d65cf50eb83ecf4e7e55d9",
@@ -20055,6 +20565,11 @@
       "status": "translated",
       "text": "Создать новый тип"
     },
+    "group:24:7bfae07d4cfe05e363c3ce8f8a96e8068243c550ae780b02cea4aee5f20c15d3": {
+      "source_hash": "7bfae07d4cfe05e363c3ce8f8a96e8068243c550ae780b02cea4aee5f20c15d3",
+      "status": "translated",
+      "text": "\\tg[Lisa]Окончательное решение я оставила за отрядом ультраразведки. И раз он теперь здесь..."
+    },
     "group:24:7c13732f7883107bbcd492d1b7305472b31737e96ef04744f9f39e705223b371": {
       "source_hash": "7c13732f7883107bbcd492d1b7305472b31737e96ef04744f9f39e705223b371",
       "status": "translated",
@@ -20069,6 +20584,11 @@
       "source_hash": "7c34ce0c66039164ffb593996a798200275bd9cb02845dc894438602648745c3",
       "status": "translated",
       "text": "Сила уже действует."
+    },
+    "group:24:7c36bf58eec52f8c106cb1e0fce3371b3e3290064b2a72d30f7e8cb089d857a0": {
+      "source_hash": "7c36bf58eec52f8c106cb1e0fce3371b3e3290064b2a72d30f7e8cb089d857a0",
+      "status": "translated",
+      "text": "\\ib\\tg[Necrozma]Говорят, этот алтарь тесно связан с Солгалео и Луналой."
     },
     "group:24:7c393feda6d37efe2b94d7d93038971dc31e2cce8889251ab1577844e5735e50": {
       "source_hash": "7c393feda6d37efe2b94d7d93038971dc31e2cce8889251ab1577844e5735e50",
@@ -20265,6 +20785,11 @@
       "status": "translated",
       "text": "Эффект «{2}» будит {1}!"
     },
+    "group:24:7f2814eb05e62b3bb4a8928495be0c6376106154fb1f4a7e0375f0fd0cc86f93": {
+      "source_hash": "7f2814eb05e62b3bb4a8928495be0c6376106154fb1f4a7e0375f0fd0cc86f93",
+      "status": "translated",
+      "text": "\\tg[Lisa]Э-э-эй. Просыпайся, я хочу с тобой поговорить..."
+    },
     "group:24:7f3bd152384789d16b8665d7a318e813308788e1f0ffbc6a63f6645280635719": {
       "source_hash": "7f3bd152384789d16b8665d7a318e813308788e1f0ffbc6a63f6645280635719",
       "status": "translated",
@@ -20369,6 +20894,11 @@
       "source_hash": "805abf05eab01baca5b5a8784ba93ea1fbab5ecab6bbab04d8da8630ed654242",
       "status": "translated",
       "text": "Время вышло!"
+    },
+    "group:24:8060ad5d72dfa663c565e940ecf39241679519588cba32d20b976f2d3714cae8": {
+      "source_hash": "8060ad5d72dfa663c565e940ecf39241679519588cba32d20b976f2d3714cae8",
+      "status": "translated",
+      "text": "Может, даже слишком много..."
     },
     "group:24:806cfd030c525753f854ca339a9b53c13e69d30191a874174fc13dc91318ae12": {
       "source_hash": "806cfd030c525753f854ca339a9b53c13e69d30191a874174fc13dc91318ae12",
@@ -20520,6 +21050,11 @@
       "status": "translated",
       "text": "Аптека"
     },
+    "group:24:82578d2ce9428b46ba76729f46f3f36610845b5b4cd5e2af10825bd1bc083bce": {
+      "source_hash": "82578d2ce9428b46ba76729f46f3f36610845b5b4cd5e2af10825bd1bc083bce",
+      "status": "translated",
+      "text": "Чтобы его снова не забрали в лабораторию для опытов, ты решаешь взять его к себе."
+    },
     "group:24:8257edf4fdbbd80015d94bd9a6c49d2b96cf786c01b9a1ad8432cd469273d68c": {
       "source_hash": "8257edf4fdbbd80015d94bd9a6c49d2b96cf786c01b9a1ad8432cd469273d68c",
       "status": "translated",
@@ -20640,6 +21175,11 @@
       "status": "translated",
       "text": "Очистить"
     },
+    "group:24:83b3ba76a2d7422c68eba717a2b548a758975b60e8b86693bda80af9c2349c65": {
+      "source_hash": "83b3ba76a2d7422c68eba717a2b548a758975b60e8b86693bda80af9c2349c65",
+      "status": "translated",
+      "text": "Теперь я знаю, кто он на самом деле."
+    },
     "group:24:83d1e70a2f2a9e0ad3d2c21fef3a71a9c0f53a9cd70079bd5c43ca90e792fa5e": {
       "source_hash": "83d1e70a2f2a9e0ad3d2c21fef3a71a9c0f53a9cd70079bd5c43ca90e792fa5e",
       "status": "translated",
@@ -20739,6 +21279,11 @@
       "source_hash": "84c1a00e2cf7c777dd28c5580c375458d8aec064d4ffd1628fa7b7fb518265ba",
       "status": "translated",
       "text": "В ячейке {1} нет покемона."
+    },
+    "group:24:84e1151a51847f093fe1549ef47e6736b36601a86481b8269f091751d73cee26": {
+      "source_hash": "84e1151a51847f093fe1549ef47e6736b36601a86481b8269f091751d73cee26",
+      "status": "translated",
+      "text": "\\tg[Squishy]А, это ты. Этот человек однажды помог мне собрать все мои клетки."
     },
     "group:24:84e28985abb4f3531b314b706e29f66430d16577ef94438ed95c14d1378c4802": {
       "source_hash": "84e28985abb4f3531b314b706e29f66430d16577ef94438ed95c14d1378c4802",
@@ -20920,6 +21465,11 @@
       "status": "translated",
       "text": "ВНИМАНИЕ"
     },
+    "group:24:86f8257ce79be57a9239f9335f36211c9297082fd5cb9b1de507d06b31218ce8": {
+      "source_hash": "86f8257ce79be57a9239f9335f36211c9297082fd5cb9b1de507d06b31218ce8",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Хорошо! Ну что ж...!"
+    },
     "group:24:8709ee3f29def7c9d5dce11bbb1ecd9974dd55a3bc30c4b74f04b68dd02c125a": {
       "source_hash": "8709ee3f29def7c9d5dce11bbb1ecd9974dd55a3bc30c4b74f04b68dd02c125a",
       "status": "translated",
@@ -20994,6 +21544,11 @@
       "source_hash": "8788c34d314906bed5bf14a13d8626f104ecae12bb3efbc0978c223c9714b388",
       "status": "translated",
       "text": "Не давать письмо покемону?"
+    },
+    "group:24:87916e3de4f647f5fbc41f96f53844737a0263769a771e4d5d49db3a26c1c5da": {
+      "source_hash": "87916e3de4f647f5fbc41f96f53844737a0263769a771e4d5d49db3a26c1c5da",
+      "status": "translated",
+      "text": "\\ob\\tg[Lisa]Не буду тебя больше задерживать. Что бы ни случилось дальше... помни, что мама тебя очень любит!"
     },
     "group:24:87b210aeacc6487e4cac730f5e844cd47b6b4932b936e1a5f3682a6f10b554bc": {
       "source_hash": "87b210aeacc6487e4cac730f5e844cd47b6b4932b936e1a5f3682a6f10b554bc",
@@ -21074,6 +21629,11 @@
       "source_hash": "88993cce1e8ae33a4cc79148b7054a596cadc2ca536c8f2ba204ee2e2aa39a50",
       "status": "translated",
       "text": "Удерживаемый предмет"
+    },
+    "group:24:88a0d2a88829ded83f501090246e4ac8507d126d7d1ab449f5efd354ad06140e": {
+      "source_hash": "88a0d2a88829ded83f501090246e4ac8507d126d7d1ab449f5efd354ad06140e",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Точно! Вперёд!"
     },
     "group:24:88b815d06099c7352f38aa2ae16bab2abd09ec5ba738395ece816ecda1bcc970": {
       "source_hash": "88b815d06099c7352f38aa2ae16bab2abd09ec5ba738395ece816ecda1bcc970",
@@ -21229,6 +21789,11 @@
       "source_hash": "8a3e763f75f1c4c36f6340c9cd33fa54d62c1bb64fc2d34f4b879cec1a9f3dbb",
       "status": "translated",
       "text": "Клетки карты"
+    },
+    "group:24:8a4b6664e64572d9f329ca054f63536b9f8d7c5047e1299575b6e235fd13358a": {
+      "source_hash": "8a4b6664e64572d9f329ca054f63536b9f8d7c5047e1299575b6e235fd13358a",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Только они были не одни. Рядом с ними стоял очень могущественный герой. Меня одолели, пришлось отпустить Луналу, и я еле унёс ноги."
     },
     "group:24:8a5d806c1a8d7672b9f4ef31636fecc6f44fdcf7cf285e3cee606faac1f8c9bc": {
       "source_hash": "8a5d806c1a8d7672b9f4ef31636fecc6f44fdcf7cf285e3cee606faac1f8c9bc",
@@ -21505,6 +22070,11 @@
       "status": "translated",
       "text": "{1} ждёт, пока {2} применит свой приём…"
     },
+    "group:24:8da03ce52234fb6b3197bf02c60a414637d51d2732984b3f9a75c7b11e6c336c": {
+      "source_hash": "8da03ce52234fb6b3197bf02c60a414637d51d2732984b3f9a75c7b11e6c336c",
+      "status": "translated",
+      "text": "Э-э-эй, а как снять с Некрозмы браслет?"
+    },
     "group:24:8da6e98d15e0d348bd6b28c501662bdd1d70d8983e9f4409dc97ecf7e7d1067b": {
       "source_hash": "8da6e98d15e0d348bd6b28c501662bdd1d70d8983e9f4409dc97ecf7e7d1067b",
       "status": "translated",
@@ -21599,6 +22169,11 @@
       "source_hash": "8e86fac4679639e0bb799d560329b91c8c31ce2e14cae3831c5ebd35f3df8101",
       "status": "translated",
       "text": "\\tg[Faba]Это только теория, так что не принимай её за чистую монету, ладно?"
+    },
+    "group:24:8eadae2689ee3fb90552b8f6dbbea34a7e0079b9255b50b2a5e42aca38dd773a": {
+      "source_hash": "8eadae2689ee3fb90552b8f6dbbea34a7e0079b9255b50b2a5e42aca38dd773a",
+      "status": "translated",
+      "text": "Это мой вопрос..."
     },
     "group:24:8eaf29cd17be6014563b8e915fd0c2525585d2deef9e7c942b7a24b54436b748": {
       "source_hash": "8eaf29cd17be6014563b8e915fd0c2525585d2deef9e7c942b7a24b54436b748",
@@ -21725,6 +22300,11 @@
       "status": "translated",
       "text": "Это наверняка моя мама!"
     },
+    "group:24:902242b5e75142d180539873789a14e78dbee5baaaafdea8913d22ed60be1367": {
+      "source_hash": "902242b5e75142d180539873789a14e78dbee5baaaafdea8913d22ed60be1367",
+      "status": "translated",
+      "text": "\\tg[Lisa]Я знаю! Поэтому я и хотела ему помочь с самого начала!"
+    },
     "group:24:9028dbf8c06df240f37537d4a1a3364d137f0f85a8d2039466623cf309982e49": {
       "source_hash": "9028dbf8c06df240f37537d4a1a3364d137f0f85a8d2039466623cf309982e49",
       "status": "translated",
@@ -21739,6 +22319,11 @@
       "source_hash": "90406d951f2710aea9e3d15c2cab863feeca43b2de155acace4eb3b97db41cbf",
       "status": "translated",
       "text": "Сердце почти полностью открыто."
+    },
+    "group:24:9042a2fd9db3f230c390066b56c691cf5c062ff24b269c482048b5aa14bc8ba1": {
+      "source_hash": "9042a2fd9db3f230c390066b56c691cf5c062ff24b269c482048b5aa14bc8ba1",
+      "status": "translated",
+      "text": "Давай выдвигаться как можно скорее."
     },
     "group:24:90597fab8b97ee49e2f32b8dc5042ffe9782c14a06d5220d7e30b74751d1c38a": {
       "source_hash": "90597fab8b97ee49e2f32b8dc5042ffe9782c14a06d5220d7e30b74751d1c38a",
@@ -21829,6 +22414,11 @@
       "source_hash": "916a78d395071b8a0eb1f59d4cab3def3cae5a70df0f82199eed932942db60f7",
       "status": "translated",
       "text": "Редактор тайлсетов\nA/S: ПРОКРУТКА\nZ: МЕНЮ"
+    },
+    "group:24:9198a38447bf189a38970330e76b8da3130b34b367fcccce52dc76af442cb315": {
+      "source_hash": "9198a38447bf189a38970330e76b8da3130b34b367fcccce52dc76af442cb315",
+      "status": "translated",
+      "text": "\\ib\\tg[Necrozma]Встанешь вон там? Тогда возьми Флейту Луны, а я возьму Флейту Солнца."
     },
     "group:24:919eb81bbd8bf0e0d15fc3596b74eb6de7238d8bd431966dc32cfb059cd86729": {
       "source_hash": "919eb81bbd8bf0e0d15fc3596b74eb6de7238d8bd431966dc32cfb059cd86729",
@@ -21985,6 +22575,11 @@
       "status": "translated",
       "text": "Ау-у?"
     },
+    "group:24:937dfef5072ba33d5773b5d7c5566ad8938a2967d6ea8aec339e70cab9557ded": {
+      "source_hash": "937dfef5072ba33d5773b5d7c5566ad8938a2967d6ea8aec339e70cab9557ded",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Устроим всем зрелище, а заодно никто не пострадает!"
+    },
     "group:24:9389d6a9e933ea1bbf940d7f76ebf0bc05282e5e690c3b958dc1c79297e57e81": {
       "source_hash": "9389d6a9e933ea1bbf940d7f76ebf0bc05282e5e690c3b958dc1c79297e57e81",
       "status": "translated",
@@ -22085,6 +22680,11 @@
       "status": "translated",
       "text": "Укажи количество единиц «{1}»."
     },
+    "group:24:94d79579ccf9666767c89dca689ba4657603bcb236628d7b2f5d2a7a894d5a68": {
+      "source_hash": "94d79579ccf9666767c89dca689ba4657603bcb236628d7b2f5d2a7a894d5a68",
+      "status": "translated",
+      "text": "\\tg[Lisa]Знаю, знаю. Попробую убедить всех в Раю Эфира, что теперь ситуация под контролем."
+    },
     "group:24:94d9c2bf12ba68643caec503306fed6e732acf565fd1e7172e227945d499f245": {
       "source_hash": "94d9c2bf12ba68643caec503306fed6e732acf565fd1e7172e227945d499f245",
       "status": "translated",
@@ -22125,6 +22725,11 @@
       "status": "translated",
       "text": "\\ib\\obТеперь очередь Баззвола! Внимательно смотри на его движения!\\wtnp[5]"
     },
+    "group:24:9560f2af4b2e9a5d6db6551f9998a718b1f4f334b26b9aeda5a2316238011d4c": {
+      "source_hash": "9560f2af4b2e9a5d6db6551f9998a718b1f4f334b26b9aeda5a2316238011d4c",
+      "status": "translated",
+      "text": "Некрозма тоже страдал."
+    },
     "group:24:956e5abbca260d6e31f8fe56d2c36d11873719be0a73d6646309e1b1416027f6": {
       "source_hash": "956e5abbca260d6e31f8fe56d2c36d11873719be0a73d6646309e1b1416027f6",
       "status": "translated",
@@ -22164,6 +22769,11 @@
       "source_hash": "95a8c4a0c0d454080d5ef14544db503caac78b0851886f921e4ba8335fbeb16d",
       "status": "translated",
       "text": "\\tg[\\PN]Я уже не совсем ребёнок."
+    },
+    "group:24:95aecae87ae769e24c695f9193c5c1a9e7a045e8444ec12b77d944cf836720be": {
+      "source_hash": "95aecae87ae769e24c695f9193c5c1a9e7a045e8444ec12b77d944cf836720be",
+      "status": "translated",
+      "text": "\\ib\\tg[Necrozma]Встанешь вон там? Тогда возьми Флейту Солнца, а я возьму Флейту Луны."
     },
     "group:24:95bc9d7eb36ade4bbc19b722d46ca5e27217ff4c4d1cc16e189f13420b41dfdb": {
       "source_hash": "95bc9d7eb36ade4bbc19b722d46ca5e27217ff4c4d1cc16e189f13420b41dfdb",
@@ -22279,6 +22889,11 @@
       "source_hash": "96e24d3bd44d9ce83f22ef57a7bb305f3b5ad0ef280940f024c79bc2bc40d2a6",
       "status": "translated",
       "text": "Мне никогда не хочется"
+    },
+    "group:24:96e653562a15519d6461c3c6f6826f75ce11e182f7fe7ccdc4424006c6d87e1f": {
+      "source_hash": "96e653562a15519d6461c3c6f6826f75ce11e182f7fe7ccdc4424006c6d87e1f",
+      "status": "translated",
+      "text": "Я вовсе не собираюсь оставлять его у себя, если что..."
     },
     "group:24:96e7a13a832c339d8f8f419a9ee837d38a8d68d6d4f3e256eb50ddeb15bda7c1": {
       "source_hash": "96e7a13a832c339d8f8f419a9ee837d38a8d68d6d4f3e256eb50ddeb15bda7c1",
@@ -22410,6 +23025,11 @@
       "status": "translated",
       "text": "Сменить тайлсет"
     },
+    "group:24:981878ad3cb3303e82551b80304044f16c847bf2542b82ceaad56551cd39dca7": {
+      "source_hash": "981878ad3cb3303e82551b80304044f16c847bf2542b82ceaad56551cd39dca7",
+      "status": "translated",
+      "text": "Мне интереснее, что будешь делать ты."
+    },
     "group:24:9819fda4fce958b0093d3bbe19a543adbccecba8ac7063a39ac4edff10408f29": {
       "source_hash": "9819fda4fce958b0093d3bbe19a543adbccecba8ac7063a39ac4edff10408f29",
       "status": "translated",
@@ -22434,6 +23054,11 @@
       "source_hash": "9843dcab5ca7bda573d96de822fb5da637ad18c596d8ba53d6ac29f4580a5fc0",
       "status": "translated",
       "text": "Возрождение"
+    },
+    "group:24:9854bb426aed12d6b58a419dbaecaecac81d4ffbecd731731b981d904d537d3b": {
+      "source_hash": "9854bb426aed12d6b58a419dbaecaecac81d4ffbecd731731b981d904d537d3b",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Я даже не трогаю {1}!"
     },
     "group:24:9864d3111feae55735d349c638bb5f8bed527da8db66b2454838f2f97b2ec379": {
       "source_hash": "9864d3111feae55735d349c638bb5f8bed527da8db66b2454838f2f97b2ec379",
@@ -22665,6 +23290,11 @@
       "status": "translated",
       "text": "Этого покемона нельзя поместить сюда."
     },
+    "group:24:9c225a857b2ad43fa6125ca1b5b76c856008e7bb2fb03d1e6506e1588f1c5c4c": {
+      "source_hash": "9c225a857b2ad43fa6125ca1b5b76c856008e7bb2fb03d1e6506e1588f1c5c4c",
+      "status": "translated",
+      "text": "\\tg[Squishy]А-а? Я?"
+    },
     "group:24:9c40ae32bd6bd868d855635f6d295120e965580a1182c2930a44c845569d1851": {
       "source_hash": "9c40ae32bd6bd868d855635f6d295120e965580a1182c2930a44c845569d1851",
       "status": "translated",
@@ -22705,6 +23335,11 @@
       "status": "translated",
       "text": "Вероятность"
     },
+    "group:24:9c9cdc724502922b3460853cd23d2aeb393c51e900fb7a16cfaa53069e5d42da": {
+      "source_hash": "9c9cdc724502922b3460853cd23d2aeb393c51e900fb7a16cfaa53069e5d42da",
+      "status": "translated",
+      "text": "\\tg[Lisa]А тебе... пора как следует отдохнуть! И, эм, когда захочется чем-нибудь заняться, почему бы не испытать себя в лиге {1} на острове Ула-Ула?"
+    },
     "group:24:9cb259b98fa43f31ebb7b58512c704dc9b9a29a425bebe9cbb3fbda229731928": {
       "source_hash": "9cb259b98fa43f31ebb7b58512c704dc9b9a29a425bebe9cbb3fbda229731928",
       "status": "translated",
@@ -22719,6 +23354,11 @@
       "source_hash": "9cd6444531d05fee3543ab445fd7e707cf3794b06882b06a84763386a0a30e4d",
       "status": "translated",
       "text": "Мне так хочется побольше узнать об этих {1}…"
+    },
+    "group:24:9cfd3c25279db2ca44c9d68570eac5dce2004e9f906fa2b02165e7cde694ffb4": {
+      "source_hash": "9cfd3c25279db2ca44c9d68570eac5dce2004e9f906fa2b02165e7cde694ffb4",
+      "status": "translated",
+      "text": "\\tg[Necrozma]И всё же... даже я не могу обещать, что будет дальше."
     },
     "group:24:9d03333f1be3ec962e163d9153ab8b536f5e14f06e5574c16c2b5202a57c177c": {
       "source_hash": "9d03333f1be3ec962e163d9153ab8b536f5e14f06e5574c16c2b5202a57c177c",
@@ -23020,6 +23660,11 @@
       "status": "translated",
       "text": "С этим ты, пожалуй, справишься…"
     },
+    "group:24:a11bc3e7bb6aa8bf0348bc75eda840ebd7b40507bdfa2d7fbcf1140f1b191118": {
+      "source_hash": "a11bc3e7bb6aa8bf0348bc75eda840ebd7b40507bdfa2d7fbcf1140f1b191118",
+      "status": "translated",
+      "text": "\\ib\\obНекрозма пойман! Похоже, ему очень понравился выбранный тобой покебол."
+    },
     "group:24:a1342cf7590a8ee966d863b359cac882376839cefcdf4328b5d22079cc643fcd": {
       "source_hash": "a1342cf7590a8ee966d863b359cac882376839cefcdf4328b5d22079cc643fcd",
       "status": "translated",
@@ -23059,6 +23704,11 @@
       "source_hash": "a183b4f4d52bd8b60e5cc1be8ac8550776baec0ab836697053a4ac4e86ed8419",
       "status": "translated",
       "text": "Настрой громкость звука в игре."
+    },
+    "group:24:a18e76e17465e4f1bff5383e4e07af043eaae2c0cbe60728b444c35ce1f93f1b": {
+      "source_hash": "a18e76e17465e4f1bff5383e4e07af043eaae2c0cbe60728b444c35ce1f93f1b",
+      "status": "translated",
+      "text": "\\tg[L]...Что ж, славный был бой. Надеюсь, где бы ни был сейчас Зайгард, ему уже лучше."
     },
     "group:24:a1907e72bd2658676a3b454f9a249655ef7d98bd645f3c7f0270819d31a117d3": {
       "source_hash": "a1907e72bd2658676a3b454f9a249655ef7d98bd645f3c7f0270819d31a117d3",
@@ -23104,6 +23754,11 @@
       "source_hash": "a1b1c7157e5e638be3e0b8e116dc024c40ee5fcd51a3035fb39535a8a21b29e6",
       "status": "translated",
       "text": "…То есть вот из-за чего ты отказываешься?"
+    },
+    "group:24:a1b857e736d76de4126f8e71ee07d3744f435301643083b08ab028a6f2d9647c": {
+      "source_hash": "a1b857e736d76de4126f8e71ee07d3744f435301643083b08ab028a6f2d9647c",
+      "status": "translated",
+      "text": "Мякиш умеет говорить!? Ура! Потом с ним поболтаешь!"
     },
     "group:24:a21159ac16529634857da61892384e0a9fea3752e58c90c65a6de7b50de3ac86": {
       "source_hash": "a21159ac16529634857da61892384e0a9fea3752e58c90c65a6de7b50de3ac86",
@@ -23180,6 +23835,11 @@
       "status": "translated",
       "text": "\\tg[Necrozma]...Ну как? Нравится?"
     },
+    "group:24:a2ee6207f24853f135e3d24ccadc51bef5cb6741c1d6b32a9aed2c77c99e6e42": {
+      "source_hash": "a2ee6207f24853f135e3d24ccadc51bef5cb6741c1d6b32a9aed2c77c99e6e42",
+      "status": "translated",
+      "text": "\\tg[L]Снова вы. Должен поблагодарить вас за то, что помогли успокоить Зайгарда."
+    },
     "group:24:a2f3c04bc737f8ca6c9abf123f35b62822f555df37e4912c51d7e9fd695315e9": {
       "source_hash": "a2f3c04bc737f8ca6c9abf123f35b62822f555df37e4912c51d7e9fd695315e9",
       "status": "translated",
@@ -23214,6 +23874,11 @@
       "source_hash": "a313d7c6df08ae0118c71c955856eab86d8563c25b30412eb026b26c61ba5704",
       "status": "translated",
       "text": "Он / его"
+    },
+    "group:24:a328bb679eb393365254f2bcfcbd6c37662324421b7b53f0ecff77c71fe5b447": {
+      "source_hash": "a328bb679eb393365254f2bcfcbd6c37662324421b7b53f0ecff77c71fe5b447",
+      "status": "translated",
+      "text": "Оке!"
     },
     "group:24:a33b0ecaede560e09cc2ce86497c54f9ca4330de5f580f4f4fb08465e385edac": {
       "source_hash": "a33b0ecaede560e09cc2ce86497c54f9ca4330de5f580f4f4fb08465e385edac",
@@ -23455,6 +24120,11 @@
       "status": "translated",
       "text": "Эффект «{2}» у {1} сильно отравляет {3}!"
     },
+    "group:24:a607199e46cff7e66d15757c63791ad6c0e4f5cd22c53d89d7646ee42e7e565d": {
+      "source_hash": "a607199e46cff7e66d15757c63791ad6c0e4f5cd22c53d89d7646ee42e7e565d",
+      "status": "translated",
+      "text": "А браслет!?"
+    },
     "group:24:a627919d78ec4cce6252b297f0ffb7f02eeadb3fdd6767d973b2e0b936c5efd0": {
       "source_hash": "a627919d78ec4cce6252b297f0ffb7f02eeadb3fdd6767d973b2e0b936c5efd0",
       "status": "translated",
@@ -23474,6 +24144,11 @@
       "source_hash": "a65cb080cb996edd861bda6525eb245fd7738bd6a9a2898176d5acd252cdb629",
       "status": "translated",
       "text": "Ему такое нравится? Он ведь такой серьёзный…"
+    },
+    "group:24:a65f30c8eb0270b27d5f2b110c474b65a7096b55875e586830fa2abc8d2d0a18": {
+      "source_hash": "a65f30c8eb0270b27d5f2b110c474b65a7096b55875e586830fa2abc8d2d0a18",
+      "status": "translated",
+      "text": "\\tg[Lisa]Я пока решила доверить тебе \\PN. Я была бы ужасной матерью, если бы не смогла принять, что теперь ты {1} друг."
     },
     "group:24:a6609442c51eca15f61cdf8ec722a353d2821aea2e31b22d54c01cd33c6b3c23": {
       "source_hash": "a6609442c51eca15f61cdf8ec722a353d2821aea2e31b22d54c01cd33c6b3c23",
@@ -23690,6 +24365,11 @@
       "status": "translated",
       "text": "Дружба"
     },
+    "group:24:a911f3f290112939cafe28a8a60d3e33c2241a5a70449346f10a02673c65f7ac": {
+      "source_hash": "a911f3f290112939cafe28a8a60d3e33c2241a5a70449346f10a02673c65f7ac",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Когда я в отчаянии искал свет, то однажды оказался здесь, в Алоле, и встретил их обоих."
+    },
     "group:24:a91262e8037115a1d9bc200ac82a90068f7934077ebd9a068010887e7739df79": {
       "source_hash": "a91262e8037115a1d9bc200ac82a90068f7934077ebd9a068010887e7739df79",
       "status": "translated",
@@ -23814,6 +24494,11 @@
       "source_hash": "aa934b62b9115248fa0f08c87dc07383f4243d9b4128d7886212e319a2260831",
       "status": "translated",
       "text": "\\tg[Necrozma]Пожалуйста… Подготовься к любому исходу. Она может быть там, а может и нет…"
+    },
+    "group:24:aa98bf485a021d370e346821cbb64f94e1a74584b2b29b9c8e5694e49e951309": {
+      "source_hash": "aa98bf485a021d370e346821cbb64f94e1a74584b2b29b9c8e5694e49e951309",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Тц... Ну почему я бессилен именно сейчас!?"
     },
     "group:24:aab32f0ba2263137babb88a08970707f5a8ae77639d0c2bb550984cdc9cf269a": {
       "source_hash": "aab32f0ba2263137babb88a08970707f5a8ae77639d0c2bb550984cdc9cf269a",
@@ -23990,6 +24675,11 @@
       "status": "translated",
       "text": "Не хочу, чтобы меня ультрауволили…"
     },
+    "group:24:ac9643a0012dc186cb36255055d28fcde314008701764906f0fe77f5318117f4": {
+      "source_hash": "ac9643a0012dc186cb36255055d28fcde314008701764906f0fe77f5318117f4",
+      "status": "translated",
+      "text": "\\ib\\tg[Necrozma]Бу-ха-ха... Сколько же ярких звёздочек кружится у меня над головой..."
+    },
     "group:24:ac991dd3c2d928da95b77afb954db61a3246be27b683f30d1232dcee625ae376": {
       "source_hash": "ac991dd3c2d928da95b77afb954db61a3246be27b683f30d1232dcee625ae376",
       "status": "translated",
@@ -24039,6 +24729,11 @@
       "source_hash": "ace64f9e2fb84b3f16b4b6ef303ddcdbeaf67fa22d454627a266879eab7d633d",
       "status": "translated",
       "text": "Найдено: \\c[1]{1} {2}\\c[0]!"
+    },
+    "group:24:ad1adc58b33bf194579867f4a82cdb7e1800aec6c4c07a5b9d87afff819e885c": {
+      "source_hash": "ad1adc58b33bf194579867f4a82cdb7e1800aec6c4c07a5b9d87afff819e885c",
+      "status": "translated",
+      "text": "Я оке."
     },
     "group:24:ad27e0957dc64db5eba3b18ae51927862c4503746daceb6d610df7f8824a31ed": {
       "source_hash": "ad27e0957dc64db5eba3b18ae51927862c4503746daceb6d610df7f8824a31ed",
@@ -24119,6 +24814,11 @@
       "source_hash": "ae381495993130e4bd14332456018992e4d9e1afc603bf82d3aa185e9177c401",
       "status": "translated",
       "text": "Хочу сделать что-нибудь для мисс Лизы"
+    },
+    "group:24:ae49f54cebd4c5bf6628351d1470e2885cbdea0e866d606e915cd5960883083f": {
+      "source_hash": "ae49f54cebd4c5bf6628351d1470e2885cbdea0e866d606e915cd5960883083f",
+      "status": "translated",
+      "text": "\\tg[L]Я тоже могу помочь."
     },
     "group:24:ae4b562a4bd7ec01f495e2d56f4354056c997f6bd2f26b9ef3f71e90a36f0b65": {
       "source_hash": "ae4b562a4bd7ec01f495e2d56f4354056c997f6bd2f26b9ef3f71e90a36f0b65",
@@ -24360,6 +25060,11 @@
       "status": "translated",
       "text": "Стена обвалилась!"
     },
+    "group:24:b1d8c43b7033cd69676a0c163e641cbd4638525a9db0fcef1a4ca2538a21149d": {
+      "source_hash": "b1d8c43b7033cd69676a0c163e641cbd4638525a9db0fcef1a4ca2538a21149d",
+      "status": "translated",
+      "text": "\\tg[L]Когда-то я считал, что смысл боя только в победе... но уверен, что получу удовольствие от схватки с вами."
+    },
     "group:24:b1da0ac8ecc9e6a27592c1921c01303bc3dec1ae87baa93f03d2eeb9faf9a5b2": {
       "source_hash": "b1da0ac8ecc9e6a27592c1921c01303bc3dec1ae87baa93f03d2eeb9faf9a5b2",
       "status": "translated",
@@ -24480,6 +25185,11 @@
       "status": "translated",
       "text": "Карту «{1}»? Сколько штук хочешь продать?"
     },
+    "group:24:b333be6e70ad3e03f2b2baffa8c597ba108187200b7232d9c3308ffc85e7a978": {
+      "source_hash": "b333be6e70ad3e03f2b2baffa8c597ba108187200b7232d9c3308ffc85e7a978",
+      "status": "translated",
+      "text": "\\tg[Gladion]Делай что хочешь, лишь бы сил хватило и под ногами не мешался."
+    },
     "group:24:b33807ec980ff131abc9637870f13f84d2b7e4d3a4190cb482185f72768b8535": {
       "source_hash": "b33807ec980ff131abc9637870f13f84d2b7e4d3a4190cb482185f72768b8535",
       "status": "translated",
@@ -24539,6 +25249,11 @@
       "source_hash": "b3eb37acb66ba4bbe8fb1ba296815daf194be94f5a5fb50dab2fb5e4a57ba29e",
       "status": "translated",
       "text": "Выход"
+    },
+    "group:24:b40d040a5630c87db98048fc8660cdf664693db8353a3abc3edc97410b6f52d5": {
+      "source_hash": "b40d040a5630c87db98048fc8660cdf664693db8353a3abc3edc97410b6f52d5",
+      "status": "translated",
+      "text": "Даже сейчас!?"
     },
     "group:24:b4115faefdf772a8cc11081b4a6495b32761b9d3230cf09d703e6a397872334d": {
       "source_hash": "b4115faefdf772a8cc11081b4a6495b32761b9d3230cf09d703e6a397872334d",
@@ -24615,10 +25330,20 @@
       "status": "translated",
       "text": "\\tg[Lisa]Слава богу. Я так тобой горжусь!"
     },
+    "group:24:b4e19ee2ae632036a1bdee053d808dc889103022507c9a342d0ca0983a74a314": {
+      "source_hash": "b4e19ee2ae632036a1bdee053d808dc889103022507c9a342d0ca0983a74a314",
+      "status": "translated",
+      "text": "Готово!"
+    },
     "group:24:b4ff4f80ae66cf87c4e711fd25d8e8a66f87be2d9d241fa7b7f4f51168a5d852": {
       "source_hash": "b4ff4f80ae66cf87c4e711fd25d8e8a66f87be2d9d241fa7b7f4f51168a5d852",
       "status": "translated",
       "text": "Сверхэффективно!"
+    },
+    "group:24:b503ca95525775c046dd6fb377f14d2ee80522b431cbfd306e0a2f3e9d288c83": {
+      "source_hash": "b503ca95525775c046dd6fb377f14d2ee80522b431cbfd306e0a2f3e9d288c83",
+      "status": "translated",
+      "text": "Придётся справляться самим."
     },
     "group:24:b50694384f2e6cc22f26b7e3a1b8b8a4ff192d06b9bdab5de4d3484ec2db0308": {
       "source_hash": "b50694384f2e6cc22f26b7e3a1b8b8a4ff192d06b9bdab5de4d3484ec2db0308",
@@ -24659,6 +25384,11 @@
       "source_hash": "b5a97c48c95e3a8db113c95b0a4012b2e0548ef64a7e685f38c896fd0b9d8681",
       "status": "translated",
       "text": "ПОКЕМОНЫ НАПРОКАТ"
+    },
+    "group:24:b5bf2276596dd82e77d75c1b6a359b4372bcc193d6981ba04fd4996cfd9aa4c7": {
+      "source_hash": "b5bf2276596dd82e77d75c1b6a359b4372bcc193d6981ba04fd4996cfd9aa4c7",
+      "status": "translated",
+      "text": "\\tg[Lisa]Ведь всё вышло как тогда..."
     },
     "group:24:b5c584c3515404bc8f681538b56e2309c6b77ce0386b781e822ef29fc4188a12": {
       "source_hash": "b5c584c3515404bc8f681538b56e2309c6b77ce0386b781e822ef29fc4188a12",
@@ -24734,6 +25464,11 @@
       "source_hash": "b6b3fc9e085eccecd095585256ea74a5b01f69d4b8ddd04ead0e6c5d131fc893",
       "status": "translated",
       "text": "\\ib\\tg[Lisa]Я уложила его отдохнуть. Так лучше?"
+    },
+    "group:24:b6bbd454547d38e0413cf479d3baad2705e0ac03039b87b7eb05e9180e316941": {
+      "source_hash": "b6bbd454547d38e0413cf479d3baad2705e0ac03039b87b7eb05e9180e316941",
+      "status": "translated",
+      "text": "\\tg[Lusamine]Можно прислать подкрепление с других островов, но это будет непросто. Чемпион и кахуны до сих пор разбираются с разрушениями, которые оставил УЧ-Обжора... то есть Зайгард."
     },
     "group:24:b6cbd4fe3019beaadcacb5c8257fddd395cb2536f5e99985ae4f17136ca49dd8": {
       "source_hash": "b6cbd4fe3019beaadcacb5c8257fddd395cb2536f5e99985ae4f17136ca49dd8",
@@ -24865,10 +25600,25 @@
       "status": "translated",
       "text": "Вниз"
     },
+    "group:24:b86dfd02aa61606d29950374b45ee57ad32f11143868e7e5a86150817cb77977": {
+      "source_hash": "b86dfd02aa61606d29950374b45ee57ad32f11143868e7e5a86150817cb77977",
+      "status": "translated",
+      "text": "\\tg[L]И я только что сделал это снова. Клетки разлетелись недалеко, так что много времени не понадобилось."
+    },
     "group:24:b8769682ea143c99571eaaa11f9a87778421ac057f2227303f81d07e995f8f44": {
       "source_hash": "b8769682ea143c99571eaaa11f9a87778421ac057f2227303f81d07e995f8f44",
       "status": "translated",
       "text": "На {1} это не действует…"
+    },
+    "group:24:b87eb6a4e6b7baf0db2a0bbda85eb08d1df63bfe600b2f24a3a1e49c4186ef49": {
+      "source_hash": "b87eb6a4e6b7baf0db2a0bbda85eb08d1df63bfe600b2f24a3a1e49c4186ef49",
+      "status": "translated",
+      "text": "Да, у меня их много."
+    },
+    "group:24:b88356fba238d7722eef7a89e7c7171ab1d1f27e0cd8a10e23e7f34feb341a2a": {
+      "source_hash": "b88356fba238d7722eef7a89e7c7171ab1d1f27e0cd8a10e23e7f34feb341a2a",
+      "status": "translated",
+      "text": "\\tg[Squishy]Интересно, кто же в этом виноват."
     },
     "group:24:b89ad6dc2adfb2466a75ff937ebec344a5a2ba067fa0e39e51d26d575195010f": {
       "source_hash": "b89ad6dc2adfb2466a75ff937ebec344a5a2ba067fa0e39e51d26d575195010f",
@@ -25040,6 +25790,11 @@
       "status": "translated",
       "text": "{1}: {2} мешает замене!"
     },
+    "group:24:ba7c007b6d2e5137e1da7b37332779d806cab8941f11c8bbcccc30b807d666d7": {
+      "source_hash": "ba7c007b6d2e5137e1da7b37332779d806cab8941f11c8bbcccc30b807d666d7",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Вон он! Берегись, \\PN!"
+    },
     "group:24:ba7f7c22ec1dfce3dbeae66415fdf21a3e08ef0989b4a69cd28278876d8c9d72": {
       "source_hash": "ba7f7c22ec1dfce3dbeae66415fdf21a3e08ef0989b4a69cd28278876d8c9d72",
       "status": "translated",
@@ -25165,6 +25920,11 @@
       "status": "translated",
       "text": "ПОИСК ПЛИТ"
     },
+    "group:24:bc4a57e05c6e6ab150ab05d6ded3f5fd6e2be3f3c2c8d72c17075dd6a19ddd27": {
+      "source_hash": "bc4a57e05c6e6ab150ab05d6ded3f5fd6e2be3f3c2c8d72c17075dd6a19ddd27",
+      "status": "translated",
+      "text": "\\tg[Lisa]Мне теперь немного легче. В конце концов, все мы так или иначе пострадали. Так что..."
+    },
     "group:24:bc56f04397330e858fdcfb24257215f093c8ddd60d8b25dd5c7ba03cd919033e": {
       "source_hash": "bc56f04397330e858fdcfb24257215f093c8ddd60d8b25dd5c7ba03cd919033e",
       "status": "translated",
@@ -25199,6 +25959,11 @@
       "source_hash": "bcbcb8f4beb25b8fb61f9a55247039b9a1331172c671ce3ac35340d48a0f1060",
       "status": "translated",
       "text": "\\ib\\tg[Sophy]С тобой есть {1}, которому нужен массаж? Стоит 10000$. Устраивает?"
+    },
+    "group:24:bcdad3127473056a1d70358fba6e70865421fc9f2c8e64805db512a4a46d60f7": {
+      "source_hash": "bcdad3127473056a1d70358fba6e70865421fc9f2c8e64805db512a4a46d60f7",
+      "status": "translated",
+      "text": "Я снова вступлю в бой!"
     },
     "group:24:bd1795c9b9f09318585331e0d8c8f36cefccbff1bc9ad32c21e5456b69e9f3cd": {
       "source_hash": "bd1795c9b9f09318585331e0d8c8f36cefccbff1bc9ad32c21e5456b69e9f3cd",
@@ -25300,6 +26065,16 @@
       "status": "translated",
       "text": "{1} (ОА: {2}/{3})"
     },
+    "group:24:be5c0b0d075c2a48c2474e572782f4e7f4f6f4bcbff334212bde741c193e76b7": {
+      "source_hash": "be5c0b0d075c2a48c2474e572782f4e7f4f6f4bcbff334212bde741c193e76b7",
+      "status": "translated",
+      "text": "...А не окажется ли теперь {1} в том же положении, что и Некрозма?"
+    },
+    "group:24:be5fd05f6c435dd022db31a980a28e7084d7951d114801d7068616cafbd57918": {
+      "source_hash": "be5fd05f6c435dd022db31a980a28e7084d7951d114801d7068616cafbd57918",
+      "status": "translated",
+      "text": "\\ob\\tg[L]Тогда я буду здесь. Скажите, когда будете готовы."
+    },
     "group:24:be7a4b8740b975563833306ee0a6bcd028f89b8192f695e75a526e210fce9518": {
       "source_hash": "be7a4b8740b975563833306ee0a6bcd028f89b8192f695e75a526e210fce9518",
       "status": "translated",
@@ -25334,6 +26109,11 @@
       "source_hash": "beaec014936df17386b72099aa366292004d2f0533f56d5f440ede50077cf253",
       "status": "translated",
       "text": "Но этому мешает эффект «{2}» у {1}!"
+    },
+    "group:24:bede02f9c0177f09b89c508db8960a004533852f6e555f18e372395b1b15dd6f": {
+      "source_hash": "bede02f9c0177f09b89c508db8960a004533852f6e555f18e372395b1b15dd6f",
+      "status": "translated",
+      "text": "План в том, чтобы надрать задницу {1}."
     },
     "group:24:beeeeba7b38c749577ad636f64dd04dfb482c533ce2190eecad07fe752f94d98": {
       "source_hash": "beeeeba7b38c749577ad636f64dd04dfb482c533ce2190eecad07fe752f94d98",
@@ -25394,6 +26174,11 @@
       "source_hash": "bfa109f676eb3019af052c6e9fa650de2134784f5f731b48ec2e7f6a5efe0cdc",
       "status": "translated",
       "text": "{1} поднимает шум!"
+    },
+    "group:24:bfa36b8f1fa1b9c2c5f00b40aaadb25e4a82dd48743c69e0aa20c700a22b7cfc": {
+      "source_hash": "bfa36b8f1fa1b9c2c5f00b40aaadb25e4a82dd48743c69e0aa20c700a22b7cfc",
+      "status": "translated",
+      "text": "\\tg[Necrozma]\\PN! Ты в порядке!?"
     },
     "group:24:bfa71a8050d4836e01def27487e4701e721bbec2d3ef66867b30123635c1a976": {
       "source_hash": "bfa71a8050d4836e01def27487e4701e721bbec2d3ef66867b30123635c1a976",
@@ -25625,6 +26410,11 @@
       "status": "translated",
       "text": "[ГЛОБАЛЬНЫЕ МЕТАДАННЫЕ]"
     },
+    "group:24:c23b1479ea513d1e6f5cf41acfc7dded40aaedd91f9f833f438ff23839e52790": {
+      "source_hash": "c23b1479ea513d1e6f5cf41acfc7dded40aaedd91f9f833f438ff23839e52790",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Нет! Сейчас тебе его никак не победить!"
+    },
     "group:24:c2484479d17c3d905eadcf1da8bdc3935cafd96846baa15f0b567bb133cc6dae": {
       "source_hash": "c2484479d17c3d905eadcf1da8bdc3935cafd96846baa15f0b567bb133cc6dae",
       "status": "translated",
@@ -25785,6 +26575,11 @@
       "status": "translated",
       "text": "Перетащи карту, чтобы переместить её"
     },
+    "group:24:c3f985bbafaadcd069429f9ed8e8055a1444aaa2ea030e3d556eb983e6a959e2": {
+      "source_hash": "c3f985bbafaadcd069429f9ed8e8055a1444aaa2ea030e3d556eb983e6a959e2",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Да, раньше я, наверное, так бы и сказал."
+    },
     "group:24:c3fe18ef8cc7860569382714215cb2e3df5b08c4571b90322c6c89cf9a650306": {
       "source_hash": "c3fe18ef8cc7860569382714215cb2e3df5b08c4571b90322c6c89cf9a650306",
       "status": "translated",
@@ -25799,6 +26594,11 @@
       "source_hash": "c42dccf9cc4e85f9ed05671de54e37eec7aa1c34a08d65cd94f9befb8b125a75",
       "status": "translated",
       "text": "Покемон сорвался…"
+    },
+    "group:24:c439764c4f67486499ae9449046b071c7e2c810f3f92c4ede386b6c0c25f45ef": {
+      "source_hash": "c439764c4f67486499ae9449046b071c7e2c810f3f92c4ede386b6c0c25f45ef",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Ты в порядке, \\PN!?"
     },
     "group:24:c43eee98fac1af772f583247bff279ff6dd57888e8024570590f54980750ce2d": {
       "source_hash": "c43eee98fac1af772f583247bff279ff6dd57888e8024570590f54980750ce2d",
@@ -25854,6 +26654,11 @@
       "source_hash": "c4e7b66e0fd864a4b23c71328d50c81f18c8d73370ff31fb63447d90beea9efb",
       "status": "translated",
       "text": "{1} БО"
+    },
+    "group:24:c4fa74b9480dccd398f36452c49f63365c8796fd4514a173b29ada9ad0a8f112": {
+      "source_hash": "c4fa74b9480dccd398f36452c49f63365c8796fd4514a173b29ada9ad0a8f112",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Если можно... пусть он будет разноцветным!"
     },
     "group:24:c50436323fc41e97e95abaaadc0d14ef0bff9e061b720003f6c2e02f5552a092": {
       "source_hash": "c50436323fc41e97e95abaaadc0d14ef0bff9e061b720003f6c2e02f5552a092",
@@ -25914,6 +26719,11 @@
       "source_hash": "c5bf67bcf32f30e3fb3fb74c91d225680dd5ffe6c142a54a4dd808347ec4c905",
       "status": "translated",
       "text": "Надо только прислать мне свои мерки."
+    },
+    "group:24:c5c17c184eed8459a60daa137b0d7fff171d1dc2288c374d44e10f57c48ce352": {
+      "source_hash": "c5c17c184eed8459a60daa137b0d7fff171d1dc2288c374d44e10f57c48ce352",
+      "status": "translated",
+      "text": "\\tg[Lisa]Н-ну... наверное, стоит навестить Ультрамегалополис и посмотреть, как там всё изменилось. Хочу помочь тому, кто возглавил научное отделение вместо меня, придумать, как вернуть свет."
     },
     "group:24:c5e8cbfcfa07229371514a88c389e72adbea82ce9adb517ad190bff0b3abc341": {
       "source_hash": "c5e8cbfcfa07229371514a88c389e72adbea82ce9adb517ad190bff0b3abc341",
@@ -25980,6 +26790,11 @@
       "status": "translated",
       "text": "\\ib\\tg[Sophy]Хм… На тебе лица нет."
     },
+    "group:24:c693344fb1d08678378427ff51108bae6a72ca0d838d260a33e4acfea54c39a8": {
+      "source_hash": "c693344fb1d08678378427ff51108bae6a72ca0d838d260a33e4acfea54c39a8",
+      "status": "translated",
+      "text": "Шанс поимки такой низкий!?"
+    },
     "group:24:c69a00c36a8f4cc138aee52bc8a5b0ac0bc70fb6aa2d35653ba64a4cf81670a5": {
       "source_hash": "c69a00c36a8f4cc138aee52bc8a5b0ac0bc70fb6aa2d35653ba64a4cf81670a5",
       "status": "translated",
@@ -25999,6 +26814,11 @@
       "source_hash": "c6c751f4b069772af817daa901e107246906315bb40a875086aa3674bac2f187",
       "status": "translated",
       "text": "Не надо, если ты ни в кого не влюбилась…"
+    },
+    "group:24:c6ceef21059135763b51189ab3f98e1bed3e68970c7fff7ec97d9c3da6607f50": {
+      "source_hash": "c6ceef21059135763b51189ab3f98e1bed3e68970c7fff7ec97d9c3da6607f50",
+      "status": "translated",
+      "text": "\\tg[L]Спасибо. Уверен, мне понравится наш бой."
     },
     "group:24:c6cfe6e4f129a34671d10c1bbe158eff05197d388727e331951b0ec2637c194e": {
       "source_hash": "c6cfe6e4f129a34671d10c1bbe158eff05197d388727e331951b0ec2637c194e",
@@ -26045,6 +26865,11 @@
       "status": "translated",
       "text": "Девушка в кимоно"
     },
+    "group:24:c783356625bd6ee15bea92232295b62bafcd3d86adebe31f0f27cf81c84cc91a": {
+      "source_hash": "c783356625bd6ee15bea92232295b62bafcd3d86adebe31f0f27cf81c84cc91a",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Отныне я буду полагаться на \\PN, чтобы не сбиться с пути. Больше я не стану злоупотреблять своей силой, даже если захочу кому-то помочь."
+    },
     "group:24:c79b4bb5af0315fa4b372fdf99d6c5839d0379fd01ff2e4c9bbec4f738f564a9": {
       "source_hash": "c79b4bb5af0315fa4b372fdf99d6c5839d0379fd01ff2e4c9bbec4f738f564a9",
       "status": "translated",
@@ -26064,6 +26889,11 @@
       "source_hash": "c7bb66813e1d9a81821f95b92ae8a79f96a47291e4e751c8f551108664b6b901",
       "status": "translated",
       "text": "\\ib\\ob\\tg[Leader]Теперь мне нужны твоё имя и фото для личного дела. Пришли самое удачное!"
+    },
+    "group:24:c7bee49e68178ea11d07d598be7f824eea473130e725cb50b84265c8e5be32fc": {
+      "source_hash": "c7bee49e68178ea11d07d598be7f824eea473130e725cb50b84265c8e5be32fc",
+      "status": "translated",
+      "text": "\\ib\\tg[Lisa]Некрозма отдыхает. Не волнуйся, ничего я с ним не сделаю... пока!"
     },
     "group:24:c7f5096aa02dc9eab258ceb0f467cc544b34b44f71128dfdfab657899dde8ac1": {
       "source_hash": "c7f5096aa02dc9eab258ceb0f467cc544b34b44f71128dfdfab657899dde8ac1",
@@ -26240,6 +27070,11 @@
       "status": "translated",
       "text": "\\tg[{1}]Стойте, что происходит?! Откуда такая драматичная музыка?"
     },
+    "group:24:c9e477055a2f0753d81568d574dbf7c03f2a3d9f0e95365b6b86ef0b8d5cdd2c": {
+      "source_hash": "c9e477055a2f0753d81568d574dbf7c03f2a3d9f0e95365b6b86ef0b8d5cdd2c",
+      "status": "translated",
+      "text": "\\tg[Lisa]...Вижу, что да. Слава богу!"
+    },
     "group:24:c9f1bf603863c312b5ef563b997a6e66889649186aa202de5e8e7e7f31019d66": {
       "source_hash": "c9f1bf603863c312b5ef563b997a6e66889649186aa202de5e8e7e7f31019d66",
       "status": "translated",
@@ -26274,6 +27109,11 @@
       "source_hash": "ca2981d0380a649261aafc0161457e588d2b6bde7525f15b4b42883fca176144",
       "status": "translated",
       "text": "Девятый"
+    },
+    "group:24:ca3a76b998cc42c665a1a336459ef009d6e9debadf9700e0c8a3fa6a6648451e": {
+      "source_hash": "ca3a76b998cc42c665a1a336459ef009d6e9debadf9700e0c8a3fa6a6648451e",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Простите, что перебиваю, но времени правда нет! Мисс, пожалуйста, не ставьте под угрозу жизни всех на этих островах из-за ненависти ко мне!"
     },
     "group:24:ca3def7f578c3e845c424eadd37ce6d7e86646273bf93281d115f48986500bd2": {
       "source_hash": "ca3def7f578c3e845c424eadd37ce6d7e86646273bf93281d115f48986500bd2",
@@ -26770,6 +27610,11 @@
       "status": "translated",
       "text": "Распределитель опыта выключен."
     },
+    "group:24:cf62b968d07d84682ac3d2af28b0c2c54097085b1f474af47fdd3cf9851deb44": {
+      "source_hash": "cf62b968d07d84682ac3d2af28b0c2c54097085b1f474af47fdd3cf9851deb44",
+      "status": "translated",
+      "text": "\\tg[Gladion]...К алтарю Пони? Хм."
+    },
     "group:24:cf7cd4f51bce6a518657b1e5aabd5e1ffac5a1a22ce66735a1ab5896f3f2080f": {
       "source_hash": "cf7cd4f51bce6a518657b1e5aabd5e1ffac5a1a22ce66735a1ab5896f3f2080f",
       "status": "translated",
@@ -26809,6 +27654,11 @@
       "source_hash": "cfdd62c0ff1cb8085163bd841dec680e3fd3329cc2d7eb243e7aab95f043d63d",
       "status": "translated",
       "text": "Ты пробиваешь защиту противника!"
+    },
+    "group:24:cfef592da223b99d163ce4010e37168db20bf9ef60e71fd8a6048d512e392e5b": {
+      "source_hash": "cfef592da223b99d163ce4010e37168db20bf9ef60e71fd8a6048d512e392e5b",
+      "status": "translated",
+      "text": "Надо спешить на остров Пони."
     },
     "group:24:cfefd233fe248330099cf2f87d04568a970147e7b9da2e881bca2cf1bd65ee28": {
       "source_hash": "cfefd233fe248330099cf2f87d04568a970147e7b9da2e881bca2cf1bd65ee28",
@@ -26885,6 +27735,11 @@
       "status": "translated",
       "text": "Приёмы {1} заряжаются электричеством!"
     },
+    "group:24:d09b168dffb1e58def2371b763f6a639914a00dbf58cb7a0e7ce083a0a1a648a": {
+      "source_hash": "d09b168dffb1e58def2371b763f6a639914a00dbf58cb7a0e7ce083a0a1a648a",
+      "status": "translated",
+      "text": "Это вторая флейта?"
+    },
     "group:24:d09b2a709273be5911e0606d4592211d06b1d53652b2bffc01e61c6d9eaa850b": {
       "source_hash": "d09b2a709273be5911e0606d4592211d06b1d53652b2bffc01e61c6d9eaa850b",
       "status": "translated",
@@ -26959,6 +27814,11 @@
       "source_hash": "d14e984ee923250d5f509949c74f620dfe5780a2ebdb72291b9250dab146deea",
       "status": "translated",
       "text": "Лишь бы мне покупали побольше D△ritos"
+    },
+    "group:24:d15cfe27841d91367501dde942f4dff754c1fe91575559ca12b174a5b6b07dca": {
+      "source_hash": "d15cfe27841d91367501dde942f4dff754c1fe91575559ca12b174a5b6b07dca",
+      "status": "translated",
+      "text": "Э-э-эй, хочу увидеть человеческую форму..."
     },
     "group:24:d16477c5c5aa34f0ed2d8b5d6e7b46faae050a93b3308945f5042c57b9f1b468": {
       "source_hash": "d16477c5c5aa34f0ed2d8b5d6e7b46faae050a93b3308945f5042c57b9f1b468",
@@ -27079,6 +27939,11 @@
       "source_hash": "d297eb897991a8d58ddccff0f510b7dae1f7e8eb7d3b1f9d3bb5d3968d9ba95e",
       "status": "translated",
       "text": "Стандартный кубок"
+    },
+    "group:24:d2995f79c7aa3be157af4f84ca7182c2bad2ecfe9c5de583e5301f342861c680": {
+      "source_hash": "d2995f79c7aa3be157af4f84ca7182c2bad2ecfe9c5de583e5301f342861c680",
+      "status": "translated",
+      "text": "\\tg[Lisa]Ты хочешь поймать Некрозму!? Да он ни за что..."
     },
     "group:24:d2e4011ec50a85df277f2af0250ff7a6e09c4dbdac9f733cbba75fb9c0915307": {
       "source_hash": "d2e4011ec50a85df277f2af0250ff7a6e09c4dbdac9f733cbba75fb9c0915307",
@@ -27330,6 +28195,11 @@
       "status": "translated",
       "text": "Уже знает"
     },
+    "group:24:d5e016de193973e2c29e92090b9a797bf7741b4fb45491f7ac40da1b4df0a8f2": {
+      "source_hash": "d5e016de193973e2c29e92090b9a797bf7741b4fb45491f7ac40da1b4df0a8f2",
+      "status": "translated",
+      "text": "\\tg[L]Похоже, у тебя и правда всё хорошо, Зайгард. Если это всё, то я пойду."
+    },
     "group:24:d5e0235d6d61d8fe67f7c0cf17dce7d36f94184105f1c0fd450d184857245b92": {
       "source_hash": "d5e0235d6d61d8fe67f7c0cf17dce7d36f94184105f1c0fd450d184857245b92",
       "status": "translated",
@@ -27355,10 +28225,20 @@
       "status": "translated",
       "text": "\\ib\\ob\\tg[Necrozma]Летим туда, куда нас направила мисс Лилли!"
     },
+    "group:24:d61259269b75dec988114f18e0e20167e4d1a53856e7b96796280f617ffeeac7": {
+      "source_hash": "d61259269b75dec988114f18e0e20167e4d1a53856e7b96796280f617ffeeac7",
+      "status": "translated",
+      "text": "Что это?"
+    },
     "group:24:d61856baad0fa52ed4f99d480f60bbd4292d317e57d489c2944e230c0cf4c10b": {
       "source_hash": "d61856baad0fa52ed4f99d480f60bbd4292d317e57d489c2944e230c0cf4c10b",
       "status": "translated",
       "text": "Хочешь сменить способность у {1}?"
+    },
+    "group:24:d61c9d27f5845ec10aa5ea7d0a07f913f4d6e568f553d0873bc6a80c3ceb7084": {
+      "source_hash": "d61c9d27f5845ec10aa5ea7d0a07f913f4d6e568f553d0873bc6a80c3ceb7084",
+      "status": "translated",
+      "text": "Вообще-то..."
     },
     "group:24:d627cc0db658fdc1ba0ad41eade261a7ead681bf9673abf2ec526d2639e4052c": {
       "source_hash": "d627cc0db658fdc1ba0ad41eade261a7ead681bf9673abf2ec526d2639e4052c",
@@ -27425,6 +28305,11 @@
       "status": "translated",
       "text": "Покемоны"
     },
+    "group:24:d704de23351ab080b235f2a8c3314cfe7adddd11322a89d5fd57b015d3e313a0": {
+      "source_hash": "d704de23351ab080b235f2a8c3314cfe7adddd11322a89d5fd57b015d3e313a0",
+      "status": "translated",
+      "text": "...Эта мягкая штуковина похожа на {1}. Нужно скорее надеть на неё Z-подавитель."
+    },
     "group:24:d712c06cbe048b91fa6de4250bc600707c67a2d87e7271848bd691e8727f06c6": {
       "source_hash": "d712c06cbe048b91fa6de4250bc600707c67a2d87e7271848bd691e8727f06c6",
       "status": "translated",
@@ -27434,6 +28319,11 @@
       "source_hash": "d72b199908729e811f0f4e63dca4434f75d8c8bc6af450caa9f4490f7f708870",
       "status": "translated",
       "text": "Можно выбрать не более {1} покемонов."
+    },
+    "group:24:d7343460387c2f9c9708fa85b4d338495778d8362a2c6debc07923ee1a0fd85c": {
+      "source_hash": "d7343460387c2f9c9708fa85b4d338495778d8362a2c6debc07923ee1a0fd85c",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Лучше я побуду рядом с \\PN, если понадоблюсь. {1} всё ещё может быть больно..."
     },
     "group:24:d73a841e613a34583d67b30de979b833297ddddc19aa7fe201400cebb8894781": {
       "source_hash": "d73a841e613a34583d67b30de979b833297ddddc19aa7fe201400cebb8894781",
@@ -27569,6 +28459,11 @@
       "source_hash": "d937bb116a2ea9405a1d2728d8fc864b1b161fcc741c67e8a6dec8d4ab85df04",
       "status": "translated",
       "text": "Вот что ты хотел спросить у Некрозмы."
+    },
+    "group:24:d95fe6a54b036c9c651ab62c88badce6a10f1ff87faf55fd4caae76ff5a01729": {
+      "source_hash": "d95fe6a54b036c9c651ab62c88badce6a10f1ff87faf55fd4caae76ff5a01729",
+      "status": "translated",
+      "text": "\\tg[Lisa]Ого... Вот это и правда много ягод. Ну что ж, поможем ему прийти в себя и отвезём в Рай Эфира!"
     },
     "group:24:d9644ee33509dddced0ed0ea83026cd86547a5e3c24fcbf6001c27f4bc975db8": {
       "source_hash": "d9644ee33509dddced0ed0ea83026cd86547a5e3c24fcbf6001c27f4bc975db8",
@@ -27740,6 +28635,11 @@
       "status": "translated",
       "text": "Суббота"
     },
+    "group:24:dbfb8c72b4d08a4abd4f046d7251f067962fbdc6f269b4be2f48a42182170f6d": {
+      "source_hash": "dbfb8c72b4d08a4abd4f046d7251f067962fbdc6f269b4be2f48a42182170f6d",
+      "status": "translated",
+      "text": "\\obПохоже, Некрозма поправится. Это не та история, в которой герой в конце собой жертвует."
+    },
     "group:24:dc1fbbf0a457b1137d2565646b13106131bee0d0b245f5a85943cf1d722858e4": {
       "source_hash": "dc1fbbf0a457b1137d2565646b13106131bee0d0b245f5a85943cf1d722858e4",
       "status": "translated",
@@ -27905,6 +28805,11 @@
       "status": "translated",
       "text": "Клетка"
     },
+    "group:24:de11f68682505c5c3865479f623fb7ad47b64b311a556b73c9be25a05c69ccb7": {
+      "source_hash": "de11f68682505c5c3865479f623fb7ad47b64b311a556b73c9be25a05c69ccb7",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Бу-ха-ха! Как насчёт поднять этот бой повыше?"
+    },
     "group:24:de2b79de9d1bc1d32e915476c2e7b4d6cbb34b042b05d6f28ddb7376253d4b8a": {
       "source_hash": "de2b79de9d1bc1d32e915476c2e7b4d6cbb34b042b05d6f28ddb7376253d4b8a",
       "status": "translated",
@@ -28005,6 +28910,11 @@
       "status": "translated",
       "text": "Паралич у {1} проходит!"
     },
+    "group:24:df945caa72ddf8d50c10ffbc8ff3cb08b747b22ae26427ffb0e009d1e20e5280": {
+      "source_hash": "df945caa72ddf8d50c10ffbc8ff3cb08b747b22ae26427ffb0e009d1e20e5280",
+      "status": "translated",
+      "text": "Кажется, есть одна идея."
+    },
     "group:24:dfa44603b970e45389ac0c01ec562cc11a99b223535e08249975a20fe53ee6bc": {
       "source_hash": "dfa44603b970e45389ac0c01ec562cc11a99b223535e08249975a20fe53ee6bc",
       "status": "translated",
@@ -28045,10 +28955,20 @@
       "status": "translated",
       "text": "Отпустить"
     },
+    "group:24:e04e946f6abb9cabac2eaf152f1df051e18d04f3cf61aff592ae328cdea6190e": {
+      "source_hash": "e04e946f6abb9cabac2eaf152f1df051e18d04f3cf61aff592ae328cdea6190e",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Правда!? Какая же..."
+    },
     "group:24:e0504b8c81e7efa0e0eb56a9216e5167e1b3a8fd5141876d07fcc4ab7b85d0db": {
       "source_hash": "e0504b8c81e7efa0e0eb56a9216e5167e1b3a8fd5141876d07fcc4ab7b85d0db",
       "status": "translated",
       "text": "Использовано: {1}."
+    },
+    "group:24:e05ccda237351aa329dd2ded5f4f65380ab827fe46517677405e2731c7ea5130": {
+      "source_hash": "e05ccda237351aa329dd2ded5f4f65380ab827fe46517677405e2731c7ea5130",
+      "status": "translated",
+      "text": "\\ob\\tg[Necrozma]Бу-ха-ха! Мы сделаем всё, что сможем!"
     },
     "group:24:e06667bc3ddc715eada2e47e91f4efd34137301ff7109a11dd8a2f8375957d71": {
       "source_hash": "e06667bc3ddc715eada2e47e91f4efd34137301ff7109a11dd8a2f8375957d71",
@@ -28150,6 +29070,11 @@
       "status": "translated",
       "text": "Хочу поменять музыку в магазине"
     },
+    "group:24:e11b38b9f2d20880f5948f8d11fed9d127bfd4e0243415545b83498b7c754d23": {
+      "source_hash": "e11b38b9f2d20880f5948f8d11fed9d127bfd4e0243415545b83498b7c754d23",
+      "status": "translated",
+      "text": "Мы справились вместе."
+    },
     "group:24:e129c9239a782d2600fa26e68fd83bfd2eee9ca56d49eeec67594bf1c9bb0e7d": {
       "source_hash": "e129c9239a782d2600fa26e68fd83bfd2eee9ca56d49eeec67594bf1c9bb0e7d",
       "status": "translated",
@@ -28229,6 +29154,11 @@
       "source_hash": "e223f369409c7dc348707bba27718bb86577bc85b49ca1f858e07d3eb291d31c",
       "status": "translated",
       "text": "Судя по всему, ты их очень любишь"
+    },
+    "group:24:e22b4d608c6e204074eb8fbb823d023c32468aa0e838ce226eb09aeb8565c118": {
+      "source_hash": "e22b4d608c6e204074eb8fbb823d023c32468aa0e838ce226eb09aeb8565c118",
+      "status": "translated",
+      "text": "Попробую справиться с {1} без помощи."
     },
     "group:24:e22f44073d1d00d898b77c748528106f512bbc734be34d75815f46350ce84024": {
       "source_hash": "e22f44073d1d00d898b77c748528106f512bbc734be34d75815f46350ce84024",
@@ -28340,6 +29270,11 @@
       "status": "translated",
       "text": "{1} высвобождает энергию!"
     },
+    "group:24:e3b91d49f8fe339d1b88fd133dee3a18253c75259579058350009345e915880d": {
+      "source_hash": "e3b91d49f8fe339d1b88fd133dee3a18253c75259579058350009345e915880d",
+      "status": "translated",
+      "text": "\\tg[Lisa]\\PN, солнышко! Ты в порядке!?"
+    },
     "group:24:e3c2d2d519f0dc996d3851c0b687c16bb69c941b67259d75ba103af16f23fe2f": {
       "source_hash": "e3c2d2d519f0dc996d3851c0b687c16bb69c941b67259d75ba103af16f23fe2f",
       "status": "translated",
@@ -28384,6 +29319,11 @@
       "source_hash": "e41811989a6583c6c716525f1d022fc2c7b3499eead792b35206ac31f74c2213",
       "status": "translated",
       "text": "Чувствуется присутствие множества покемонов!"
+    },
+    "group:24:e429f206f98dea2473956f94e5bf56ed683e873fb4794870292c5e5042fd90fb": {
+      "source_hash": "e429f206f98dea2473956f94e5bf56ed683e873fb4794870292c5e5042fd90fb",
+      "status": "translated",
+      "text": "\\tg[L]Разумеется. Похоже, он и правда тот, за кого себя выдаёт."
     },
     "group:24:e447b786b971e48fbe09134d6f42cde37efb42fe1405d5f9191a8e11c011883c": {
       "source_hash": "e447b786b971e48fbe09134d6f42cde37efb42fe1405d5f9191a8e11c011883c",
@@ -28600,6 +29540,11 @@
       "status": "translated",
       "text": "\\tg[Necrozma]О нет..."
     },
+    "group:24:e793af0351f9f904ff140d74879bb337c3e496e00b22c0c883be8f36bd2626e5": {
+      "source_hash": "e793af0351f9f904ff140d74879bb337c3e496e00b22c0c883be8f36bd2626e5",
+      "status": "translated",
+      "text": "\\tg[Lisa]Я просто хотела хоть какой-то гарантии, что прошлое не повторится."
+    },
     "group:24:e79b6ee29ab46f3cab3f872b40154f633008c18bf2c3f1fa620d35819c7c4673": {
       "source_hash": "e79b6ee29ab46f3cab3f872b40154f633008c18bf2c3f1fa620d35819c7c4673",
       "status": "translated",
@@ -28639,6 +29584,11 @@
       "source_hash": "e808c838c43af938c7840e1adbbd8dd7f5b5ca793df0e0d9d2e8c8b06a7dc65a",
       "status": "translated",
       "text": "{1} получает урон!"
+    },
+    "group:24:e813f41fd697cf6c054e37adefd2e8c4a6e38d078dae97988298ee734cd1e853": {
+      "source_hash": "e813f41fd697cf6c054e37adefd2e8c4a6e38d078dae97988298ee734cd1e853",
+      "status": "translated",
+      "text": "\\tg[Lisa]Но... думаю, я продолжу работать в Раю Эфира. Я многим обязана президенту Лузамин за всё, что она для меня сделала. А теперь, когда я в любой момент могу навещать тебя, одно другому не мешает."
     },
     "group:24:e81c9e5744cdfae57a94ee29b44f9c0a10a76f59388a4a2f971fd28e1a6ac851": {
       "source_hash": "e81c9e5744cdfae57a94ee29b44f9c0a10a76f59388a4a2f971fd28e1a6ac851",
@@ -28849,6 +29799,11 @@
       "source_hash": "ea55b0adb5e2026cf572f62de4c96c8f1cd01989739dd73da29834ec13a77faf",
       "status": "translated",
       "text": "Ультрадодзё"
+    },
+    "group:24:ea577f3b1c79d23652865ccc1a3b4c685e319d2bec0e4c3c258cac41a381fe3f": {
+      "source_hash": "ea577f3b1c79d23652865ccc1a3b4c685e319d2bec0e4c3c258cac41a381fe3f",
+      "status": "translated",
+      "text": "У меня в шапке его точно нет..."
     },
     "group:24:ea57fa6acc22c54c1b362e754e35c74f7f6a1cb78ddd11f0b6776fcfededd138": {
       "source_hash": "ea57fa6acc22c54c1b362e754e35c74f7f6a1cb78ddd11f0b6776fcfededd138",
@@ -29355,6 +30310,11 @@
       "status": "translated",
       "text": "Эффект «{2}» у {1} предотвращает ожог!"
     },
+    "group:24:f11ef674015bc6ee6c9614b42046cd94532f56eade1384626f955c3a6aca28ce": {
+      "source_hash": "f11ef674015bc6ee6c9614b42046cd94532f56eade1384626f955c3a6aca28ce",
+      "status": "translated",
+      "text": "\\ib\\tg[Necrozma]Начинаем? Тебе придётся поймать меня в бою!"
+    },
     "group:24:f14608e0c9517da6126a6ea8473d7afed1e2700fe1f7054318d67217f29a928a": {
       "source_hash": "f14608e0c9517da6126a6ea8473d7afed1e2700fe1f7054318d67217f29a928a",
       "status": "translated",
@@ -29444,6 +30404,11 @@
       "source_hash": "f1dcac78af0435f149dbb849e9068b5c312815545b417ffecaaef21e1a464ab8",
       "status": "translated",
       "text": "Яйцам нельзя давать предметы."
+    },
+    "group:24:f1e9cfd7451b8b3e102d3459ef4e7d08b013f17545c19e82a443383210050212": {
+      "source_hash": "f1e9cfd7451b8b3e102d3459ef4e7d08b013f17545c19e82a443383210050212",
+      "status": "translated",
+      "text": "\\tg[Squishy]Эх... Я у тебя в долгу, так что... ладно."
     },
     "group:24:f1fd1a71c5f69ada31bb45f4f4e6c7fd1047df10489cb97564318e8e93394da1": {
       "source_hash": "f1fd1a71c5f69ada31bb45f4f4e6c7fd1047df10489cb97564318e8e93394da1",
@@ -29670,6 +30635,11 @@
       "status": "translated",
       "text": "\\tg[{1}]Бз-з-з… Неверно! Не оке!"
     },
+    "group:24:f3e9a69e9ab557f7ada5d56d11ac7bb24749b77fc72875b0edf473a017b33d8f": {
+      "source_hash": "f3e9a69e9ab557f7ada5d56d11ac7bb24749b77fc72875b0edf473a017b33d8f",
+      "status": "translated",
+      "text": "\\tg[Lisa]Он, знаешь, довольно быстро восстанавливается, так что скоро увидитесь."
+    },
     "group:24:f405bbc5dc1a22505aa7e378001f74bdd3bc77970df065a48c985132097b9d48": {
       "source_hash": "f405bbc5dc1a22505aa7e378001f74bdd3bc77970df065a48c985132097b9d48",
       "status": "translated",
@@ -29744,6 +30714,11 @@
       "source_hash": "f4f461371da92ca5d9dce225e8061e364998563fe54dc2f37dfe5c625bbeb4b1",
       "status": "translated",
       "text": "Отчаянная атака"
+    },
+    "group:24:f500b17941cf3d56f617e0ba22fd003cad61d9832267036d0f8eb45ffed376b8": {
+      "source_hash": "f500b17941cf3d56f617e0ba22fd003cad61d9832267036d0f8eb45ffed376b8",
+      "status": "translated",
+      "text": "\\tg[Lisa]\\PN, уровень энергии на острове Пони зашкаливает! Немедленно возвращайся!"
     },
     "group:24:f5156bdb49afb8d87c25cb5fab3cd54e568ea18069c222f04d6eb8b4e64745f0": {
       "source_hash": "f5156bdb49afb8d87c25cb5fab3cd54e568ea18069c222f04d6eb8b4e64745f0",
@@ -30090,6 +31065,11 @@
       "status": "translated",
       "text": "[НОВЫЙ БОЙ С ТРЕНЕРОМ]"
     },
+    "group:24:f8fc93ce613e42f92f5958c3c9d110ac391b28f0c763a69b3a17cb07861ae796": {
+      "source_hash": "f8fc93ce613e42f92f5958c3c9d110ac391b28f0c763a69b3a17cb07861ae796",
+      "status": "translated",
+      "text": "\\tg[L]Я не буду торопиться. Времени у меня предостаточно."
+    },
     "group:24:f90fb5b1b51549ab82247f6c615891edc876185ef0ae1c3899024584cd449d7a": {
       "source_hash": "f90fb5b1b51549ab82247f6c615891edc876185ef0ae1c3899024584cd449d7a",
       "status": "translated",
@@ -30435,6 +31415,11 @@
       "status": "translated",
       "text": "Мегаформы без официальной способности сохраняют способность обычной формы."
     },
+    "group:24:fcbaadcf5c538624ae51dc8179a33b6b46a63ef3544a6c68e8567c29e5490bf4": {
+      "source_hash": "fcbaadcf5c538624ae51dc8179a33b6b46a63ef3544a6c68e8567c29e5490bf4",
+      "status": "translated",
+      "text": "\\ib\\ob\\tg[Necrozma]Эй, \\PN! Я здесь!"
+    },
     "group:24:fcc0fc8f7736ba6f8fafae6842fdae3b2cb7339870291e5cc1f9dbe5a9dfc850": {
       "source_hash": "fcc0fc8f7736ba6f8fafae6842fdae3b2cb7339870291e5cc1f9dbe5a9dfc850",
       "status": "translated",
@@ -30525,6 +31510,11 @@
       "status": "translated",
       "text": "Магнитный подъём позволяет {1} уклоняться от Земляных приёмов!"
     },
+    "group:24:fd7759e4732923bb1b01836e35587089a899013ba9c439d2b0dde68ae6205dab": {
+      "source_hash": "fd7759e4732923bb1b01836e35587089a899013ba9c439d2b0dde68ae6205dab",
+      "status": "translated",
+      "text": "\\tg[Necrozma]М-мисс... Давайте поговорим, когда мир перестанет кружиться вокруг меня..."
+    },
     "group:24:fd974f739b4b631d515b201e98ee508543c4efb547910813e19b389fba81ff50": {
       "source_hash": "fd974f739b4b631d515b201e98ee508543c4efb547910813e19b389fba81ff50",
       "status": "translated",
@@ -30579,6 +31569,11 @@
       "source_hash": "fecb3e5f12c6f48cd857bbef50266e06a571d83fe46ebf65b9e6b4c6365c5944",
       "status": "translated",
       "text": "Покемон {1} уже пойман."
+    },
+    "group:24:fecf830d51eac7900dcf4b4be873c2b917d5efafd9fc03740da40307e47e87cf": {
+      "source_hash": "fecf830d51eac7900dcf4b4be873c2b917d5efafd9fc03740da40307e47e87cf",
+      "status": "translated",
+      "text": "\\tg[Necrozma]Вот, возьми. Дальше сражаюсь я!"
     },
     "group:24:fee75818afff63fae043f6e6dde7e801d6551986f7b127423aca8e45bff0136a": {
       "source_hash": "fee75818afff63fae043f6e6dde7e801d6551986f7b127423aca8e45bff0136a",
