@@ -1,4 +1,4 @@
-use crate::{patch, Result};
+use crate::{adaptation, patch, Result};
 use serde::Serialize;
 use std::{collections::BTreeSet, fs, path::{Component, Path, PathBuf}};
 
@@ -13,6 +13,7 @@ pub struct FontInfo {
     pub missing_russian: String,
     pub coverage: Vec<[u32; 2]>,
     pub patched_family: String,
+    pub adapted_coverage: Option<Vec<[u32; 2]>>,
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -22,7 +23,7 @@ pub struct FontCatalog {
     pub warnings: Vec<String>,
 }
 
-fn directory(root: &Path) -> Result<PathBuf> {
+pub(crate) fn directory(root: &Path) -> Result<PathBuf> {
     fs::read_dir(root).map_err(|e| e.to_string())?
         .filter_map(|e| e.ok())
         .find(|e| e.file_name().to_string_lossy().eq_ignore_ascii_case("fonts")
@@ -50,6 +51,16 @@ pub fn read(root: &Path, file: &str) -> Result<Vec<u8>> {
     let bytes = fs::read(&path).map_err(|e| e.to_string())?;
     ttf_parser::Face::parse(&bytes, 0).map_err(|_| "Не удалось разобрать шрифт")?;
     Ok(bytes)
+}
+
+pub fn preview(root:&Path,portable:&Path,file:&str,adapted:bool)->Result<Vec<u8>> {
+    // Validate filename and source before looking up a backup.
+    let original=read(root,file)?;
+    match adaptation::prepare_one(root,portable,file)? {
+        Some(font)=>Ok(if adapted {font.adapted}else{font.original}),
+        None if adapted=>Err("Для этого шрифта нет адаптации".into()),
+        None=>Ok(original),
+    }
 }
 
 fn ranges(points: BTreeSet<u32>) -> Vec<[u32; 2]> {
@@ -93,10 +104,10 @@ fn inspect(file: String, bytes: &[u8], fallback: Option<&str>, aliases: &[String
         _ => family.clone(),
     };
     Ok(FontInfo { file, family, full_name, russian_count, missing_russian,
-        coverage: ranges(points), patched_family })
+        coverage: ranges(points), patched_family, adapted_coverage: None })
 }
 
-pub fn catalog(root: &Path) -> Result<FontCatalog> {
+pub fn catalog(root: &Path, portable: &Path) -> Result<FontCatalog> {
     let dir = directory(root)?;
     let mut warnings = Vec::new();
     let (fallback_family, aliases) = match patch::fonts(root) {
@@ -108,7 +119,16 @@ pub fn catalog(root: &Path) -> Result<FontCatalog> {
         let entry = entry.map_err(|e| e.to_string())?;
         if !is_font(&entry.path()) { continue; }
         let file = entry.file_name().to_string_lossy().into_owned();
-        match read(root, &file).and_then(|bytes| inspect(file.clone(), &bytes, fallback_family.as_deref(), &aliases)) {
+        match (|| -> Result<FontInfo> {
+            if let Some(font)=adaptation::prepare_one(root,portable,&file)? {
+                let mut info=inspect(file.clone(),&font.original,None,&[])?;
+                let adapted=inspect(file.clone(),&font.adapted,None,&[])?;
+                info.adapted_coverage=Some(adapted.coverage);
+                return Ok(info);
+            }
+            let bytes=read(root,&file)?;
+            inspect(file.clone(),&bytes,fallback_family.as_deref(),&aliases)
+        })() {
             Ok(font) => fonts.push(font),
             Err(e) => warnings.push(format!("{file}: {e}")),
         }
@@ -132,7 +152,7 @@ mod tests {
             assert!(read(root.path(), name).is_err());
         }
         fs::write(root.path().join("Fonts/broken.ttf"), b"not a font").unwrap();
-        let result = catalog(root.path()).unwrap();
+        let result = catalog(root.path(),root.path()).unwrap();
         assert!(result.fonts.is_empty());
         assert!(!result.warnings.is_empty());
     }

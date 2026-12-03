@@ -1,4 +1,4 @@
-use crate::{compile, hash, Project, Result};
+use crate::{adaptation, compile, fonts as font_catalog, hash, Project, Result};
 use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
 use std::{fs, io::{Read, Write}, path::{Path, PathBuf}};
 
@@ -77,6 +77,9 @@ fn locate(bytes: &[u8]) -> Result<Script> {
     Ok(found.remove(0))
 }
 fn patch_script(original: &[u8], font: &str, aliases: &[String]) -> Result<Vec<u8>> {
+    patch_script_with_default(original, font, aliases, font)
+}
+fn patch_script_with_default(original: &[u8], font: &str, aliases: &[String], default: &str) -> Result<Vec<u8>> {
     let script = locate(original)?;
     if script.source.contains(MARKER) || script.source.lines().any(|l| l.trim()=="__END__") {
         return Err("Скрипт уже изменён или имеет неизвестное окончание".into());
@@ -85,6 +88,7 @@ fn patch_script(original: &[u8], font: &str, aliases: &[String]) -> Result<Vec<u
         if s.contains("#{") || s.chars().any(|c| c.is_control()) { return Err("Неподдерживаемое имя шрифта".into()); }
         serde_json::to_string(s).map_err(|e|e.to_string())
     }
+    let default_expr=if default==font { "NovaTranslateRussian::FONT".to_owned() } else { quote(default)? };
     let font=quote(font)?;
     let aliases=aliases.iter().map(|s|quote(s)).collect::<Result<Vec<_>>>()?.join(", ");
     let extra=format!(r#"
@@ -124,7 +128,7 @@ Settings.const_set(:LANGUAGES, [["Russian", "russian"]])
 PokemonSystem.prepend(NovaTranslateRussian::Language)
 Font.prepend(NovaTranslateRussian::FontName)
 Font.singleton_class.prepend(NovaTranslateRussian::DefaultFont)
-Font.default_name = NovaTranslateRussian::FONT
+Font.default_name = {default_expr}
 MessageTypes.singleton_class.prepend(NovaTranslateRussian::Messages)
 MessageTypes.load_message_files("russian")
 "#);
@@ -167,7 +171,7 @@ pub(crate) fn fonts(root:&Path)->Result<(String,Vec<String>)> {
     aliases.sort(); aliases.dedup(); aliases.retain(|a|!a.is_empty()&&!a.eq_ignore_ascii_case(&font));
     Ok((font,aliases))
 }
-fn backup_dir(root:&Path, portable:&Path)->Result<PathBuf> {
+pub(crate) fn backup_dir(root:&Path, portable:&Path)->Result<PathBuf> {
     let absolute=fs::canonicalize(root).map_err(err)?;
     Ok(portable.join("backups").join(hash(&absolute.to_string_lossy())))
 }
@@ -203,41 +207,71 @@ fn transaction(data:&Path,files:&[(&str,Option<Vec<u8>>)]) -> Result<()> {
     }
     Ok(())
 }
+fn script_is_known(current:&[u8], original:&[u8], legacy:&[u8], patched:&[u8], dir:&Path)->Result<bool>{
+    if current==original || current==legacy || current==patched {return Ok(true);}
+    let recorded=optional(&dir.join("applied-plugin.sha256"))?;
+    Ok(recorded.is_some_and(|v|v==adaptation::digest(current).as_bytes()))
+}
+fn planned_script(root:&Path, original:&[u8], adaptations:&[adaptation::Prepared])->Result<(Vec<u8>,Vec<u8>,String)> {
+    let (font,mut aliases)=fonts(root)?;
+    let legacy=patch_script(original,&font,&aliases)?;
+    adaptation::filter_aliases(&mut aliases,adaptations);
+    let default=if adaptations.iter().any(|f|f.aliases.iter().any(|n|n.eq_ignore_ascii_case("Power Green"))) {"Power Green"}else{&font};
+    let patched=patch_script_with_default(original,&font,&aliases,default)?;
+    Ok((legacy,patched,font))
+}
 pub fn apply(root:&Path,portable:&Path,project:&Project)->Result<String> {
     let data=root.join("Data");
     let dict=compile(&fs::read(data.join("messages_game.dat")).map_err(err)?,project)?;
     let core=fs::read(data.join("messages_core.dat")).map_err(err)?;
     let current=fs::read(data.join(PLUGINS)).map_err(err)?;
-    let (font,aliases)=fonts(root)?;
+    let adaptations=adaptation::prepare(root,portable)?;
     let dir=backup_dir(root,portable)?;
     let saved=optional(&dir.join(PLUGINS))?;
     let original=saved.as_ref().unwrap_or(&current);
-    let patched=patch_script(original,&font,&aliases)?;
-    if &current!=original && current!=patched {
+    let (legacy,patched,font)=planned_script(root,original,&adaptations)?;
+    if !script_is_known(&current,original,&legacy,&patched,&dir)? {
         return Err("PluginScripts.rxdata изменён извне. Патч не установлен.".into());
     }
     fs::create_dir_all(&dir).map_err(err)?;
     for name in FILES {backup(&data,&dir,name)?;}
-    transaction(&data,&[(GAME,Some(dict)),(CORE,Some(core)),(PLUGINS,Some(patched))])?;
-    Ok(format!("Патч установлен. Запустите игру. Шрифт: {font}"))
+    for adapted in &adaptations {adaptation::save_backup(root,portable,adapted)?;}
+    let font_dir=font_catalog::directory(root)?;
+    let names:Vec<String>=adaptations.iter().map(|f|font_dir.join(&f.file).strip_prefix(root).map(|p|p.to_string_lossy().into_owned()).map_err(|_|"Invalid font path")).collect::<std::result::Result<_,_>>()?;
+    let mut files:Vec<(&str,Option<Vec<u8>>)>=adaptations.iter().zip(&names).map(|(f,n)|(n.as_str(),Some(f.adapted.clone()))).collect();
+    files.push(("Data/messages_russian_game.dat",Some(dict)));
+    files.push(("Data/messages_russian_core.dat",Some(core)));
+    let patched_hash=adaptation::digest(&patched);
+    files.push(("Data/PluginScripts.rxdata",Some(patched)));
+    transaction(root,&files)?;
+    atomic_write(&dir.join("applied-plugin.sha256"),patched_hash.as_bytes())?;
+    Ok(format!("Патч установлен. Адаптировано шрифтов: {}. Резервный шрифт: {font}. Запустите игру.",adaptations.len()))
 }
 pub fn restore(root:&Path,portable:&Path)->Result<()> {
     let data=root.join("Data");
     let dir=backup_dir(root,portable)?;
     let original=fs::read(dir.join(PLUGINS)).map_err(|_|"Резервная копия игры не найдена")?;
     let current=fs::read(data.join(PLUGINS)).map_err(err)?;
-    let (font,aliases)=fonts(root)?;
-    if current!=original && current!=patch_script(&original,&font,&aliases)? {
+    let adaptations=adaptation::prepare(root,portable)?;
+    let (legacy,patched,_)=planned_script(root,&original,&adaptations)?;
+    if !script_is_known(&current,&original,&legacy,&patched,&dir)? {
         return Err("Скрипт изменён извне. Восстановление отменено.".into());
     }
-    let mut files=Vec::new();
-    for name in FILES.into_iter().rev() {
+    let mut files:Vec<(&str,Option<Vec<u8>>)>=Vec::new();
+    for (name,relative) in [(PLUGINS,"Data/PluginScripts.rxdata"),(CORE,"Data/messages_russian_core.dat"),(GAME,"Data/messages_russian_game.dat")] {
         let value=if dir.join(name).exists(){Some(fs::read(dir.join(name)).map_err(err)?)}
         else if dir.join(format!("{name}.absent")).exists(){None}
         else{return Err(format!("Нет резервной копии {name}"));};
-        files.push((name,value));
+        files.push((relative,value));
     }
-    transaction(&data,&files)
+    let font_dir=font_catalog::directory(root)?;
+    let names:Vec<String>=adaptations.iter().map(|f|font_dir.join(&f.file).strip_prefix(root).map(|p|p.to_string_lossy().into_owned()).map_err(|_|"Invalid font path")).collect::<std::result::Result<_,_>>()?;
+    for (font,name) in adaptations.iter().zip(&names) {
+        if dir.join("fonts").join(&font.file).exists() {
+            files.push((name.as_str(),Some(font.original.clone())));
+        }
+    }
+    transaction(root,&files)
 }
 #[cfg(test)]
 mod tests {

@@ -1,3 +1,4 @@
+pub mod adaptation;
 pub mod fonts;
 pub mod patch;
 pub mod marshal;

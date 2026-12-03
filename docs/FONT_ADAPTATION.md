@@ -1,0 +1,6 @@
+# Power Green Cyrillic — first pass
+Originals: Nova V3.1, three specific TTFs, source and output SHA-256 in `crates/nova-core/src/power_green_recipes.json`. No full fonts are included. Each delta is zlib-compressed copy/literal operations (0 + LE u32 source offset + LE u32 count; 1 + LE u32 count + literal bytes), Base64 encoded. Source hash and output hash checked, never apply to arbitrary variants.
+
+Design: 64 font units per pixel, original normal/Narrow capital height 9 pixels, x-height 6; Small cap 7, x-height 5. Exact matching Latin glyphs are aliased to Cyrillic АВЕКМНОРСТХаеорсхуЁё (including existing diaeresis); 46 remaining glyphs per face are authored as pixel contours. Wide Ж/Ш/Щ/Ы/Ю remain wider where needed. All original cmap entries, hmtx and glyph coordinates compared with FontTools after generation; original glyf byte records retained, new records appended; checksum validated, local FreeType visual sample rendered. No game test yet. In future retain the editable glyph matrices in version control when regenerating, and check original licensing before redistributing any full font.
+
+Next: evaluate actual screenshots and refine letter forms, then Power Red and Green, Power Red and Blue variants, Power Clear variants, Blok, Forced Square. Keep a fallback for non-adapted fonts.

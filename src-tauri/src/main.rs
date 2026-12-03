@@ -80,13 +80,13 @@ fn restore_game(state:tauri::State<'_,State>)->Result<(),String>{
 fn list_fonts(state:tauri::State<'_,State>)->Result<nova_core::fonts::FontCatalog,String>{
     let root=state.source.lock().map_err(|e|e.to_string())?.as_ref()
         .ok_or("Выберите папку игры")?.root.clone();
-    nova_core::fonts::catalog(&root)
+    nova_core::fonts::catalog(&root,&portable()?)
 }
 #[tauri::command]
-fn read_font(file:String,state:tauri::State<'_,State>)->Result<tauri::ipc::Response,String>{
+fn read_font(file:String,adapted:Option<bool>,state:tauri::State<'_,State>)->Result<tauri::ipc::Response,String>{
     let root=state.source.lock().map_err(|e|e.to_string())?.as_ref()
         .ok_or("Выберите папку игры")?.root.clone();
-    Ok(tauri::ipc::Response::new(nova_core::fonts::read(&root,&file)?))
+    Ok(tauri::ipc::Response::new(nova_core::fonts::preview(&root,&portable()?,&file,adapted.unwrap_or(false))?))
 }
 fn main(){
     tauri::Builder::default().plugin(tauri_plugin_dialog::init()).manage(State::default())
