@@ -1,0 +1,48 @@
+name: Author Power Red candidates
+on:
+  push:
+    branches: [font-authoring-next]
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r tools/font-authoring/requirements.txt
+      - name: Get exact upstream reference files and check hashes
+        shell: python
+        run: |
+          import hashlib
+          import urllib.request
+          from pathlib import Path
+          from urllib.parse import quote
+          folder = Path("/tmp/nova-reference-fonts")
+          folder.mkdir(exist_ok=True)
+          reference = "44bb2d253f4129f9fe57c39555d38f83b8e74863"
+          expected = {
+              "power green": "f2ca5d693564d43f5fc4ad05bbb32991e61627ed541446dc0b4dbefbebdcec3d",
+              "power green narrow": "3f1b0ccf89132671840ef1b0c8618e1e52a87de707546a4ad82403ea224ced17",
+              "power green small": "2d6b4334382460cea4e367f1ea38d57c51a1a1b54441e2bed92b0c1317357f16",
+              "power red and green": "15ba06aeea66db1b5cc30075164a829eea108ed17e59d8c79cea176cfba3040d",
+              "power red and blue": "8a6c3fcaf946b8bc12259ff91e406981b7ea965a33d9ee51a6d20643c354e3b4",
+              "power red and blue intl": "4ba98e4654599f8b82525c1f65d58044d4ec8e79b5e2ad830409aade83a56e2e",
+          }
+          for name, sha in expected.items():
+              url = f"https://raw.githubusercontent.com/Maruno17/pokemon-essentials/{reference}/Fonts/{quote(name+'.ttf')}"
+              data = urllib.request.urlopen(url,timeout=30).read()
+              assert hashlib.sha256(data).hexdigest() == sha, name
+              (folder / (name+".ttf")).write_bytes(data)
+      - run: python tools/font-authoring/generate_power_red.py /tmp/nova-reference-fonts
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo test -p nova-core
+      - name: Commit only verified delta recipes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add crates/nova-core/src/power_green_recipes.json
+          git diff --cached --quiet || git commit -m "Generate verified Power Red candidate deltas"
+          git push origin HEAD:font-authoring-next
