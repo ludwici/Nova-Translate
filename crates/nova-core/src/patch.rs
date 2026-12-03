@@ -139,7 +139,7 @@ MessageTypes.load_message_files("russian")
     if !locate(&out)?.source.contains(MARKER) { return Err("Проверка изменённого скрипта не пройдена".into()); }
     Ok(out)
 }
-fn fonts(root:&Path)->Result<(String,Vec<String>)> {
+pub(crate) fn fonts(root:&Path)->Result<(String,Vec<String>)> {
     let dir=fs::read_dir(root).map_err(err)?.filter_map(|e|e.ok())
         .find(|e|e.file_name().to_string_lossy().eq_ignore_ascii_case("fonts")&&e.path().is_dir())
         .ok_or("Не найдена папка Fonts")?.path();

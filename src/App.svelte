@@ -2,11 +2,13 @@
   import { invoke } from '@tauri-apps/api/core';
   import { open, save } from '@tauri-apps/plugin-dialog';
   import { onMount } from 'svelte';
+  import FontPreview from './FontPreview.svelte';
 
   type Entry = {id:string;group:string;category:string;source:string;source_hash:string};
   type Saved = {source_hash:string;text:string;status:'translated'|'review'|'unchanged'};
   type Project = {schema_version:number;language:string;translations:Record<string,Saved>;last_entry:string|null;snapshot?:unknown};
   type Filter = 'pending'|'translated'|'review'|'unchanged'|'stale'|'all'|'untranslated';
+  let tab: 'editor'|'fonts' = $state('editor');
   let entries: Entry[] = $state([]);
   let project: Project = $state({schema_version:1,language:'ru',translations:{},last_entry:null});
   let projectPath = $state('');
@@ -153,13 +155,20 @@
   });
 </script>
 
-<header><div><h1>Nova Translate <small>0.2.0</small></h1><p>{sourcePath||'Выберите папку игры Nova'}</p></div><div class="toolbar">
+<header><div><h1>Nova Translate <small>0.3.0</small></h1><p>{sourcePath||'Выберите папку игры Nova'}</p></div><div class="toolbar">
   <button disabled={!!busy} onclick={importGame}>Папка игры</button>
   <button disabled={!!busy} onclick={loadProject}>Импорт JSON</button>
   <button disabled={!!busy||!entries.length||dirty} onclick={exportProject}>Экспорт JSON</button>
   <button disabled={!!busy||!entries.length} onclick={restoreGame}>Снять патч</button>
   <button class="primary" disabled={!!busy||!entries.length} onclick={patchGame}>Патч</button>
 </div></header>
+<nav class="workspace-tabs" aria-label="Разделы приложения">
+  <button class:chosen={tab==='editor'} onclick={()=>tab='editor'}>Переводы</button>
+  <button class:chosen={tab==='fonts'} disabled={!!busy||!sourcePath} onclick={()=>tab='fonts'}>Шрифты</button>
+</nav>
+{#if tab==='fonts'}
+  {#key sourcePath}<FontPreview original={active?.source??''} translation={draft}/>{/key}
+{:else}
 <section class="summary">
   <div class="summary-line"><strong>Готово {percent.toFixed(1)}%</strong><span>{stats.translated.toLocaleString('ru-RU')} переведено · {stats.unchanged} без изменений · {entries.length.toLocaleString('ru-RU')} всего</span></div>
   <progress max="100" value={percent}></progress>
@@ -204,8 +213,10 @@
         <button disabled={!!busy} onclick={()=>saveEntry('untranslated')}>Сбросить</button>
       </div>
       <small class="id">{active.id}</small>
+      <button disabled={!!busy} onclick={()=>tab='fonts'}>Предпросмотр шрифтов</button>
       <button disabled={!!busy} onclick={()=>{const index=filtered.findIndex(e=>e.id===selected);const next=filtered[index+1]??filtered[0];if(next){choose(next);if(selected===next.id)page=Math.floor(filtered.indexOf(next)/pageSize);}}}>Следующая строка →</button>
     {:else}<p class="empty">Выберите строку, чтобы открыть редактор.</p>{/if}
   </section>
 </main>
+{/if}
 <footer><span>{busy||error||notice||'Готово'}</span><span title={sourcePath}>{projectPath||'Проект не выбран'}{orphaned?' · удалённых строк: '+orphaned:''}</span></footer>

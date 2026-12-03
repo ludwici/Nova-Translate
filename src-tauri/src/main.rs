@@ -76,8 +76,20 @@ fn restore_game(state:tauri::State<'_,State>)->Result<(),String>{
     let source=guard.as_ref().ok_or("Выберите папку игры")?;
     patch::restore(&source.root,&portable()?)
 }
+#[tauri::command]
+fn list_fonts(state:tauri::State<'_,State>)->Result<nova_core::fonts::FontCatalog,String>{
+    let root=state.source.lock().map_err(|e|e.to_string())?.as_ref()
+        .ok_or("Выберите папку игры")?.root.clone();
+    nova_core::fonts::catalog(&root)
+}
+#[tauri::command]
+fn read_font(file:String,state:tauri::State<'_,State>)->Result<tauri::ipc::Response,String>{
+    let root=state.source.lock().map_err(|e|e.to_string())?.as_ref()
+        .ok_or("Выберите папку игры")?.root.clone();
+    Ok(tauri::ipc::Response::new(nova_core::fonts::read(&root,&file)?))
+}
 fn main(){
     tauri::Builder::default().plugin(tauri_plugin_dialog::init()).manage(State::default())
-        .invoke_handler(tauri::generate_handler![bootstrap,import_game,load_project,save_project,export_project,validate_translation,patch_game,restore_game])
+        .invoke_handler(tauri::generate_handler![bootstrap,import_game,load_project,save_project,export_project,validate_translation,patch_game,restore_game,list_fonts,read_font])
         .run(tauri::generate_context!()).expect("Tauri application failed");
 }
