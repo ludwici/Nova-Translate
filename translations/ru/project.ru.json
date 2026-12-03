@@ -1,6 +1,6 @@
 {
   "language": "ru",
-  "last_entry": "group:9:bd60a8f921658515cb22ac148dcd7effc2f8482694601788c1cf044ae44fffa7",
+  "last_entry": "group:4:e6cb2beede7bc64540481c4e4eb407f0d5132cbffb789fbc8fafce1b04328163",
   "schema_version": 1,
   "snapshot": {
     "categories": {
@@ -11,9 +11,9 @@
           "review": 0,
           "stale": 0,
           "total": 1025,
-          "translated": 107,
+          "translated": 478,
           "unchanged": 0,
-          "untranslated": 918
+          "untranslated": 547
         }
       },
       "group:10": {
@@ -215,9 +215,9 @@
           "review": 0,
           "stale": 0,
           "total": 349,
-          "translated": 0,
-          "unchanged": 0,
-          "untranslated": 349
+          "translated": 321,
+          "unchanged": 28,
+          "untranslated": 0
         }
       },
       "group:5": {
@@ -977,15 +977,15 @@
         }
       }
     },
-    "last_category": "group:9",
+    "last_category": "group:4",
     "overall": {
       "orphaned": 0,
       "review": 0,
       "stale": 0,
       "total": 18671,
-      "translated": 6285,
-      "unchanged": 14,
-      "untranslated": 12372
+      "translated": 6977,
+      "unchanged": 42,
+      "untranslated": 11652
     },
     "source_digest": "a690481bee786fbb0993febc5e5b057c5b70a5f07e6225053c392dce3339374f"
   },
@@ -4360,40 +4360,285 @@
       "status": "translated",
       "text": "Маршрут 4"
     },
+    "group:1:0092ea4f56854eb5ad7a678401b216c2855f4847c94a71fb91d0533bf0e2e9a7": {
+      "source_hash": "0092ea4f56854eb5ad7a678401b216c2855f4847c94a71fb91d0533bf0e2e9a7",
+      "status": "translated",
+      "text": "Галпин"
+    },
+    "group:1:00a0e33566efbd28b0a58c57ec399f483671c6731adfebda1e8ad589516648d6": {
+      "source_hash": "00a0e33566efbd28b0a58c57ec399f483671c6731adfebda1e8ad589516648d6",
+      "status": "translated",
+      "text": "Октиллери"
+    },
     "group:1:01a5875ba7c8e14c5c6df62955535798c1eb8c74616ae977bf6615e9feeabc13": {
       "source_hash": "01a5875ba7c8e14c5c6df62955535798c1eb8c74616ae977bf6615e9feeabc13",
       "status": "translated",
       "text": "Граббин"
+    },
+    "group:1:0257aa09e55f992557d20e785af8f43af0e816ef031ec7706cf6390c487d1b45": {
+      "source_hash": "0257aa09e55f992557d20e785af8f43af0e816ef031ec7706cf6390c487d1b45",
+      "status": "translated",
+      "text": "Урсаринг"
+    },
+    "group:1:0284d3c001c7ff0a66ad41a2bdc08c8f92c4efa489588b3eaedc9a00b755295c": {
+      "source_hash": "0284d3c001c7ff0a66ad41a2bdc08c8f92c4efa489588b3eaedc9a00b755295c",
+      "status": "translated",
+      "text": "Зигзагун"
+    },
+    "group:1:02e8b57ac6041a7f18820a8d5bc8d46edee517720f93b84d1847705c03705ad6": {
+      "source_hash": "02e8b57ac6041a7f18820a8d5bc8d46edee517720f93b84d1847705c03705ad6",
+      "status": "translated",
+      "text": "Донфан"
+    },
+    "group:1:031a9ec2f9b81f9d976a67df66528887153a332df5e204b068ec67dccae7a32d": {
+      "source_hash": "031a9ec2f9b81f9d976a67df66528887153a332df5e204b068ec67dccae7a32d",
+      "status": "translated",
+      "text": "Артикуно"
+    },
+    "group:1:040875a89704bf996d0eb44f5c7ebed0fc29cc26a669b94784d611f9f23c1f20": {
+      "source_hash": "040875a89704bf996d0eb44f5c7ebed0fc29cc26a669b94784d611f9f23c1f20",
+      "status": "translated",
+      "text": "Кайогр"
+    },
+    "group:1:05178083336cc2cf5abff3c283da5f166cc2ae46f0693d2242ceef628a67bf4a": {
+      "source_hash": "05178083336cc2cf5abff3c283da5f166cc2ae46f0693d2242ceef628a67bf4a",
+      "status": "translated",
+      "text": "Фироу"
+    },
+    "group:1:05761491a427344e89298f86a4def2a6ff3bf6ab4a58601d05437d00ee60d996": {
+      "source_hash": "05761491a427344e89298f86a4def2a6ff3bf6ab4a58601d05437d00ee60d996",
+      "status": "translated",
+      "text": "Лантурн"
+    },
+    "group:1:065167a2924bb2fe37af7323711b9140850cb9687510895ea1a4eaef5cbf8172": {
+      "source_hash": "065167a2924bb2fe37af7323711b9140850cb9687510895ea1a4eaef5cbf8172",
+      "status": "translated",
+      "text": "Мэрилл"
+    },
+    "group:1:06db3499c4212ed6c5d3eefc7f27d09dce68ada450736b0863ffc7b60df5c171": {
+      "source_hash": "06db3499c4212ed6c5d3eefc7f27d09dce68ada450736b0863ffc7b60df5c171",
+      "status": "translated",
+      "text": "Нидорино"
+    },
+    "group:1:082885cf84ee3b59bd1906821dedf057bafb2012dbdb2e441c79b42df06ef9f9": {
+      "source_hash": "082885cf84ee3b59bd1906821dedf057bafb2012dbdb2e441c79b42df06ef9f9",
+      "status": "translated",
+      "text": "Снизел"
+    },
+    "group:1:086631b8cdafc04cd9643cae6fe3298227b1af662bdf96786edf36c30bbdd77d": {
+      "source_hash": "086631b8cdafc04cd9643cae6fe3298227b1af662bdf96786edf36c30bbdd77d",
+      "status": "translated",
+      "text": "Вибрава"
     },
     "group:1:08ce91d38fcd506a2418e36d397fe789ceb2342f1722e5b3380bd0f87ff51501": {
       "source_hash": "08ce91d38fcd506a2418e36d397fe789ceb2342f1722e5b3380bd0f87ff51501",
       "status": "translated",
       "text": "Тапу Булу"
     },
+    "group:1:0a22196cae8daf9d7a0fb353d870a41adc4911c781ac2a1d52de68ce65a54401": {
+      "source_hash": "0a22196cae8daf9d7a0fb353d870a41adc4911c781ac2a1d52de68ce65a54401",
+      "status": "translated",
+      "text": "Голбат"
+    },
+    "group:1:0bb502bd9b16e22455c36d985f509ebac88fda5a0feda15c9838f6d018f14772": {
+      "source_hash": "0bb502bd9b16e22455c36d985f509ebac88fda5a0feda15c9838f6d018f14772",
+      "status": "translated",
+      "text": "Стиликс"
+    },
+    "group:1:0bdffcad0b9507d879dcf11ab843aa6ba3cec4c5cf01e55bc1c47e6b49af6fcd": {
+      "source_hash": "0bdffcad0b9507d879dcf11ab843aa6ba3cec4c5cf01e55bc1c47e6b49af6fcd",
+      "status": "translated",
+      "text": "Клефейбл"
+    },
+    "group:1:0bfc7c805f5b4ad58ae6bc53d05d5ad2cf532c502f26f9c14d215752a7dbeaf9": {
+      "source_hash": "0bfc7c805f5b4ad58ae6bc53d05d5ad2cf532c502f26f9c14d215752a7dbeaf9",
+      "status": "translated",
+      "text": "Фералигатр"
+    },
+    "group:1:0c71279b9f85c39c6bd479854531239b56d6f5babbf9c9008b50c41bb54d1a60": {
+      "source_hash": "0c71279b9f85c39c6bd479854531239b56d6f5babbf9c9008b50c41bb54d1a60",
+      "status": "translated",
+      "text": "Пупитар"
+    },
+    "group:1:0d02aaf65fdf786e9664e1b8772331fc8bf46d5b66617da5461174f53f4564ea": {
+      "source_hash": "0d02aaf65fdf786e9664e1b8772331fc8bf46d5b66617da5461174f53f4564ea",
+      "status": "translated",
+      "text": "Омастар"
+    },
+    "group:1:0d0c96cc78f7f3b63be7d47985e05caa499be1797318dac84f8060092ba55aff": {
+      "source_hash": "0d0c96cc78f7f3b63be7d47985e05caa499be1797318dac84f8060092ba55aff",
+      "status": "translated",
+      "text": "Севайпер"
+    },
+    "group:1:0f755f45d273046ea5540082cb5a9b113aa12d55587253271cd903ab9225a12c": {
+      "source_hash": "0f755f45d273046ea5540082cb5a9b113aa12d55587253271cd903ab9225a12c",
+      "status": "translated",
+      "text": "Делибёрд"
+    },
     "group:1:0fcf67f210b0b9f92934fbe3df11ef4b800ae1293c77a3210cae10bb68520f47": {
       "source_hash": "0fcf67f210b0b9f92934fbe3df11ef4b800ae1293c77a3210cae10bb68520f47",
       "status": "translated",
       "text": "Янгус"
+    },
+    "group:1:1007d1bc85eed9a0744fa1954c99fb22275ba9cf48a949c40106faca94c8d6e6": {
+      "source_hash": "1007d1bc85eed9a0744fa1954c99fb22275ba9cf48a949c40106faca94c8d6e6",
+      "status": "translated",
+      "text": "Селеби"
     },
     "group:1:1011a2d6ac557cafc7d514217cba896676ff04630e4428b895b7e3df5a45cd88": {
       "source_hash": "1011a2d6ac557cafc7d514217cba896676ff04630e4428b895b7e3df5a45cd88",
       "status": "translated",
       "text": "Газзлорд"
     },
+    "group:1:10be608a9fedc03d16f22a69efcba5d57a0373f7fca80d7008a6f1922e8e954f": {
+      "source_hash": "10be608a9fedc03d16f22a69efcba5d57a0373f7fca80d7008a6f1922e8e954f",
+      "status": "translated",
+      "text": "Таурос"
+    },
+    "group:1:10ca40162fba796a53892e5a762f08f083fbec419882582e303b793dc9d06201": {
+      "source_hash": "10ca40162fba796a53892e5a762f08f083fbec419882582e303b793dc9d06201",
+      "status": "translated",
+      "text": "Арон"
+    },
+    "group:1:10fff6a6a2bb0f17f0bb514acc3671c47625812af7ab0b43760aa5a200f64a9d": {
+      "source_hash": "10fff6a6a2bb0f17f0bb514acc3671c47625812af7ab0b43760aa5a200f64a9d",
+      "status": "translated",
+      "text": "Слоупок"
+    },
     "group:1:1140d8e958533ed0e63b05dbca7f0608839ce4c856f5d99de486ebd1cbdf0bfe": {
       "source_hash": "1140d8e958533ed0e63b05dbca7f0608839ce4c856f5d99de486ebd1cbdf0bfe",
       "status": "translated",
       "text": "Венузавр"
+    },
+    "group:1:1145063d4b1566852026166b8767c8e5e11c4985bcf2e63c219c8d10fab91d2f": {
+      "source_hash": "1145063d4b1566852026166b8767c8e5e11c4985bcf2e63c219c8d10fab91d2f",
+      "status": "translated",
+      "text": "Кадабра"
+    },
+    "group:1:1288b865dac5c05eee064f741f3d98a51c04f9a24925810ed4471ba1a7000782": {
+      "source_hash": "1288b865dac5c05eee064f741f3d98a51c04f9a24925810ed4471ba1a7000782",
+      "status": "translated",
+      "text": "Додуо"
+    },
+    "group:1:12e8a7d1028e7b01c36cf805912c80ed16affc0d24cf0f4c10cdcfbae2dee474": {
+      "source_hash": "12e8a7d1028e7b01c36cf805912c80ed16affc0d24cf0f4c10cdcfbae2dee474",
+      "status": "translated",
+      "text": "Катерпи"
     },
     "group:1:12f15f9ab21ce266752e18b430c80302b0da83ebd0ba7727ddffbccdedfaf27e": {
       "source_hash": "12f15f9ab21ce266752e18b430c80302b0da83ebd0ba7727ddffbccdedfaf27e",
       "status": "translated",
       "text": "Лайканрок"
     },
+    "group:1:12f342a6d89b0858430e92f8f531524a9fd4aa985e38be36baf8f8fa2e0adaa2": {
+      "source_hash": "12f342a6d89b0858430e92f8f531524a9fd4aa985e38be36baf8f8fa2e0adaa2",
+      "status": "translated",
+      "text": "Марштомп"
+    },
+    "group:1:140cba372e270d591038de6f864e78b75d90b974bf47e285c22ac9e5cd6b39f8": {
+      "source_hash": "140cba372e270d591038de6f864e78b75d90b974bf47e285c22ac9e5cd6b39f8",
+      "status": "translated",
+      "text": "Гипно"
+    },
+    "group:1:145ea176efaa5b35ef36545d9159ffba36c81e4dd02971abc6ac3cccce4218dc": {
+      "source_hash": "145ea176efaa5b35ef36545d9159ffba36c81e4dd02971abc6ac3cccce4218dc",
+      "status": "translated",
+      "text": "Арканайн"
+    },
+    "group:1:148148a7c494587f691fdb3418efe46c5139c62ce7168773cfb3e3dc9d5088d2": {
+      "source_hash": "148148a7c494587f691fdb3418efe46c5139c62ce7168773cfb3e3dc9d5088d2",
+      "status": "translated",
+      "text": "Вурмпл"
+    },
+    "group:1:162d300462c6b79b060b930ae48450a229102c7d492f71e666918219a626eb6a": {
+      "source_hash": "162d300462c6b79b060b930ae48450a229102c7d492f71e666918219a626eb6a",
+      "status": "translated",
+      "text": "Сэндшрю"
+    },
     "group:1:1687eeae5fd2408f40d82f8ce0dc01552277cd76f090f559fa24955f59fbc5f1": {
       "source_hash": "1687eeae5fd2408f40d82f8ce0dc01552277cd76f090f559fa24955f59fbc5f1",
       "status": "translated",
       "text": "Рокрафф"
+    },
+    "group:1:1741bff165a65ec972d7fec512af1de71b0f6ccc98713092065890537ac42083": {
+      "source_hash": "1741bff165a65ec972d7fec512af1de71b0f6ccc98713092065890537ac42083",
+      "status": "translated",
+      "text": "Клэйдол"
+    },
+    "group:1:180914e4d5e831f52c5a67f7fe46aeed9fa2ab4d35b03e7cff2364738ba15b47": {
+      "source_hash": "180914e4d5e831f52c5a67f7fe46aeed9fa2ab4d35b03e7cff2364738ba15b47",
+      "status": "translated",
+      "text": "Спироу"
+    },
+    "group:1:183019c089fb2e4886d81b687fc99df4f440026b70a35f81d173516374cf06f2": {
+      "source_hash": "183019c089fb2e4886d81b687fc99df4f440026b70a35f81d173516374cf06f2",
+      "status": "translated",
+      "text": "Геодуд"
+    },
+    "group:1:19795fb7d1ca54885158257229c159edef494ee8d4102cdfa8bc84135611f348": {
+      "source_hash": "19795fb7d1ca54885158257229c159edef494ee8d4102cdfa8bc84135611f348",
+      "status": "translated",
+      "text": "Реджайс"
+    },
+    "group:1:1a0278b8bae6a835c8b61b195090aa60b59e420d451e8bd221e9024289185758": {
+      "source_hash": "1a0278b8bae6a835c8b61b195090aa60b59e420d451e8bd221e9024289185758",
+      "status": "translated",
+      "text": "Пиджот"
+    },
+    "group:1:1a7b0b87a3b7f7f6602cdb39abc6affa77b38a6ad28d0aace64791d7fe9e6b71": {
+      "source_hash": "1a7b0b87a3b7f7f6602cdb39abc6affa77b38a6ad28d0aace64791d7fe9e6b71",
+      "status": "translated",
+      "text": "Нидоран♂"
+    },
+    "group:1:1b368217dbbca4c2a06098cdc8c53e22908a0dc49c2a3dde3915d92c380736b8": {
+      "source_hash": "1b368217dbbca4c2a06098cdc8c53e22908a0dc49c2a3dde3915d92c380736b8",
+      "status": "translated",
+      "text": "Хонтер"
+    },
+    "group:1:1bb886e4b94c0c56c7513bbeacce42625a78dae15e2e4fe567600155daeeae7a": {
+      "source_hash": "1bb886e4b94c0c56c7513bbeacce42625a78dae15e2e4fe567600155daeeae7a",
+      "status": "translated",
+      "text": "Торчик"
+    },
+    "group:1:1bbcc9a513fc502242df21e5c59cacf3ba755d62598e4990b184c39f3f4dd058": {
+      "source_hash": "1bbcc9a513fc502242df21e5c59cacf3ba755d62598e4990b184c39f3f4dd058",
+      "status": "translated",
+      "text": "Джигглипафф"
+    },
+    "group:1:1bd44f4b74cd0727112d3d3b2282d99b87332bce55f57af9c2118f3d90afdb95": {
+      "source_hash": "1bd44f4b74cd0727112d3d3b2282d99b87332bce55f57af9c2118f3d90afdb95",
+      "status": "translated",
+      "text": "Магкарго"
+    },
+    "group:1:1c14ab058e92369019b2f741ae58c05c71965aca3cccb2f4336a55184a3e2228": {
+      "source_hash": "1c14ab058e92369019b2f741ae58c05c71965aca3cccb2f4336a55184a3e2228",
+      "status": "translated",
+      "text": "Лавдиск"
+    },
+    "group:1:1cc31b24e7a02e758de96f98d39441a4abe37a5a9db0d33ef64c18eef4d3b9ea": {
+      "source_hash": "1cc31b24e7a02e758de96f98d39441a4abe37a5a9db0d33ef64c18eef4d3b9ea",
+      "status": "translated",
+      "text": "Беллспраут"
+    },
+    "group:1:1cea0dc82c4f399399d8e28e9d9d54e499db1bad3643452fe3ca3dfbb699d747": {
+      "source_hash": "1cea0dc82c4f399399d8e28e9d9d54e499db1bad3643452fe3ca3dfbb699d747",
+      "status": "translated",
+      "text": "Хаундум"
+    },
+    "group:1:1ecded93fe65b60cc3260ccc39f9e1b250b57a8eb3452ba1e2510666693482b9": {
+      "source_hash": "1ecded93fe65b60cc3260ccc39f9e1b250b57a8eb3452ba1e2510666693482b9",
+      "status": "translated",
+      "text": "Гярадос"
+    },
+    "group:1:1f36f85bee09c0649d1d663829339542c1bfdc81f0dc02244fcaa013375daad0": {
+      "source_hash": "1f36f85bee09c0649d1d663829339542c1bfdc81f0dc02244fcaa013375daad0",
+      "status": "translated",
+      "text": "Скармори"
+    },
+    "group:1:1f852ec7351a3d44ce0db4af0972fdbeda004510588cbcafd2aba285bcb6c7fb": {
+      "source_hash": "1f852ec7351a3d44ce0db4af0972fdbeda004510588cbcafd2aba285bcb6c7fb",
+      "status": "translated",
+      "text": "Игглибафф"
     },
     "group:1:1fe39354012151b28d26374a3ba677624db8c86eeb67821aa0fea062b16e8021": {
       "source_hash": "1fe39354012151b28d26374a3ba677624db8c86eeb67821aa0fea062b16e8021",
@@ -4405,30 +4650,170 @@
       "status": "translated",
       "text": "Попплио"
     },
+    "group:1:2086ea956e6334eb35dfb08bd814ab4508ed1f8932452504a0a0553405b92367": {
+      "source_hash": "2086ea956e6334eb35dfb08bd814ab4508ed1f8932452504a0a0553405b92367",
+      "status": "translated",
+      "text": "Хантейл"
+    },
+    "group:1:2182dae4bdf9a2909bb0d6398e4f03c9584ed4ee0b498d5a473c8f53655f0422": {
+      "source_hash": "2182dae4bdf9a2909bb0d6398e4f03c9584ed4ee0b498d5a473c8f53655f0422",
+      "status": "translated",
+      "text": "Слакот"
+    },
+    "group:1:218b2e83b4294708eeed7437fa2477ab10563caad4e3ad1dfe0c034cecd03f27": {
+      "source_hash": "218b2e83b4294708eeed7437fa2477ab10563caad4e3ad1dfe0c034cecd03f27",
+      "status": "translated",
+      "text": "Мистер Майм"
+    },
+    "group:1:22533b5f415d88b3ce043363e0bc745512439462e243bde7e53d693e2aec1436": {
+      "source_hash": "22533b5f415d88b3ce043363e0bc745512439462e243bde7e53d693e2aec1436",
+      "status": "translated",
+      "text": "Понита"
+    },
+    "group:1:22a981cc8d20e17d9aea374ea409ad6cbc7af2f2b1979e54cd799e2216ff7629": {
+      "source_hash": "22a981cc8d20e17d9aea374ea409ad6cbc7af2f2b1979e54cd799e2216ff7629",
+      "status": "translated",
+      "text": "Лунатон"
+    },
     "group:1:235b6263a1a737905461273ed42bfc59fcd76cfee8331517e512dfab28675398": {
       "source_hash": "235b6263a1a737905461273ed42bfc59fcd76cfee8331517e512dfab28675398",
       "status": "translated",
       "text": "Токсапекс"
+    },
+    "group:1:237de905888482192d16dac5ffd5e5eae6e38ae9beeb6f2319a9672e5899948e": {
+      "source_hash": "237de905888482192d16dac5ffd5e5eae6e38ae9beeb6f2319a9672e5899948e",
+      "status": "translated",
+      "text": "Бэйлиф"
     },
     "group:1:238516eee320ee6298b3b280922dd557177b5e0aaad012516da15b794e348b68": {
       "source_hash": "238516eee320ee6298b3b280922dd557177b5e0aaad012516da15b794e348b68",
       "status": "translated",
       "text": "Бласефалон"
     },
+    "group:1:24c8281e7d169f0a3d5af17409cb9cb55d0d15fa6e939d83a64b35460b921fcc": {
+      "source_hash": "24c8281e7d169f0a3d5af17409cb9cb55d0d15fa6e939d83a64b35460b921fcc",
+      "status": "translated",
+      "text": "Силио"
+    },
+    "group:1:24e04eeb313ba5266c4c64a02c5d59aa070618cfaf75a3a45ebc383d472bb268": {
+      "source_hash": "24e04eeb313ba5266c4c64a02c5d59aa070618cfaf75a3a45ebc383d472bb268",
+      "status": "translated",
+      "text": "Сентрет"
+    },
     "group:1:24e8aecb7518c0db389ec94f3842597d55c5836de412e790cd1298c775a76aa6": {
       "source_hash": "24e8aecb7518c0db389ec94f3842597d55c5836de412e790cd1298c775a76aa6",
       "status": "translated",
       "text": "Инсинероар"
+    },
+    "group:1:2691048aed632e85a0a591429bd2b9cb0623420f14290a4a670b5178ec620300": {
+      "source_hash": "2691048aed632e85a0a591429bd2b9cb0623420f14290a4a670b5178ec620300",
+      "status": "translated",
+      "text": "Макухита"
     },
     "group:1:26f97ec275f4c3e39bb141021e3ea6ca94db6bff017a1a727580f6527d44bec6": {
       "source_hash": "26f97ec275f4c3e39bb141021e3ea6ca94db6bff017a1a727580f6527d44bec6",
       "status": "translated",
       "text": "Селестила"
     },
+    "group:1:2732e46b8e8c75d6e7967f94f036c422e793d8542c22eee872db8db9360661ac": {
+      "source_hash": "2732e46b8e8c75d6e7967f94f036c422e793d8542c22eee872db8db9360661ac",
+      "status": "translated",
+      "text": "Сейблай"
+    },
+    "group:1:274c6e5bc07ea14f179622deb2fa8db64b5640f2e52caa69c688ae36f30445cf": {
+      "source_hash": "274c6e5bc07ea14f179622deb2fa8db64b5640f2e52caa69c688ae36f30445cf",
+      "status": "translated",
+      "text": "Кеклеон"
+    },
     "group:1:2a19e5b017f0a0923b2ecfae277bc099f87ecf5309f984ac8bca53537ebee654": {
       "source_hash": "2a19e5b017f0a0923b2ecfae277bc099f87ecf5309f984ac8bca53537ebee654",
       "status": "translated",
       "text": "Шиинотик"
+    },
+    "group:1:2a41684036f27301fff29172c8f412aaa65fc0e9280f4a454341686d2ee99b0f": {
+      "source_hash": "2a41684036f27301fff29172c8f412aaa65fc0e9280f4a454341686d2ee99b0f",
+      "status": "translated",
+      "text": "Валрейн"
+    },
+    "group:1:2c2c509410401440621471a7fc6d42a325525ac6edb95ddc2b0221567920df7b": {
+      "source_hash": "2c2c509410401440621471a7fc6d42a325525ac6edb95ddc2b0221567920df7b",
+      "status": "translated",
+      "text": "Свайнаб"
+    },
+    "group:1:2ca44082c5e21b084a6e54a396b65351fae542fa5721ad58ddb78f4c2a235e75": {
+      "source_hash": "2ca44082c5e21b084a6e54a396b65351fae542fa5721ad58ddb78f4c2a235e75",
+      "status": "translated",
+      "text": "Аггрон"
+    },
+    "group:1:2cba6b47230c8fdfc463fb7cfc57f40a99e06aa4620630f43cdf3363197d092a": {
+      "source_hash": "2cba6b47230c8fdfc463fb7cfc57f40a99e06aa4620630f43cdf3363197d092a",
+      "status": "translated",
+      "text": "Псайдак"
+    },
+    "group:1:2ce8fe2f74c23ef72549f8f48f020062cf54c3d3b3b9f7940b033f363a22c748": {
+      "source_hash": "2ce8fe2f74c23ef72549f8f48f020062cf54c3d3b3b9f7940b033f363a22c748",
+      "status": "translated",
+      "text": "Вигорот"
+    },
+    "group:1:2d9d26942845e4455418a677765a083f0d986894a59a3f669f06a9ef1a93d5e6": {
+      "source_hash": "2d9d26942845e4455418a677765a083f0d986894a59a3f669f06a9ef1a93d5e6",
+      "status": "translated",
+      "text": "Волбит"
+    },
+    "group:1:2df8694e655925773aec74d68f01a4e9703f56e26870c288092915779aeccb80": {
+      "source_hash": "2df8694e655925773aec74d68f01a4e9703f56e26870c288092915779aeccb80",
+      "status": "translated",
+      "text": "Иви"
+    },
+    "group:1:2e2c543430a50b97f517902e242cf0fd2815160562362322d0a9a1c6abc800ed": {
+      "source_hash": "2e2c543430a50b97f517902e242cf0fd2815160562362322d0a9a1c6abc800ed",
+      "status": "translated",
+      "text": "Скиплум"
+    },
+    "group:1:2eba26794d39af3ef86e49d4386c1bfa19d092ba5e175b4437a19c98fd89fb7d": {
+      "source_hash": "2eba26794d39af3ef86e49d4386c1bfa19d092ba5e175b4437a19c98fd89fb7d",
+      "status": "translated",
+      "text": "Клэмперл"
+    },
+    "group:1:2ee93f58e6f8a2c9d924790d2ed6eacf96f0e4e35d10624a36595eb7aec983ef": {
+      "source_hash": "2ee93f58e6f8a2c9d924790d2ed6eacf96f0e4e35d10624a36595eb7aec983ef",
+      "status": "translated",
+      "text": "Хитмончан"
+    },
+    "group:1:2f66cbf3c2b63514bf6cb5ccb168c898ec7a7373497b9159c20c884286197572": {
+      "source_hash": "2f66cbf3c2b63514bf6cb5ccb168c898ec7a7373497b9159c20c884286197572",
+      "status": "translated",
+      "text": "Кангасхан"
+    },
+    "group:1:2fc06cce60021867b153f5d939cd5a2c00ac6de9e040aa2fc5b8106c8f7390a7": {
+      "source_hash": "2fc06cce60021867b153f5d939cd5a2c00ac6de9e040aa2fc5b8106c8f7390a7",
+      "status": "translated",
+      "text": "Корфиш"
+    },
+    "group:1:2ff52f79ec61d45dbd0c43dc740dbc68f7fcd4dadc6020101b8e72f8cde20f26": {
+      "source_hash": "2ff52f79ec61d45dbd0c43dc740dbc68f7fcd4dadc6020101b8e72f8cde20f26",
+      "status": "translated",
+      "text": "Даскалл"
+    },
+    "group:1:302ab83658de176a6c48e855899e33b05dcdc6df4a167802136728e3c2533cb6": {
+      "source_hash": "302ab83658de176a6c48e855899e33b05dcdc6df4a167802136728e3c2533cb6",
+      "status": "translated",
+      "text": "Раттата"
+    },
+    "group:1:3044b30ff07172274b7ea74612f7cd3d8193d3505cb0369ed6f1228495ca221f": {
+      "source_hash": "3044b30ff07172274b7ea74612f7cd3d8193d3505cb0369ed6f1228495ca221f",
+      "status": "translated",
+      "text": "Кродант"
+    },
+    "group:1:327db101a262fbf914ac13106c2ca9dae6a54ef9a0a5e9d7b3ab56b94034a0ec": {
+      "source_hash": "327db101a262fbf914ac13106c2ca9dae6a54ef9a0a5e9d7b3ab56b94034a0ec",
+      "status": "translated",
+      "text": "Комбаскен"
+    },
+    "group:1:338036a7274498b151bf64e444aa965449ca7d0a01b1d83503d7179481cb25c2": {
+      "source_hash": "338036a7274498b151bf64e444aa965449ca7d0a01b1d83503d7179481cb25c2",
+      "status": "translated",
+      "text": "Шаппет"
     },
     "group:1:33e37f1f56d348e25b75359cd26e98a5c3f7dfc2a46bf80003f45bf18df07cf2": {
       "source_hash": "33e37f1f56d348e25b75359cd26e98a5c3f7dfc2a46bf80003f45bf18df07cf2",
@@ -4440,35 +4825,280 @@
       "status": "translated",
       "text": "Магирна"
     },
+    "group:1:348dfad3ede9bd4ea38737c7efe4590f6bdd1b39aa16d733209c556099c60d03": {
+      "source_hash": "348dfad3ede9bd4ea38737c7efe4590f6bdd1b39aa16d733209c556099c60d03",
+      "status": "translated",
+      "text": "Банетт"
+    },
+    "group:1:34e58594274d6f1ad8ea252411ec3ef2ce41831107f1a2c721ce70e4048ec908": {
+      "source_hash": "34e58594274d6f1ad8ea252411ec3ef2ce41831107f1a2c721ce70e4048ec908",
+      "status": "translated",
+      "text": "Хитмонли"
+    },
+    "group:1:36072f46ac2831f325a11c78fcd690d1a754afaa23d4c2b8d6514f92a635e9e7": {
+      "source_hash": "36072f46ac2831f325a11c78fcd690d1a754afaa23d4c2b8d6514f92a635e9e7",
+      "status": "translated",
+      "text": "Мачок"
+    },
+    "group:1:365536fe63c19ebc4e6c140fcdf8040a91ebc2ddff58b96a4001e7c2a16eec3f": {
+      "source_hash": "365536fe63c19ebc4e6c140fcdf8040a91ebc2ddff58b96a4001e7c2a16eec3f",
+      "status": "translated",
+      "text": "Ломбре"
+    },
+    "group:1:37092ad702b78dc59a4e15b8608ea9016f0d9e3e75c0b3acf6c8ca54b4b49688": {
+      "source_hash": "37092ad702b78dc59a4e15b8608ea9016f0d9e3e75c0b3acf6c8ca54b4b49688",
+      "status": "translated",
+      "text": "Генгар"
+    },
+    "group:1:37e863c771a06ce1763d9b4c2bc3e65a11db39d6f8ccdd5156e00af5b5fad6b8": {
+      "source_hash": "37e863c771a06ce1763d9b4c2bc3e65a11db39d6f8ccdd5156e00af5b5fad6b8",
+      "status": "translated",
+      "text": "Зубат"
+    },
+    "group:1:386dbeb336c295adaf7a10416d38c5c2b93f498f360eee88acb90a092af304d8": {
+      "source_hash": "386dbeb336c295adaf7a10416d38c5c2b93f498f360eee88acb90a092af304d8",
+      "status": "translated",
+      "text": "Азумэрилл"
+    },
+    "group:1:394ab8c7ea9783b0ffa6c205780be6d128e5d9a814dd0c5d4af52a08674a8a96": {
+      "source_hash": "394ab8c7ea9783b0ffa6c205780be6d128e5d9a814dd0c5d4af52a08674a8a96",
+      "status": "translated",
+      "text": "Янма"
+    },
+    "group:1:3afb13d44f285b6545c1e02f0787844ef3aef6c80359327f47c8c469feeab488": {
+      "source_hash": "3afb13d44f285b6545c1e02f0787844ef3aef6c80359327f47c8c469feeab488",
+      "status": "translated",
+      "text": "Милтанк"
+    },
+    "group:1:3b122f5ace272c2bcad8fa1d176e1de228cc02aa5e3bbb4668ee2efcf82428c5": {
+      "source_hash": "3b122f5ace272c2bcad8fa1d176e1de228cc02aa5e3bbb4668ee2efcf82428c5",
+      "status": "translated",
+      "text": "Пилосвайн"
+    },
+    "group:1:3bb9cf4808063d8ebd7c7695770e1923aff808693aae903410e0e710bbe47066": {
+      "source_hash": "3bb9cf4808063d8ebd7c7695770e1923aff808693aae903410e0e710bbe47066",
+      "status": "translated",
+      "text": "Марип"
+    },
+    "group:1:3c090f83ec181c352f5df647b3ca5a20566b7118d8f83f493a48c565e4f85fe1": {
+      "source_hash": "3c090f83ec181c352f5df647b3ca5a20566b7118d8f83f493a48c565e4f85fe1",
+      "status": "translated",
+      "text": "Ральтс"
+    },
+    "group:1:3c33b1e5043448552b0e22928fe195b0152c61ffddc486c03047463a395f58ce": {
+      "source_hash": "3c33b1e5043448552b0e22928fe195b0152c61ffddc486c03047463a395f58ce",
+      "status": "translated",
+      "text": "Джамплафф"
+    },
+    "group:1:3c888c20b1d54428bc897904bfc47d0eb9101626a5a5dc8a2bdb9d69d81240ca": {
+      "source_hash": "3c888c20b1d54428bc897904bfc47d0eb9101626a5a5dc8a2bdb9d69d81240ca",
+      "status": "translated",
+      "text": "Мисдривус"
+    },
+    "group:1:3e0014f05b865002aa64b8a27ece103b63fb95ece65b60fa2239f85d7f8ff30d": {
+      "source_hash": "3e0014f05b865002aa64b8a27ece103b63fb95ece65b60fa2239f85d7f8ff30d",
+      "status": "translated",
+      "text": "Мантайн"
+    },
+    "group:1:3ed1f9198405dbda2bc942a4470cc02da6ab3b9fd1ae6d4e4c84f51f4d99ccfb": {
+      "source_hash": "3ed1f9198405dbda2bc942a4470cc02da6ab3b9fd1ae6d4e4c84f51f4d99ccfb",
+      "status": "translated",
+      "text": "Мэджикарп"
+    },
+    "group:1:3f742e19a63c137bf3bfc9e20b35487e652a6373dedc9009143ea2abcc86ab96": {
+      "source_hash": "3f742e19a63c137bf3bfc9e20b35487e652a6373dedc9009143ea2abcc86ab96",
+      "status": "translated",
+      "text": "Кабутопс"
+    },
+    "group:1:3fd56dc3ab1943e9060bb6ce5e6b06674c6afe3bb955f2f15611dd1f9c959a5a": {
+      "source_hash": "3fd56dc3ab1943e9060bb6ce5e6b06674c6afe3bb955f2f15611dd1f9c959a5a",
+      "status": "translated",
+      "text": "Стэнтлер"
+    },
+    "group:1:401d7e07736d7329001cb8921500bb659536aaa05b1ae394e52f265e303e4a48": {
+      "source_hash": "401d7e07736d7329001cb8921500bb659536aaa05b1ae394e52f265e303e4a48",
+      "status": "translated",
+      "text": "Магмар"
+    },
     "group:1:406b87aaff68aa7abd0ca48e5426b1e4c7b4b804f4c130f6b8af3053f4aa1c8f": {
       "source_hash": "406b87aaff68aa7abd0ca48e5426b1e4c7b4b804f4c130f6b8af3053f4aa1c8f",
       "status": "translated",
       "text": "Саландит"
+    },
+    "group:1:40923452fa65020dded888559c12f63b2b3aa30396f440417aca0b9a3c37d06c": {
+      "source_hash": "40923452fa65020dded888559c12f63b2b3aa30396f440417aca0b9a3c37d06c",
+      "status": "translated",
+      "text": "Тропиус"
+    },
+    "group:1:40d77cf40e6361ad19861f6cf8f9a977da585d0f399486c479c66302ba188b34": {
+      "source_hash": "40d77cf40e6361ad19861f6cf8f9a977da585d0f399486c479c66302ba188b34",
+      "status": "translated",
+      "text": "Абра"
+    },
+    "group:1:40fc9114e858bec5c7459b439dd74bd31fdfbf219ed2a2d072ed61f7ae9ae137": {
+      "source_hash": "40fc9114e858bec5c7459b439dd74bd31fdfbf219ed2a2d072ed61f7ae9ae137",
+      "status": "translated",
+      "text": "Райхорн"
+    },
+    "group:1:41ad56731829aaff0c88be9e8406b738086227ecc9c73cd82bbbfad0519bf911": {
+      "source_hash": "41ad56731829aaff0c88be9e8406b738086227ecc9c73cd82bbbfad0519bf911",
+      "status": "translated",
+      "text": "Веномот"
     },
     "group:1:41c74c2ea9f2bfb184f86939de5b97aa399b3e5cc8b83494250763777bed89f4": {
       "source_hash": "41c74c2ea9f2bfb184f86939de5b97aa399b3e5cc8b83494250763777bed89f4",
       "status": "translated",
       "text": "Бульбазавр"
     },
+    "group:1:420dc901f350f33d27ebcdc7cf19bd2f44f2409463a6071f558b9615fc39defc": {
+      "source_hash": "420dc901f350f33d27ebcdc7cf19bd2f44f2409463a6071f558b9615fc39defc",
+      "status": "translated",
+      "text": "Камерупт"
+    },
+    "group:1:437e4f00ae6a011791ac8b1639feb40c7e7713f5f3d0990151969650f751d188": {
+      "source_hash": "437e4f00ae6a011791ac8b1639feb40c7e7713f5f3d0990151969650f751d188",
+      "status": "translated",
+      "text": "Сваблу"
+    },
     "group:1:43fc54e7643eccfb45b549249b093efac005d363790db60d990e6bfd97f799a9": {
       "source_hash": "43fc54e7643eccfb45b549249b093efac005d363790db60d990e6bfd97f799a9",
       "status": "translated",
       "text": "Майм-младший"
+    },
+    "group:1:44bf8b29b0a90ba406c2de4b26c55c2eccd06a5b45c53695c8717b40c37857dd": {
+      "source_hash": "44bf8b29b0a90ba406c2de4b26c55c2eccd06a5b45c53695c8717b40c37857dd",
+      "status": "translated",
+      "text": "Диглетт"
+    },
+    "group:1:45a793c0ac6828eed47f0218040bf7f424e24128d82d17c1900cabdd0cd8ed2f": {
+      "source_hash": "45a793c0ac6828eed47f0218040bf7f424e24128d82d17c1900cabdd0cd8ed2f",
+      "status": "translated",
+      "text": "Блисси"
+    },
+    "group:1:473796ee0b66f4f4f2d260197ea4fa8161da13eb7610b0d3454eed6f56f61894": {
+      "source_hash": "473796ee0b66f4f4f2d260197ea4fa8161da13eb7610b0d3454eed6f56f61894",
+      "status": "translated",
+      "text": "Мёркроу"
     },
     "group:1:4763dc9fed48d21a18d0e45dcb2f2a6d794c24853f383c128e8e71d6b01522c6": {
       "source_hash": "4763dc9fed48d21a18d0e45dcb2f2a6d794c24853f383c128e8e71d6b01522c6",
       "status": "translated",
       "text": "Феромоса"
     },
+    "group:1:4790498df86348721934ff71f92afa3c40e350177a11df071e1919ec035bc3d8": {
+      "source_hash": "4790498df86348721934ff71f92afa3c40e350177a11df071e1919ec035bc3d8",
+      "status": "translated",
+      "text": "Геракросс"
+    },
+    "group:1:481ea8e06c2df991806015daf01b80121b41d1b7285399eb3dcde7d3cc100517": {
+      "source_hash": "481ea8e06c2df991806015daf01b80121b41d1b7285399eb3dcde7d3cc100517",
+      "status": "translated",
+      "text": "Какуна"
+    },
+    "group:1:4946a6402e12fc4bb6c1cacfd047b5c18ebc653fd571b723bda50195656e1ad7": {
+      "source_hash": "4946a6402e12fc4bb6c1cacfd047b5c18ebc653fd571b723bda50195656e1ad7",
+      "status": "translated",
+      "text": "Споинк"
+    },
+    "group:1:4b34c6a41e98370a68a4c7bd236de6fe853ec22d3e8c51d82f3f343ef0e706e1": {
+      "source_hash": "4b34c6a41e98370a68a4c7bd236de6fe853ec22d3e8c51d82f3f343ef0e706e1",
+      "status": "translated",
+      "text": "Кинглер"
+    },
+    "group:1:4b885cf71a9147fef1bf45875b4bdcaa9b6ad8a8cce7e1f773c8243978e50f3a": {
+      "source_hash": "4b885cf71a9147fef1bf45875b4bdcaa9b6ad8a8cce7e1f773c8243978e50f3a",
+      "status": "translated",
+      "text": "Каскун"
+    },
+    "group:1:4c02bfd897f6523fbce6aca557e9180b0466b03d31324cafb434cd197659c71e": {
+      "source_hash": "4c02bfd897f6523fbce6aca557e9180b0466b03d31324cafb434cd197659c71e",
+      "status": "translated",
+      "text": "Шакл"
+    },
+    "group:1:4c8ad09cd2a1cb28ad93cad833256103b05e7273f0a92b892179a29a776fea24": {
+      "source_hash": "4c8ad09cd2a1cb28ad93cad833256103b05e7273f0a92b892179a29a776fea24",
+      "status": "translated",
+      "text": "Ларвитар"
+    },
+    "group:1:4d02833f50cd1dbf8a53ae579b7585c93574e87c98868e85f7312f6900a6ddf4": {
+      "source_hash": "4d02833f50cd1dbf8a53ae579b7585c93574e87c98868e85f7312f6900a6ddf4",
+      "status": "translated",
+      "text": "Азурилл"
+    },
+    "group:1:4d8b66d4077cef4cc138140c1327908bc7166647c2ab01a5d21f26037a2e5f44": {
+      "source_hash": "4d8b66d4077cef4cc138140c1327908bc7166647c2ab01a5d21f26037a2e5f44",
+      "status": "translated",
+      "text": "Вискаш"
+    },
+    "group:1:4d945b64ea6261c3130bba890100df5cd1e0b21d584d5a7792f890791ab0343a": {
+      "source_hash": "4d945b64ea6261c3130bba890100df5cd1e0b21d584d5a7792f890791ab0343a",
+      "status": "translated",
+      "text": "Пайнко"
+    },
+    "group:1:4d99ade54511a36f84fb8e5103c981f761456c7f1a1a52ebff5de25b63c143f2": {
+      "source_hash": "4d99ade54511a36f84fb8e5103c981f761456c7f1a1a52ebff5de25b63c143f2",
+      "status": "translated",
+      "text": "Молтрес"
+    },
     "group:1:4e9250f626ed5444fc314cc9c3cba269614741989ff46b9b9678305483aca291": {
       "source_hash": "4e9250f626ed5444fc314cc9c3cba269614741989ff46b9b9678305483aca291",
       "status": "translated",
       "text": "Бевеар"
     },
+    "group:1:4ea2b3a7bf1cce9234f1c8ed4a2a50e826696580b3510dec9c8318c7f3d2a891": {
+      "source_hash": "4ea2b3a7bf1cce9234f1c8ed4a2a50e826696580b3510dec9c8318c7f3d2a891",
+      "status": "translated",
+      "text": "Джинкс"
+    },
+    "group:1:4eb9137e40a723795272adf79f3bb763cee7af7de4230fd86ac445040210ba98": {
+      "source_hash": "4eb9137e40a723795272adf79f3bb763cee7af7de4230fd86ac445040210ba98",
+      "status": "translated",
+      "text": "Драгонэйр"
+    },
+    "group:1:4ecbef55500c4d4e9f63fb61f3ce21f57563012cf79ba687a157f2e63eb37385": {
+      "source_hash": "4ecbef55500c4d4e9f63fb61f3ce21f57563012cf79ba687a157f2e63eb37385",
+      "status": "translated",
+      "text": "Маскерейн"
+    },
+    "group:1:4f9d8f44898f40f85a49153013c1fe513ffccead73c314160beeef2b66b0bd60": {
+      "source_hash": "4f9d8f44898f40f85a49153013c1fe513ffccead73c314160beeef2b66b0bd60",
+      "status": "translated",
+      "text": "Трапинч"
+    },
+    "group:1:504f3e504994a68d4b6b6be6c17ac9e3d38e743720b70925cef5d97f963b6bef": {
+      "source_hash": "504f3e504994a68d4b6b6be6c17ac9e3d38e743720b70925cef5d97f963b6bef",
+      "status": "translated",
+      "text": "Барбоуч"
+    },
+    "group:1:50570c2627c521c2dfd13f6e94aecb2778507414f772747d5de36deca95832eb": {
+      "source_hash": "50570c2627c521c2dfd13f6e94aecb2778507414f772747d5de36deca95832eb",
+      "status": "translated",
+      "text": "Кактурн"
+    },
+    "group:1:529f505da27aea4d6919e59db0dd2895eaedac94b0eb9158bdfbed6c3547269b": {
+      "source_hash": "529f505da27aea4d6919e59db0dd2895eaedac94b0eb9158bdfbed6c3547269b",
+      "status": "translated",
+      "text": "Нидокинг"
+    },
     "group:1:5376cfe8851612d74027b6606044fc75298d948862e62aa63715032b1eaccb95": {
       "source_hash": "5376cfe8851612d74027b6606044fc75298d948862e62aa63715032b1eaccb95",
       "status": "translated",
       "text": "Лурантис"
+    },
+    "group:1:5385927e0df60dd42012d072038eff1fabbf234bc96d03611db2f559db249b47": {
+      "source_hash": "5385927e0df60dd42012d072038eff1fabbf234bc96d03611db2f559db249b47",
+      "status": "translated",
+      "text": "Суикун"
+    },
+    "group:1:53ed26f70dfc9d643599e346c5582cec2faf8ebfb1e675cdefe984863b9d6630": {
+      "source_hash": "53ed26f70dfc9d643599e346c5582cec2faf8ebfb1e675cdefe984863b9d6630",
+      "status": "translated",
+      "text": "Септайл"
+    },
+    "group:1:544c05a11efe4777a182ef5206a9fad8898b7cc609ed76d1591a7bbd30735c8e": {
+      "source_hash": "544c05a11efe4777a182ef5206a9fad8898b7cc609ed76d1591a7bbd30735c8e",
+      "status": "translated",
+      "text": "Мадкип"
     },
     "group:1:54d81333cff29bee051fe02ed47df11448b942a12c0a40036013fc9d723ad508": {
       "source_hash": "54d81333cff29bee051fe02ed47df11448b942a12c0a40036013fc9d723ad508",
@@ -4480,6 +5110,11 @@
       "status": "translated",
       "text": "Вартортл"
     },
+    "group:1:55403d32bd344de03641447a3a02ad50c319d0f8159551794ddeab53d9eb970a": {
+      "source_hash": "55403d32bd344de03641447a3a02ad50c319d0f8159551794ddeab53d9eb970a",
+      "status": "translated",
+      "text": "Спинарак"
+    },
     "group:1:5558449e2ee63446b58d3710673293f21749840fcca417067c6630aadf39a0f5": {
       "source_hash": "5558449e2ee63446b58d3710673293f21749840fcca417067c6630aadf39a0f5",
       "status": "translated",
@@ -4490,20 +5125,130 @@
       "status": "translated",
       "text": "Солгалео"
     },
+    "group:1:5616addd508ec288b7915b062e8f144ff0e3e67338cebd2ccdd8a3d026d33d3d": {
+      "source_hash": "5616addd508ec288b7915b062e8f144ff0e3e67338cebd2ccdd8a3d026d33d3d",
+      "status": "translated",
+      "text": "Магби"
+    },
+    "group:1:56e7f7f99c636d3721b0f1b167a93723ad803d67cc9bace08675e4cafc61c03a": {
+      "source_hash": "56e7f7f99c636d3721b0f1b167a93723ad803d67cc9bace08675e4cafc61c03a",
+      "status": "translated",
+      "text": "Парасект"
+    },
+    "group:1:56e8d40463fcd7650e4d44f008a0d03f007119cfdf4a5d76ef10b60c2fc0e940": {
+      "source_hash": "56e8d40463fcd7650e4d44f008a0d03f007119cfdf4a5d76ef10b60c2fc0e940",
+      "status": "translated",
+      "text": "Шарпедо"
+    },
+    "group:1:571e53e5c3873965574ee9a7b9c6b7886eea9cf09d80246f95c2465d428b539a": {
+      "source_hash": "571e53e5c3873965574ee9a7b9c6b7886eea9cf09d80246f95c2465d428b539a",
+      "status": "translated",
+      "text": "Трико"
+    },
+    "group:1:57962ee89adaf672b3aa5dcbb49c071ba2dd32d7a412b0a007d0ad676e66b2ac": {
+      "source_hash": "57962ee89adaf672b3aa5dcbb49c071ba2dd32d7a412b0a007d0ad676e66b2ac",
+      "status": "translated",
+      "text": "Хо-Ох"
+    },
+    "group:1:57ee13ea824541a525388f4e3b86a27dea154d4514e14064d6e66c4fde319c80": {
+      "source_hash": "57ee13ea824541a525388f4e3b86a27dea154d4514e14064d6e66c4fde319c80",
+      "status": "translated",
+      "text": "Спинда"
+    },
+    "group:1:5807c5251e929a598325a6b3b3d7217f0d9ebccdb3477bef94b7cd039c19265b": {
+      "source_hash": "5807c5251e929a598325a6b3b3d7217f0d9ebccdb3477bef94b7cd039c19265b",
+      "status": "translated",
+      "text": "Оманайт"
+    },
+    "group:1:5896b670740783cc860e97d9c64b3bdc6b907e1675232209ed8993f5c244089e": {
+      "source_hash": "5896b670740783cc860e97d9c64b3bdc6b907e1675232209ed8993f5c244089e",
+      "status": "translated",
+      "text": "Брилум"
+    },
     "group:1:59ebfdeab6f6ed13c3c8d9dbf249ebc472f95490018595d0b3a9350cbb6b5a83": {
       "source_hash": "59ebfdeab6f6ed13c3c8d9dbf249ebc472f95490018595d0b3a9350cbb6b5a83",
       "status": "translated",
       "text": "Литтен"
+    },
+    "group:1:5a038132789e747e4f01bbf92334fbeb84272530e27ace777f4a008bd3787815": {
+      "source_hash": "5a038132789e747e4f01bbf92334fbeb84272530e27ace777f4a008bd3787815",
+      "status": "translated",
+      "text": "Хитмонтоп"
+    },
+    "group:1:5a254bfea6e9b59b7445c1b3f71fd301b8ddee5668421d08aff7d5bbc5585208": {
+      "source_hash": "5a254bfea6e9b59b7445c1b3f71fd301b8ddee5668421d08aff7d5bbc5585208",
+      "status": "translated",
+      "text": "Оддиш"
+    },
+    "group:1:5aff2ce408fb63e32910386b26e124c60aaab1b9f038bdb30672626b56400c45": {
+      "source_hash": "5aff2ce408fb63e32910386b26e124c60aaab1b9f038bdb30672626b56400c45",
+      "status": "translated",
+      "text": "Лилип"
+    },
+    "group:1:5b238f10739b42346503b5fa4e2c73496901e8971920b3b9b758f6f1bf68b91b": {
+      "source_hash": "5b238f10739b42346503b5fa4e2c73496901e8971920b3b9b758f6f1bf68b91b",
+      "status": "translated",
+      "text": "Алтария"
+    },
+    "group:1:5be1d530e4dd269c409a3fa547e234582e539c546aeba6ea3fb2cd7bd5c024fe": {
+      "source_hash": "5be1d530e4dd269c409a3fa547e234582e539c546aeba6ea3fb2cd7bd5c024fe",
+      "status": "translated",
+      "text": "Торкол"
     },
     "group:1:5c0c4f52dda43f0a9481c3005077873d07a87bae82bff7475f5236b4c78f85c5": {
       "source_hash": "5c0c4f52dda43f0a9481c3005077873d07a87bae82bff7475f5236b4c78f85c5",
       "status": "translated",
       "text": "Фомантис"
     },
+    "group:1:5cbfc0094b5779cbe2cdc29c314f58e551a8c16d27c421eae673a3b90283e486": {
+      "source_hash": "5cbfc0094b5779cbe2cdc29c314f58e551a8c16d27c421eae673a3b90283e486",
+      "status": "translated",
+      "text": "Лудиколо"
+    },
+    "group:1:5e6b42dacf3c26251fbe3077fe873fe9ca6044aaffc81901bae0d8b8a7223801": {
+      "source_hash": "5e6b42dacf3c26251fbe3077fe873fe9ca6044aaffc81901bae0d8b8a7223801",
+      "status": "translated",
+      "text": "Белдум"
+    },
     "group:1:5f73a5f49f299194c58fa5ce99cec7b3da0e212fb21225badf3a2784a0c58a7f": {
       "source_hash": "5f73a5f49f299194c58fa5ce99cec7b3da0e212fb21225badf3a2784a0c58a7f",
       "status": "translated",
       "text": "Рибомби"
+    },
+    "group:1:5f9898a36e6cb875d34df822a8027778a472086343350f4973fb15ed8aee9f3e": {
+      "source_hash": "5f9898a36e6cb875d34df822a8027778a472086343350f4973fb15ed8aee9f3e",
+      "status": "translated",
+      "text": "Шеллдер"
+    },
+    "group:1:5fadd439ebb381db28aad0e8bd9d088c21bbb40a51b1177c6bcec70d91b60262": {
+      "source_hash": "5fadd439ebb381db28aad0e8bd9d088c21bbb40a51b1177c6bcec70d91b60262",
+      "status": "translated",
+      "text": "Теддиурса"
+    },
+    "group:1:5fe5cdeb81f0f93a9a7308974294f47a06300b7b320df1e736415d64ef056994": {
+      "source_hash": "5fe5cdeb81f0f93a9a7308974294f47a06300b7b320df1e736415d64ef056994",
+      "status": "translated",
+      "text": "Венонат"
+    },
+    "group:1:6008ec80a1869fc8863874896942e178dc5af12223cc69f93f6faee72b277f3f": {
+      "source_hash": "6008ec80a1869fc8863874896942e178dc5af12223cc69f93f6faee72b277f3f",
+      "status": "translated",
+      "text": "Амбреон"
+    },
+    "group:1:6008f633c21d39ef18de6264dcfd1f749f51cf1765df9928b45fe78e3a2b89d4": {
+      "source_hash": "6008f633c21d39ef18de6264dcfd1f749f51cf1765df9928b45fe78e3a2b89d4",
+      "status": "translated",
+      "text": "Назлиф"
+    },
+    "group:1:60164e6fa066ba5fd10b921d405b95fd2b90be06f55e8a3cf19c6600ce0d68f3": {
+      "source_hash": "60164e6fa066ba5fd10b921d405b95fd2b90be06f55e8a3cf19c6600ce0d68f3",
+      "status": "translated",
+      "text": "Хутхут"
+    },
+    "group:1:60c44a8a054ea50af7d6a8533625f899a0df0bbaa31493c3a695dbea2bd8d3db": {
+      "source_hash": "60c44a8a054ea50af7d6a8533625f899a0df0bbaa31493c3a695dbea2bd8d3db",
+      "status": "translated",
+      "text": "Гранбулл"
     },
     "group:1:617cce9bed6e9a3a4b8584367453fa63db22db5c01484c8a28b7b7fdb2ac909e": {
       "source_hash": "617cce9bed6e9a3a4b8584367453fa63db22db5c01484c8a28b7b7fdb2ac909e",
@@ -4520,6 +5265,26 @@
       "status": "translated",
       "text": "Хакамо-о"
     },
+    "group:1:62c2402d42684dbb5934cfd94820052b7d5c4bbbca2d9978371dbd38fc7abbd7": {
+      "source_hash": "62c2402d42684dbb5934cfd94820052b7d5c4bbbca2d9978371dbd38fc7abbd7",
+      "status": "translated",
+      "text": "Медитайт"
+    },
+    "group:1:630498404203baea7d8cab70d3799d7f33047d98e492c0c565886beaa5d9e8bc": {
+      "source_hash": "630498404203baea7d8cab70d3799d7f33047d98e492c0c565886beaa5d9e8bc",
+      "status": "translated",
+      "text": "Беллоссом"
+    },
+    "group:1:63144d915fdbe38a2bfa173d98d31e7810a1f9354ef6d8198b5fbfbb608dc8bd": {
+      "source_hash": "63144d915fdbe38a2bfa173d98d31e7810a1f9354ef6d8198b5fbfbb608dc8bd",
+      "status": "translated",
+      "text": "Розелия"
+    },
+    "group:1:631d37544e10e44f1d84656bbc7287d2512e5708c3ad33f9492733a8b1f5e9eb": {
+      "source_hash": "631d37544e10e44f1d84656bbc7287d2512e5708c3ad33f9492733a8b1f5e9eb",
+      "status": "translated",
+      "text": "Тангела"
+    },
     "group:1:633623d903bbb613f2a704684d1212ae1de775ecc4b07dbe999cedb19a8a1d29": {
       "source_hash": "633623d903bbb613f2a704684d1212ae1de775ecc4b07dbe999cedb19a8a1d29",
       "status": "translated",
@@ -4535,6 +5300,21 @@
       "status": "translated",
       "text": "Пассимиан"
     },
+    "group:1:645db8657a7e4f0f6b375895de42753a5a975c19afdb737b4515cf6043087a45": {
+      "source_hash": "645db8657a7e4f0f6b375895de42753a5a975c19afdb737b4515cf6043087a45",
+      "status": "translated",
+      "text": "Нидоквин"
+    },
+    "group:1:6461859f8de5d29b6fbc925f9efff51693170c33ff9c9968e0ac26628e09788d": {
+      "source_hash": "6461859f8de5d29b6fbc925f9efff51693170c33ff9c9968e0ac26628e09788d",
+      "status": "translated",
+      "text": "Визинг"
+    },
+    "group:1:646ccd7004b5b786ecf236075ea1b084d4f015178e94c9b5d1ee2c451a499659": {
+      "source_hash": "646ccd7004b5b786ecf236075ea1b084d4f015178e94c9b5d1ee2c451a499659",
+      "status": "translated",
+      "text": "Слагма"
+    },
     "group:1:64b9bc08b4ada4705793892f2d0921dfb5b868ed1b6b1c8f3eb14ce6d5bd3f97": {
       "source_hash": "64b9bc08b4ada4705793892f2d0921dfb5b868ed1b6b1c8f3eb14ce6d5bd3f97",
       "status": "translated",
@@ -4545,25 +5325,195 @@
       "status": "translated",
       "text": "Крабоминабл"
     },
+    "group:1:64e281e76c65929853fd0e50dbd522bd5d28cefc4edf8df3e7bd72f624c8e29c": {
+      "source_hash": "64e281e76c65929853fd0e50dbd522bd5d28cefc4edf8df3e7bd72f624c8e29c",
+      "status": "translated",
+      "text": "Слоукинг"
+    },
+    "group:1:6511f86afa14d2b067693f06ee622f584d0d26b59157b788b921b9dcbe64abec": {
+      "source_hash": "6511f86afa14d2b067693f06ee622f584d0d26b59157b788b921b9dcbe64abec",
+      "status": "translated",
+      "text": "Армальдо"
+    },
+    "group:1:652fe7a53fba9b6f799467638d36c8456014618b89f89a205359ac4cb70fd563": {
+      "source_hash": "652fe7a53fba9b6f799467638d36c8456014618b89f89a205359ac4cb70fd563",
+      "status": "translated",
+      "text": "Тайрог"
+    },
+    "group:1:655e849e600a11a10f951bd79dcf0fd829a4da6f1b41e2858bf3c6c8b01b123b": {
+      "source_hash": "655e849e600a11a10f951bd79dcf0fd829a4da6f1b41e2858bf3c6c8b01b123b",
+      "status": "translated",
+      "text": "Свамперт"
+    },
+    "group:1:65f5fd4fa747190dbb2d31dc5588abb50c57f92fa0745b6d5fee72aafac7dd8c": {
+      "source_hash": "65f5fd4fa747190dbb2d31dc5588abb50c57f92fa0745b6d5fee72aafac7dd8c",
+      "status": "translated",
+      "text": "Мавайл"
+    },
+    "group:1:66362b8714f2b8ca48c93cfa4a816cd1fd2b3f6d0ad8e39368d044f854a91e83": {
+      "source_hash": "66362b8714f2b8ca48c93cfa4a816cd1fd2b3f6d0ad8e39368d044f854a91e83",
+      "status": "translated",
+      "text": "Дастокс"
+    },
+    "group:1:66cd69009072a1412c7e32acdc4abbeff120d83d0796885e07014a0237925ce4": {
+      "source_hash": "66cd69009072a1412c7e32acdc4abbeff120d83d0796885e07014a0237925ce4",
+      "status": "translated",
+      "text": "Арбок"
+    },
+    "group:1:6701aa9afa2c6a663e2659e6317b88ba32ba98dc45eb51d8c5f3c8f409d36dca": {
+      "source_hash": "6701aa9afa2c6a663e2659e6317b88ba32ba98dc45eb51d8c5f3c8f409d36dca",
+      "status": "translated",
+      "text": "Кробат"
+    },
+    "group:1:67a04a122b9a1aac326233c78f9c79c76ad03edd7f1b3d93e6b26625facef003": {
+      "source_hash": "67a04a122b9a1aac326233c78f9c79c76ad03edd7f1b3d93e6b26625facef003",
+      "status": "translated",
+      "text": "Сёрскит"
+    },
+    "group:1:67a9ace0d69aa9803a914d542c474c6bc7b3f05dfff9649d90fefd0fc94e2503": {
+      "source_hash": "67a9ace0d69aa9803a914d542c474c6bc7b3f05dfff9649d90fefd0fc94e2503",
+      "status": "translated",
+      "text": "Горбисс"
+    },
+    "group:1:67c4fe3c9625ffb0f13b540f3436f5b5443ea33c78f4af8781e0d444ed7abfc3": {
+      "source_hash": "67c4fe3c9625ffb0f13b540f3436f5b5443ea33c78f4af8781e0d444ed7abfc3",
+      "status": "translated",
+      "text": "Нату"
+    },
+    "group:1:67f4d8652ba8c0e900cfc3318bee31c143ea5c732e6e186902402597d0db4644": {
+      "source_hash": "67f4d8652ba8c0e900cfc3318bee31c143ea5c732e6e186902402597d0db4644",
+      "status": "translated",
+      "text": "Вейлорд"
+    },
+    "group:1:6831a858df2a64a2a6acc619b0aab5cc3cdb0da15083898ee5ba11a90060e4ed": {
+      "source_hash": "6831a858df2a64a2a6acc619b0aab5cc3cdb0da15083898ee5ba11a90060e4ed",
+      "status": "translated",
+      "text": "Мяут"
+    },
+    "group:1:689c67e1c00d434951d8ec741497f0efb454572806cdfd9cac84ac955b0baab5": {
+      "source_hash": "689c67e1c00d434951d8ec741497f0efb454572806cdfd9cac84ac955b0baab5",
+      "status": "translated",
+      "text": "Глайгар"
+    },
+    "group:1:68a944c28f4c5cdd29ea4dc767885e62ed75ff4fab7ab46ca4c6c79fe04ad4e8": {
+      "source_hash": "68a944c28f4c5cdd29ea4dc767885e62ed75ff4fab7ab46ca4c6c79fe04ad4e8",
+      "status": "translated",
+      "text": "Гроулит"
+    },
+    "group:1:68d447a187fc10f272927145629eafbeddbe2700363a71f85d43e065aabac186": {
+      "source_hash": "68d447a187fc10f272927145629eafbeddbe2700363a71f85d43e065aabac186",
+      "status": "translated",
+      "text": "Реликант"
+    },
     "group:1:695589fc55d5d32f4b97ae487dbca31b1ee5a02c185f2f2b916d705c99348b0d": {
       "source_hash": "695589fc55d5d32f4b97ae487dbca31b1ee5a02c185f2f2b916d705c99348b0d",
       "status": "translated",
       "text": "Стаффул"
+    },
+    "group:1:699b649afa5c6c86107cb0b3c1f5aa94d3cc9f8e3183548ddeb9903f9b359ba6": {
+      "source_hash": "699b649afa5c6c86107cb0b3c1f5aa94d3cc9f8e3183548ddeb9903f9b359ba6",
+      "status": "translated",
+      "text": "Лапрас"
+    },
+    "group:1:6a55b91ac348e9f29fbe1538a34f77b6b916c5b0559caed60677360157c8e30c": {
+      "source_hash": "6a55b91ac348e9f29fbe1538a34f77b6b916c5b0559caed60677360157c8e30c",
+      "status": "translated",
+      "text": "Сидра"
+    },
+    "group:1:6af501eb507d1a20723784efebc072b90d437e00c0d5923e780f9f473389048e": {
+      "source_hash": "6af501eb507d1a20723784efebc072b90d437e00c0d5923e780f9f473389048e",
+      "status": "translated",
+      "text": "Меганиум"
+    },
+    "group:1:6b08587a0792f036ac57da45f09f5f812b2e6485ef2aeb8ac37394c02849627d": {
+      "source_hash": "6b08587a0792f036ac57da45f09f5f812b2e6485ef2aeb8ac37394c02849627d",
+      "status": "translated",
+      "text": "Электабазз"
+    },
+    "group:1:6b0d55b532ab58d0f32f94fb84da8cc362117405f15b4970e6ba702bfd0b852c": {
+      "source_hash": "6b0d55b532ab58d0f32f94fb84da8cc362117405f15b4970e6ba702bfd0b852c",
+      "status": "translated",
+      "text": "Клеффа"
+    },
+    "group:1:6b38e6e537d88f0bb6a37097c2cfe6b2fd26cbb349def186f0aebd550bc8d8b8": {
+      "source_hash": "6b38e6e537d88f0bb6a37097c2cfe6b2fd26cbb349def186f0aebd550bc8d8b8",
+      "status": "translated",
+      "text": "Глейли"
     },
     "group:1:6cbba09e260fa3717f8ff332899c086e241f0b38da367cd4346d11254ef8c184": {
       "source_hash": "6cbba09e260fa3717f8ff332899c086e241f0b38da367cd4346d11254ef8c184",
       "status": "translated",
       "text": "Мадбрей"
     },
+    "group:1:6d40febcf73aba01b8daf9872066fbb4a230498736e49dde99b43c04d8113ab6": {
+      "source_hash": "6d40febcf73aba01b8daf9872066fbb4a230498736e49dde99b43c04d8113ab6",
+      "status": "translated",
+      "text": "Воббаффет"
+    },
     "group:1:6df00a8a503cd806b779a364623013fcaefb81ecd8a7a6f8f648fb7c42358398": {
       "source_hash": "6df00a8a503cd806b779a364623013fcaefb81ecd8a7a6f8f648fb7c42358398",
       "status": "translated",
       "text": "Чармелеон"
     },
+    "group:1:6e51249a0f54350e9e88a9d98cddd6e4efdab38c114af6b438be6f8c4c1831ce": {
+      "source_hash": "6e51249a0f54350e9e88a9d98cddd6e4efdab38c114af6b438be6f8c4c1831ce",
+      "status": "translated",
+      "text": "Сэндслэш"
+    },
+    "group:1:6fca007355d5c4172fe756479ab8a056a06cadee21f725418dde60f9564581a7": {
+      "source_hash": "6fca007355d5c4172fe756479ab8a056a06cadee21f725418dde60f9564581a7",
+      "status": "translated",
+      "text": "Абсол"
+    },
+    "group:1:703da4e1a4098f2afccf74cfb2525e3efef1fa8a2163d77da4fd46519b1f61c8": {
+      "source_hash": "703da4e1a4098f2afccf74cfb2525e3efef1fa8a2163d77da4fd46519b1f61c8",
+      "status": "translated",
+      "text": "Лаудред"
+    },
+    "group:1:70c970f3ebda575285c1ae235975918d2c5dd74a2e870275e3af92a590569178": {
+      "source_hash": "70c970f3ebda575285c1ae235975918d2c5dd74a2e870275e3af92a590569178",
+      "status": "translated",
+      "text": "Глум"
+    },
+    "group:1:70f7909b6f3040e0de72f306c4d7b7d9988af5d7a08521ac72d68cabcbbbe9ad": {
+      "source_hash": "70f7909b6f3040e0de72f306c4d7b7d9988af5d7a08521ac72d68cabcbbbe9ad",
+      "status": "translated",
+      "text": "Аноун"
+    },
+    "group:1:71468034131f2f2236b764c48b1d4665ca8bf7a03fc98db6a361fc82805f62c6": {
+      "source_hash": "71468034131f2f2236b764c48b1d4665ca8bf7a03fc98db6a361fc82805f62c6",
+      "status": "translated",
+      "text": "Лугия"
+    },
+    "group:1:727797b674e1e8a19674fb65b0b1f108e66869c7371daa59e00a8c9ad692abf7": {
+      "source_hash": "727797b674e1e8a19674fb65b0b1f108e66869c7371daa59e00a8c9ad692abf7",
+      "status": "translated",
+      "text": "Голдин"
+    },
+    "group:1:728ab5811bf3fa33dfcd7fdff453dd54c9c3b328387bde0645c0f1903f0af906": {
+      "source_hash": "728ab5811bf3fa33dfcd7fdff453dd54c9c3b328387bde0645c0f1903f0af906",
+      "status": "translated",
+      "text": "Вингалл"
+    },
     "group:1:72dc632af62dd802c5dc867b0dfca7adf7e32c93d015c358d6805f6abec8ae0d": {
       "source_hash": "72dc632af62dd802c5dc867b0dfca7adf7e32c93d015c358d6805f6abec8ae0d",
       "status": "translated",
       "text": "Силвалли"
+    },
+    "group:1:73d6a8198afb177bea64cfb43b0d1d08837862223f1217064a6adb3fcecdf899": {
+      "source_hash": "73d6a8198afb177bea64cfb43b0d1d08837862223f1217064a6adb3fcecdf899",
+      "status": "translated",
+      "text": "Санкерн"
+    },
+    "group:1:7401f680efa102a191ed7bfa854536f656b0d28b3b2c34e4b8a19d2d3e58c0c4": {
+      "source_hash": "7401f680efa102a191ed7bfa854536f656b0d28b3b2c34e4b8a19d2d3e58c0c4",
+      "status": "translated",
+      "text": "Форретресс"
+    },
+    "group:1:7428909a1062757c7c7886759e31a39dc90a074ec63262814ef39e6bb56505d4": {
+      "source_hash": "7428909a1062757c7c7886759e31a39dc90a074ec63262814ef39e6bb56505d4",
+      "status": "translated",
+      "text": "Персиан"
     },
     "group:1:745ef2139e030c5da9b6bd2c371fa7111b386c7ad23e822f55de623ac64503a4": {
       "source_hash": "745ef2139e030c5da9b6bd2c371fa7111b386c7ad23e822f55de623ac64503a4",
@@ -4575,6 +5525,46 @@
       "status": "translated",
       "text": "Баунсвит"
     },
+    "group:1:751114ce0e7d4765d7c535ba9e2b356e4410322af42520334019277f103905ae": {
+      "source_hash": "751114ce0e7d4765d7c535ba9e2b356e4410322af42520334019277f103905ae",
+      "status": "translated",
+      "text": "Вапореон"
+    },
+    "group:1:7657fe60aa3fbb78656f713ea8cc75f1b9926a9e2224bcb9199484a73141ad61": {
+      "source_hash": "7657fe60aa3fbb78656f713ea8cc75f1b9926a9e2224bcb9199484a73141ad61",
+      "status": "translated",
+      "text": "Граймер"
+    },
+    "group:1:775419e1f0b0c4b324d4fe679cb7325a8527de004e4d9f254245f99f9e071bcb": {
+      "source_hash": "775419e1f0b0c4b324d4fe679cb7325a8527de004e4d9f254245f99f9e071bcb",
+      "status": "translated",
+      "text": "Лайнун"
+    },
+    "group:1:775d99f9cacd95b2663aebb528c667c3ec3147196e637f0fb6d2e5ce35ad5180": {
+      "source_hash": "775d99f9cacd95b2663aebb528c667c3ec3147196e637f0fb6d2e5ce35ad5180",
+      "status": "translated",
+      "text": "Бейгон"
+    },
+    "group:1:779bfa80230db726e64a543dd61c9d397d1a052d2a0045f163c322f51ee795a9": {
+      "source_hash": "779bfa80230db726e64a543dd61c9d397d1a052d2a0045f163c322f51ee795a9",
+      "status": "translated",
+      "text": "Дьюгонг"
+    },
+    "group:1:77b51bb0713da961b7b02c5d8876a105c63db3afd9fa702aaffc39e2dea9567c": {
+      "source_hash": "77b51bb0713da961b7b02c5d8876a105c63db3afd9fa702aaffc39e2dea9567c",
+      "status": "translated",
+      "text": "Пинсир"
+    },
+    "group:1:77ede5b10da1a1ecf84534a665544b8ea4d7f83ac43b909e71a38f7e29fde930": {
+      "source_hash": "77ede5b10da1a1ecf84534a665544b8ea4d7f83ac43b909e71a38f7e29fde930",
+      "status": "translated",
+      "text": "Тогетик"
+    },
+    "group:1:7801c2b35bd33a6d0bed2640bbde3bd64ff1939e0f4afcfe73fc907781ec963c": {
+      "source_hash": "7801c2b35bd33a6d0bed2640bbde3bd64ff1939e0f4afcfe73fc907781ec963c",
+      "status": "translated",
+      "text": "Голем"
+    },
     "group:1:7823558f47dd39eabef4a90de588c3d1c0455c1067992b2f70710430acadb3e3": {
       "source_hash": "7823558f47dd39eabef4a90de588c3d1c0455c1067992b2f70710430acadb3e3",
       "status": "translated",
@@ -4585,20 +5575,100 @@
       "status": "translated",
       "text": "Орикорио"
     },
+    "group:1:7923c6e7495a190cce69b6eb6c84ccf895a7a6948808008546288b8c64dafd54": {
+      "source_hash": "7923c6e7495a190cce69b6eb6c84ccf895a7a6948808008546288b8c64dafd54",
+      "status": "translated",
+      "text": "Дратини"
+    },
+    "group:1:7a3e7bb44401019d60f32624171fa93369c57aef05305c8dbc13615d33957f68": {
+      "source_hash": "7a3e7bb44401019d60f32624171fa93369c57aef05305c8dbc13615d33957f68",
+      "status": "translated",
+      "text": "Фуррет"
+    },
+    "group:1:7a88fc80f62f7d1fcaf91935e7cb7b5e81bc3d136d26e55e3060926666bf6598": {
+      "source_hash": "7a88fc80f62f7d1fcaf91935e7cb7b5e81bc3d136d26e55e3060926666bf6598",
+      "status": "translated",
+      "text": "Чикорита"
+    },
+    "group:1:7abc99c0ea18ceaf266f7eec953623e90ff16203be3a0f0fe2ecedc056bf00e6": {
+      "source_hash": "7abc99c0ea18ceaf266f7eec953623e90ff16203be3a0f0fe2ecedc056bf00e6",
+      "status": "translated",
+      "text": "Хоппип"
+    },
     "group:1:7b5c7f3c52939a8b0283bf6f02fc1e503ccf5b86e16bbccba4e39f77514ae697": {
       "source_hash": "7b5c7f3c52939a8b0283bf6f02fc1e503ccf5b86e16bbccba4e39f77514ae697",
       "status": "translated",
       "text": "Крабраулер"
+    },
+    "group:1:7e8bf361cab9f6f3f8e838767def9b72a67adf05249f664f0f21bd638566d042": {
+      "source_hash": "7e8bf361cab9f6f3f8e838767def9b72a67adf05249f664f0f21bd638566d042",
+      "status": "translated",
+      "text": "Дагтрио"
+    },
+    "group:1:7eaf93b1ac9e195e1780b85a961ffa98101269a7351b71b94b30c9f699cc5ead": {
+      "source_hash": "7eaf93b1ac9e195e1780b85a961ffa98101269a7351b71b94b30c9f699cc5ead",
+      "status": "translated",
+      "text": "Нидоран♀"
+    },
+    "group:1:7ff325126e593cab28f02d58492d48fa80975b2e89a163ce275b9a95d50ea451": {
+      "source_hash": "7ff325126e593cab28f02d58492d48fa80975b2e89a163ce275b9a95d50ea451",
+      "status": "translated",
+      "text": "Вупер"
     },
     "group:1:7ffb0a27dd010990d79131620a34ac63be1f8304a27dc1ee60d2175dc1334b4c": {
       "source_hash": "7ffb0a27dd010990d79131620a34ac63be1f8304a27dc1ee60d2175dc1334b4c",
       "status": "translated",
       "text": "Некрозма"
     },
+    "group:1:7ffd28c1e041b0f48cf55d7534b79ae76b090be6f2dbe3691958de4bb30370b2": {
+      "source_hash": "7ffd28c1e041b0f48cf55d7534b79ae76b090be6f2dbe3691958de4bb30370b2",
+      "status": "translated",
+      "text": "Голдак"
+    },
+    "group:1:8049ea3712e5a69e26dbdcc4a43a24d7e99960f3ad7de2c5e200cafd4a0d0d3f": {
+      "source_hash": "8049ea3712e5a69e26dbdcc4a43a24d7e99960f3ad7de2c5e200cafd4a0d0d3f",
+      "status": "translated",
+      "text": "Блейзикен"
+    },
+    "group:1:80f8c735370f3e808ce25087d563969d7cf8e5323e650e7809d8fd81b9349797": {
+      "source_hash": "80f8c735370f3e808ce25087d563969d7cf8e5323e650e7809d8fd81b9349797",
+      "status": "translated",
+      "text": "Санфлора"
+    },
     "group:1:818180bc4519037cce50ca0826a4621ea967708c868857d236b5d8f3569d1667": {
       "source_hash": "818180bc4519037cce50ca0826a4621ea967708c868857d236b5d8f3569d1667",
       "status": "translated",
       "text": "Стакатака"
+    },
+    "group:1:81a67ad9e577f8193701e3a1217d596ace664808e02eef4052a5898ce7c17986": {
+      "source_hash": "81a67ad9e577f8193701e3a1217d596ace664808e02eef4052a5898ce7c17986",
+      "status": "translated",
+      "text": "Джолтеон"
+    },
+    "group:1:8258ff4ce11932a1f8b073f4609ab95bb7f302356660cab81accd90bcdd882d2": {
+      "source_hash": "8258ff4ce11932a1f8b073f4609ab95bb7f302356660cab81accd90bcdd882d2",
+      "status": "translated",
+      "text": "Пучиена"
+    },
+    "group:1:82a2c73e28f6f9e92b056f7d4219d5bbd1bc1eea2c31cba042ee95b9093250e5": {
+      "source_hash": "82a2c73e28f6f9e92b056f7d4219d5bbd1bc1eea2c31cba042ee95b9093250e5",
+      "status": "translated",
+      "text": "Чимечо"
+    },
+    "group:1:82f987bafa9a6448d0c0d90bda93ff816f3da582513ab2851ac2d979af9578c9": {
+      "source_hash": "82f987bafa9a6448d0c0d90bda93ff816f3da582513ab2851ac2d979af9578c9",
+      "status": "translated",
+      "text": "Райдон"
+    },
+    "group:1:834f018489d50ac6002b5c59f8d8972f9ce9f67f699d57d6923f4d11517c5b46": {
+      "source_hash": "834f018489d50ac6002b5c59f8d8972f9ce9f67f699d57d6923f4d11517c5b46",
+      "status": "translated",
+      "text": "Лотад"
+    },
+    "group:1:84451302c99cb7708e17ba6834aa64c634c1b2e1676fecd73a8e3f294c0f7301": {
+      "source_hash": "84451302c99cb7708e17ba6834aa64c634c1b2e1676fecd73a8e3f294c0f7301",
+      "status": "translated",
+      "text": "Баттерфри"
     },
     "group:1:847b018b165a1234707d885eca25f392376b0403974923518497a37992c6abd4": {
       "source_hash": "847b018b165a1234707d885eca25f392376b0403974923518497a37992c6abd4",
@@ -4609,6 +5679,26 @@
       "source_hash": "852cf9dd64d2c0348b80181260604ca3dbba9d0c613916ffba2827c57d78c59b",
       "status": "translated",
       "text": "Бластойз"
+    },
+    "group:1:8536bc411d09d73013d98c9f6a1875f11203fd77fd088fac380b63a99c788d25": {
+      "source_hash": "8536bc411d09d73013d98c9f6a1875f11203fd77fd088fac380b63a99c788d25",
+      "status": "translated",
+      "text": "Поливаг"
+    },
+    "group:1:86d316c6584f7291f96471e8c88182661a35a0ebb3ce8812a6d4e9f84d507252": {
+      "source_hash": "86d316c6584f7291f96471e8c88182661a35a0ebb3ce8812a6d4e9f84d507252",
+      "status": "translated",
+      "text": "Хорси"
+    },
+    "group:1:876864e0a21952c35541231e0299c8ac636b04f4e32f614f763f09fe5ee9baca": {
+      "source_hash": "876864e0a21952c35541231e0299c8ac636b04f4e32f614f763f09fe5ee9baca",
+      "status": "translated",
+      "text": "Данспарс"
+    },
+    "group:1:87b5486eb8d3b730e45651ac1b68fe0064d24621e1278b5d010dac68d1a9bd5c": {
+      "source_hash": "87b5486eb8d3b730e45651ac1b68fe0064d24621e1278b5d010dac68d1a9bd5c",
+      "status": "translated",
+      "text": "Гровайл"
     },
     "group:1:87f396acedacfe1dae184703ccda8c479badc140876c62a86653e34d8b51e7f7": {
       "source_hash": "87f396acedacfe1dae184703ccda8c479badc140876c62a86653e34d8b51e7f7",
@@ -4635,10 +5725,40 @@
       "status": "translated",
       "text": "Примарина"
     },
+    "group:1:8aebf6baa29d8865f3026f7169473ddde8dcfe34b833fafc24e1eec0741840f4": {
+      "source_hash": "8aebf6baa29d8865f3026f7169473ddde8dcfe34b833fafc24e1eec0741840f4",
+      "status": "translated",
+      "text": "Мак"
+    },
+    "group:1:8bb83e707c8fc309352a88aa04dc1283d78f88ce3fe89b8f1bf898f8d9ba0152": {
+      "source_hash": "8bb83e707c8fc309352a88aa04dc1283d78f88ce3fe89b8f1bf898f8d9ba0152",
+      "status": "translated",
+      "text": "Алаказам"
+    },
+    "group:1:8c99b45327814d9e2b898af5864b2e6b6b89c796f177d91e2e10af614815c8bf": {
+      "source_hash": "8c99b45327814d9e2b898af5864b2e6b6b89c796f177d91e2e10af614815c8bf",
+      "status": "translated",
+      "text": "Реморэйд"
+    },
+    "group:1:8d4fedcdac3d1336dc9d6929551ad49093e293e939296f621cf73d6d06de4bf2": {
+      "source_hash": "8d4fedcdac3d1336dc9d6929551ad49093e293e939296f621cf73d6d06de4bf2",
+      "status": "translated",
+      "text": "Силкун"
+    },
+    "group:1:8e27297edce7aad322ad4f79afe01dc8f92ae8bf6da1317d65431e0315899753": {
+      "source_hash": "8e27297edce7aad322ad4f79afe01dc8f92ae8bf6da1317d65431e0315899753",
+      "status": "translated",
+      "text": "Эспеон"
+    },
     "group:1:8f12a791c34607ca19eceb553b931d4be5b53ed12049012c2420866020986448": {
       "source_hash": "8f12a791c34607ca19eceb553b931d4be5b53ed12049012c2420866020986448",
       "status": "translated",
       "text": "Мелтан"
+    },
+    "group:1:900422cb3e34901e6796a915d40d9466e46b42fdbcc85aa80026fee0dc314360": {
+      "source_hash": "900422cb3e34901e6796a915d40d9466e46b42fdbcc85aa80026fee0dc314360",
+      "status": "translated",
+      "text": "Праймейп"
     },
     "group:1:901746018876db4c88763b4c9d4412d3ef87f00690ad9eaaff3e8b70d5b13b0f": {
       "source_hash": "901746018876db4c88763b4c9d4412d3ef87f00690ad9eaaff3e8b70d5b13b0f",
@@ -4650,20 +5770,60 @@
       "status": "translated",
       "text": "Кьютифлай"
     },
+    "group:1:9085f7b4cb2a367bfdb2b8f5b618355b07bc9192089101591fb4a8345b760233": {
+      "source_hash": "9085f7b4cb2a367bfdb2b8f5b618355b07bc9192089101591fb4a8345b760233",
+      "status": "translated",
+      "text": "Лайрон"
+    },
     "group:1:913b1e919d4e585e4851335f80f128bd4829e53957c52258f639662f2213778e": {
       "source_hash": "913b1e919d4e585e4851335f80f128bd4829e53957c52258f639662f2213778e",
       "status": "translated",
       "text": "Картана"
+    },
+    "group:1:92439aed4b6d86f24d95cbcae19f2ec450d5f7dddc56e56d28505ca0a1bd1550": {
+      "source_hash": "92439aed4b6d86f24d95cbcae19f2ec450d5f7dddc56e56d28505ca0a1bd1550",
+      "status": "translated",
+      "text": "Ледиан"
+    },
+    "group:1:93327b87e3e636be44083d5c7922fb720992fe63f24d02d2fb224c8de9422e61": {
+      "source_hash": "93327b87e3e636be44083d5c7922fb720992fe63f24d02d2fb224c8de9422e61",
+      "status": "translated",
+      "text": "Экзеггкьют"
     },
     "group:1:94348a5ce4011352a316bcf72ea1de2a87435f98f5e3bb9d790269d69cce6720": {
       "source_hash": "94348a5ce4011352a316bcf72ea1de2a87435f98f5e3bb9d790269d69cce6720",
       "status": "translated",
       "text": "Тогедемару"
     },
+    "group:1:94edec1e5daf7203b4e51f6b972149e5096191c986dfa9f9470183a1020ceb85": {
+      "source_hash": "94edec1e5daf7203b4e51f6b972149e5096191c986dfa9f9470183a1020ceb85",
+      "status": "translated",
+      "text": "Снорлакс"
+    },
+    "group:1:94f6feeee006b52e16fa1384aa6190935eaaa82818f8a2e42ec2d1f870282691": {
+      "source_hash": "94f6feeee006b52e16fa1384aa6190935eaaa82818f8a2e42ec2d1f870282691",
+      "status": "translated",
+      "text": "Тотодайл"
+    },
     "group:1:95fe146bce0ee372983631fc3dc146ef0c75ed5dba194a8dd05f70f7140edf2a": {
       "source_hash": "95fe146bce0ee372983631fc3dc146ef0c75ed5dba194a8dd05f70f7140edf2a",
       "status": "translated",
       "text": "Пьюкумуку"
+    },
+    "group:1:972f1d69c6dbc97ea9495256f35c47361e5cbd831af1baa33f17d6bd92820a36": {
+      "source_hash": "972f1d69c6dbc97ea9495256f35c47361e5cbd831af1baa33f17d6bd92820a36",
+      "status": "translated",
+      "text": "Магнемайт"
+    },
+    "group:1:974aee97906323d76ea752788940232b52043dd84e1ff57c1447cd9acb64cee2": {
+      "source_hash": "974aee97906323d76ea752788940232b52043dd84e1ff57c1447cd9acb64cee2",
+      "status": "translated",
+      "text": "Тогепи"
+    },
+    "group:1:9756086193bbda3cd0f44b6a10c20f92708805246d240a788be3a90756a6ad62": {
+      "source_hash": "9756086193bbda3cd0f44b6a10c20f92708805246d240a788be3a90756a6ad62",
+      "status": "translated",
+      "text": "Какнеа"
     },
     "group:1:98e2faec61bc718e0daca61028dd9ef847287f649dec70b4bcffbc4753b61c7b": {
       "source_hash": "98e2faec61bc718e0daca61028dd9ef847287f649dec70b4bcffbc4753b61c7b",
@@ -4675,30 +5835,105 @@
       "status": "translated",
       "text": "Мью"
     },
+    "group:1:9993b2180d131dc8cdc0864bd8aa6f12864f6dcf74245056481d53ff4b3c8ccf": {
+      "source_hash": "9993b2180d131dc8cdc0864bd8aa6f12864f6dcf74245056481d53ff4b3c8ccf",
+      "status": "translated",
+      "text": "Электрод"
+    },
+    "group:1:9a18e8dcf59eaf478f91ac6df15ec140f2a8b892a8bc76a696dc7cd99581eeba": {
+      "source_hash": "9a18e8dcf59eaf478f91ac6df15ec140f2a8b892a8bc76a696dc7cd99581eeba",
+      "status": "translated",
+      "text": "Карванья"
+    },
+    "group:1:9b0148d9be7bdbc447d173a6d4187e059c17929cce26a40c7228cabc8951a8b3": {
+      "source_hash": "9b0148d9be7bdbc447d173a6d4187e059c17929cce26a40c7228cabc8951a8b3",
+      "status": "translated",
+      "text": "Найнтейлс"
+    },
+    "group:1:9b7cddf9ba9cac47e2a48fee5f8145dbc80368ab20de529aeffd45b0daeb5640": {
+      "source_hash": "9b7cddf9ba9cac47e2a48fee5f8145dbc80368ab20de529aeffd45b0daeb5640",
+      "status": "translated",
+      "text": "Чинчоу"
+    },
+    "group:1:9bf6ed2b8b5e2e9dc5e157fabb591cf45135ae1da090a55659624152fb6f8f8d": {
+      "source_hash": "9bf6ed2b8b5e2e9dc5e157fabb591cf45135ae1da090a55659624152fb6f8f8d",
+      "status": "translated",
+      "text": "Манектрик"
+    },
     "group:1:9d6e18802a2bd2c7af142ffcb1187fad127506d04b8dda4589bad2c3c2c587cb": {
       "source_hash": "9d6e18802a2bd2c7af142ffcb1187fad127506d04b8dda4589bad2c3c2c587cb",
       "status": "translated",
       "text": "Туртонатор"
+    },
+    "group:1:9d956bb73f6443ca31c57507183f14ef6b16a5f065bb0bf7b5c5198a6a544ee4": {
+      "source_hash": "9d956bb73f6443ca31c57507183f14ef6b16a5f065bb0bf7b5c5198a6a544ee4",
+      "status": "translated",
+      "text": "Пиджеотто"
     },
     "group:1:9e1a71f2265c37ae1eae7bb21692ee395c17e8ae6f5e0fd657e189cf6a930e9f": {
       "source_hash": "9e1a71f2265c37ae1eae7bb21692ee395c17e8ae6f5e0fd657e189cf6a930e9f",
       "status": "translated",
       "text": "Пикипек"
     },
+    "group:1:9e60d9b58e490679d046a8e25cac89ac0d263a723cd9493d4fa406fb2b88c6f4": {
+      "source_hash": "9e60d9b58e490679d046a8e25cac89ac0d263a723cd9493d4fa406fb2b88c6f4",
+      "status": "translated",
+      "text": "Зангус"
+    },
+    "group:1:9f40ef65cfd7cdb209414c8f780e8fd0a0a8c115b9cdbfeacb56b65f3a44a3bd": {
+      "source_hash": "9f40ef65cfd7cdb209414c8f780e8fd0a0a8c115b9cdbfeacb56b65f3a44a3bd",
+      "status": "translated",
+      "text": "Ариадос"
+    },
     "group:1:9f41d35d20eb885ea6b0ec03587ae2313dd167c52e2f9f5d185ec7c53da437fb": {
       "source_hash": "9f41d35d20eb885ea6b0ec03587ae2313dd167c52e2f9f5d185ec7c53da437fb",
       "status": "translated",
       "text": "Дрампа"
+    },
+    "group:1:a02bc7f490a9c9b045fdc8bef62936c04a0093d5a7936282cb7d91d2d917152a": {
+      "source_hash": "a02bc7f490a9c9b045fdc8bef62936c04a0093d5a7936282cb7d91d2d917152a",
+      "status": "translated",
+      "text": "Поригон2"
+    },
+    "group:1:a04203700d4bdf066ad065b48637456b7038b57876c0cc9bda2ead1471e3bda5": {
+      "source_hash": "a04203700d4bdf066ad065b48637456b7038b57876c0cc9bda2ead1471e3bda5",
+      "status": "translated",
+      "text": "Пиджи"
+    },
+    "group:1:a1470e7ac011f83c6e5f53b47349a78b7049161dc00361db84cd327d906c993f": {
+      "source_hash": "a1470e7ac011f83c6e5f53b47349a78b7049161dc00361db84cd327d906c993f",
+      "status": "translated",
+      "text": "Старми"
+    },
+    "group:1:a290518b17603bec7b0d288fa0a57db9804d4ac805c82f153baf7f399a29d536": {
+      "source_hash": "a290518b17603bec7b0d288fa0a57db9804d4ac805c82f153baf7f399a29d536",
+      "status": "translated",
+      "text": "Гардевуар"
     },
     "group:1:a296498e66054ec9dc174c5aba4880d2813180d5f2ae12576013963998ceab47": {
       "source_hash": "a296498e66054ec9dc174c5aba4880d2813180d5f2ae12576013963998ceab47",
       "status": "translated",
       "text": "Салаззл"
     },
+    "group:1:a4e76f4a6f7b0faa6dc6b28f40763f05f88d6b8635f747896478c0966ce6e034": {
+      "source_hash": "a4e76f4a6f7b0faa6dc6b28f40763f05f88d6b8635f747896478c0966ce6e034",
+      "status": "translated",
+      "text": "Судовудо"
+    },
+    "group:1:a4f94aedc0a962822397af07202f93d919a8b1fe33bcb0f991b6913029b8630a": {
+      "source_hash": "a4f94aedc0a962822397af07202f93d919a8b1fe33bcb0f991b6913029b8630a",
+      "status": "translated",
+      "text": "Медичам"
+    },
     "group:1:a4fe69b04a6c9077cc1f41e0939a6a700324bf41be691d0b5ca84132907a9dbc": {
       "source_hash": "a4fe69b04a6c9077cc1f41e0939a6a700324bf41be691d0b5ca84132907a9dbc",
       "status": "translated",
       "text": "Чарджабаг"
+    },
+    "group:1:a4ff99e9720e254de11bcfd1dc01ead0e927bfd6933e661d99ce68a27a8053d1": {
+      "source_hash": "a4ff99e9720e254de11bcfd1dc01ead0e927bfd6933e661d99ce68a27a8053d1",
+      "status": "translated",
+      "text": "Синдаквил"
     },
     "group:1:a7c280e773d1d2e4f243d88f2e1a5665aff97694f741cbd78ee9edf62954612c": {
       "source_hash": "a7c280e773d1d2e4f243d88f2e1a5665aff97694f741cbd78ee9edf62954612c",
@@ -4710,15 +5945,70 @@
       "status": "translated",
       "text": "Сандигаст"
     },
+    "group:1:a9739ba2e7c5416e56e9132ed70e9ad2732d684940711b66607e9ea6f73d4c8e": {
+      "source_hash": "a9739ba2e7c5416e56e9132ed70e9ad2732d684940711b66607e9ea6f73d4c8e",
+      "status": "translated",
+      "text": "Дроузи"
+    },
     "group:1:aa13a35d7548ee1a22be83cfc0d35be8e65be5bed18158b53af72d6f32ae916b": {
       "source_hash": "aa13a35d7548ee1a22be83cfc0d35be8e65be5bed18158b53af72d6f32ae916b",
       "status": "translated",
       "text": "Делмайз"
     },
+    "group:1:aa59bcb4b2bbf0357789365dd316da59850160cfac2fe251c1a102fd2baaeed8": {
+      "source_hash": "aa59bcb4b2bbf0357789365dd316da59850160cfac2fe251c1a102fd2baaeed8",
+      "status": "translated",
+      "text": "Саламенс"
+    },
+    "group:1:aa809b60fad31d9b9ea36c807494aca88bdf70bb8b1bb7883330f08e61b82745": {
+      "source_hash": "aa809b60fad31d9b9ea36c807494aca88bdf70bb8b1bb7883330f08e61b82745",
+      "status": "translated",
+      "text": "Снорант"
+    },
+    "group:1:aa84046167f5faa67086bf64efa27b029951b8d49e18a72ed74a0eca41cf9e24": {
+      "source_hash": "aa84046167f5faa67086bf64efa27b029951b8d49e18a72ed74a0eca41cf9e24",
+      "status": "translated",
+      "text": "Шелгон"
+    },
+    "group:1:aa9fe7c5c9677aea669fa97c8159dd17eeab74a5498be5583a3273c961d8da91": {
+      "source_hash": "aa9fe7c5c9677aea669fa97c8159dd17eeab74a5498be5583a3273c961d8da91",
+      "status": "translated",
+      "text": "Свалот"
+    },
+    "group:1:abe3940df3652252d990baf0422d6ac82c6ff881e957bb022d13500464b24b20": {
+      "source_hash": "abe3940df3652252d990baf0422d6ac82c6ff881e957bb022d13500464b24b20",
+      "status": "translated",
+      "text": "Метанг"
+    },
+    "group:1:ac24c06390a7d4ed2e5de14d6f6460ac7f4f2b96e2c9e6c2fe63a1271fe11aee": {
+      "source_hash": "ac24c06390a7d4ed2e5de14d6f6460ac7f4f2b96e2c9e6c2fe63a1271fe11aee",
+      "status": "translated",
+      "text": "Вигглитафф"
+    },
+    "group:1:acf1f6eee22934bcc6cd030a3f00e3c0c3403392c95879f79fe8baa1247f652d": {
+      "source_hash": "acf1f6eee22934bcc6cd030a3f00e3c0c3403392c95879f79fe8baa1247f652d",
+      "status": "translated",
+      "text": "Айпом"
+    },
+    "group:1:ad1dbbe4d5b470d394878da7da7073e82f9aa8c3526b1f2288003e03cf1262fb": {
+      "source_hash": "ad1dbbe4d5b470d394878da7da7073e82f9aa8c3526b1f2288003e03cf1262fb",
+      "status": "translated",
+      "text": "Слоубро"
+    },
+    "group:1:adbb3046145033cac0e17ae46a3bef7364ecf163cc14be0096771410bc9fd763": {
+      "source_hash": "adbb3046145033cac0e17ae46a3bef7364ecf163cc14be0096771410bc9fd763",
+      "status": "translated",
+      "text": "Сил"
+    },
     "group:1:addb1b690c0ead18c3f359e94f0f6cc38fe768e93e19da1c89126b4c74a046cb": {
       "source_hash": "addb1b690c0ead18c3f359e94f0f6cc38fe768e93e19da1c89126b4c74a046cb",
       "status": "translated",
       "text": "Аракванид"
+    },
+    "group:1:aea911a9308526d87ba35cf940c951a4bb007798b611103d9f5377b305bc254a": {
+      "source_hash": "aea911a9308526d87ba35cf940c951a4bb007798b611103d9f5377b305bc254a",
+      "status": "translated",
+      "text": "Амфарос"
     },
     "group:1:af713beb5b4d1cde7d8496d54489b0ee601926aade36ba5da16f61201c7ec7e5": {
       "source_hash": "af713beb5b4d1cde7d8496d54489b0ee601926aade36ba5da16f61201c7ec7e5",
@@ -4730,6 +6020,16 @@
       "status": "translated",
       "text": "Коммо-о"
     },
+    "group:1:b1958ebdd1b0f71af0feb8c183747b4f0ab082d758dcb748bfdbf888a39e27e1": {
+      "source_hash": "b1958ebdd1b0f71af0feb8c183747b4f0ab082d758dcb748bfdbf888a39e27e1",
+      "status": "translated",
+      "text": "Майнун"
+    },
+    "group:1:b1c3d7c12d0dbce91cb8b764fb9620e63a59400c279a95e7dbb4d3d4ffbc64bb": {
+      "source_hash": "b1c3d7c12d0dbce91cb8b764fb9620e63a59400c279a95e7dbb4d3d4ffbc64bb",
+      "status": "translated",
+      "text": "Солрок"
+    },
     "group:1:b1cc1602169a713efaca6c1f5f509d9e1409656c9df2862f652c1cba2c60353b": {
       "source_hash": "b1cc1602169a713efaca6c1f5f509d9e1409656c9df2862f652c1cba2c60353b",
       "status": "translated",
@@ -4740,15 +6040,45 @@
       "status": "translated",
       "text": "Комала"
     },
+    "group:1:b2867c58c789c6dc537c443c1ea3332da154821604e95ecbaae2f48ad6993a4d": {
+      "source_hash": "b2867c58c789c6dc537c443c1ea3332da154821604e95ecbaae2f48ad6993a4d",
+      "status": "translated",
+      "text": "Грампиг"
+    },
+    "group:1:b3c5c1eca98133150525e0822720ab3751db7addc6fd696483634372b2f7f4ee": {
+      "source_hash": "b3c5c1eca98133150525e0822720ab3751db7addc6fd696483634372b2f7f4ee",
+      "status": "translated",
+      "text": "Снаббулл"
+    },
+    "group:1:b4a3fef0f108e411cf8eda9db330359a325d8d9db90a2e44f2bc7d4466425f16": {
+      "source_hash": "b4a3fef0f108e411cf8eda9db330359a325d8d9db90a2e44f2bc7d4466425f16",
+      "status": "translated",
+      "text": "Аэродактиль"
+    },
     "group:1:b4bdc0d63200c8ff2965de854856886c5384aa4d76ee0ceb39c595a2b60f2343": {
       "source_hash": "b4bdc0d63200c8ff2965de854856886c5384aa4d76ee0ceb39c595a2b60f2343",
       "status": "translated",
       "text": "Дитто"
     },
+    "group:1:b6a74fbfaf4f90810c7e9476a377c20c968fe3a12f3df180cde3727ad69c7b57": {
+      "source_hash": "b6a74fbfaf4f90810c7e9476a377c20c968fe3a12f3df180cde3727ad69c7b57",
+      "status": "translated",
+      "text": "Фибас"
+    },
+    "group:1:b6bfd64fca11503e0c425de8a02997a8a229c3740302b141d25db761048f8966": {
+      "source_hash": "b6bfd64fca11503e0c425de8a02997a8a229c3740302b141d25db761048f8966",
+      "status": "translated",
+      "text": "Метагросс"
+    },
     "group:1:b7831453dc858c60727925f22dd80c925d33bc79acf667b136398dc67b89f569": {
       "source_hash": "b7831453dc858c60727925f22dd80c925d33bc79acf667b136398dc67b89f569",
       "status": "translated",
       "text": "Тапу Леле"
+    },
+    "group:1:b845b1c030bb0f1b4ebe4ea10edeaf1864a6773295feed12d8acdd704a2997a1": {
+      "source_hash": "b845b1c030bb0f1b4ebe4ea10edeaf1864a6773295feed12d8acdd704a2997a1",
+      "status": "translated",
+      "text": "Иллюмиз"
     },
     "group:1:b90ae72fdf2d8c9dc4061edb28d2262e04a3aff9b0bfc6879da43daa60121655": {
       "source_hash": "b90ae72fdf2d8c9dc4061edb28d2262e04a3aff9b0bfc6879da43daa60121655",
@@ -4760,20 +6090,75 @@
       "status": "translated",
       "text": "Баззвол"
     },
+    "group:1:bb16aaa74c149546d9703e5545fa1a90f862d4922b616c43a188b44d267d0808": {
+      "source_hash": "bb16aaa74c149546d9703e5545fa1a90f862d4922b616c43a188b44d267d0808",
+      "status": "translated",
+      "text": "Виктрибелл"
+    },
     "group:1:bc1be6701caef4842379c2a8ac49d831b39d5ce50920b4509c70fbfb11933107": {
       "source_hash": "bc1be6701caef4842379c2a8ac49d831b39d5ce50920b4509c70fbfb11933107",
       "status": "translated",
       "text": "Бишарп"
+    },
+    "group:1:bc2a7846ed36160e4b829dfb2e60be7ed6803436c4540d818a52c82ac5aef891": {
+      "source_hash": "bc2a7846ed36160e4b829dfb2e60be7ed6803436c4540d818a52c82ac5aef891",
+      "status": "translated",
+      "text": "Харияма"
+    },
+    "group:1:bc6a8378f0b9f547a1d048228ff67a0627537afe1960fe63acae409a32358091": {
+      "source_hash": "bc6a8378f0b9f547a1d048228ff67a0627537afe1960fe63acae409a32358091",
+      "status": "translated",
+      "text": "Видл"
     },
     "group:1:bdd499dbf8839b60a3eaa6b3fa2fdd92b32a22531449dacea3b51dbf0cd5b06f": {
       "source_hash": "bdd499dbf8839b60a3eaa6b3fa2fdd92b32a22531449dacea3b51dbf0cd5b06f",
       "status": "translated",
       "text": "Лунала"
     },
+    "group:1:be332ab14671d758a7e54fd1f63e3bdc730c2a8cc36bbcf0146df6139ab9953d": {
+      "source_hash": "be332ab14671d758a7e54fd1f63e3bdc730c2a8cc36bbcf0146df6139ab9953d",
+      "status": "translated",
+      "text": "Сфил"
+    },
+    "group:1:be6ef3d698ce316cf808103966192c558379ed950dd69463c2ee7251307409ad": {
+      "source_hash": "be6ef3d698ce316cf808103966192c558379ed950dd69463c2ee7251307409ad",
+      "status": "translated",
+      "text": "Драгонайт"
+    },
+    "group:1:be76fe6f0271dfb9fca506dd6d1662ec7c2f8ac0e10147690451253dbba7f996": {
+      "source_hash": "be76fe6f0271dfb9fca506dd6d1662ec7c2f8ac0e10147690451253dbba7f996",
+      "status": "translated",
+      "text": "Электрайк"
+    },
     "group:1:be779d269859257776ddfbc35aa2c8985ab2b8e35256456cba45fd5ae2edc2f8": {
       "source_hash": "be779d269859257776ddfbc35aa2c8985ab2b8e35256456cba45fd5ae2edc2f8",
       "status": "translated",
       "text": "Комфи"
+    },
+    "group:1:bf47f3562a1c436306921e4ed896d6479dc48fb234e8989193fb3483fbf37ecf": {
+      "source_hash": "bf47f3562a1c436306921e4ed896d6479dc48fb234e8989193fb3483fbf37ecf",
+      "status": "translated",
+      "text": "Вейлмер"
+    },
+    "group:1:c0eb0c834074853b79b1e7b8710cde619e68f0a07789109a4bfa42fb0c0951ce": {
+      "source_hash": "c0eb0c834074853b79b1e7b8710cde619e68f0a07789109a4bfa42fb0c0951ce",
+      "status": "translated",
+      "text": "Випинбелл"
+    },
+    "group:1:c11f42552569f1c2602f2b39abcc2844ab006f2bf9c7be3bc15bb4dc7777a9a2": {
+      "source_hash": "c11f42552569f1c2602f2b39abcc2844ab006f2bf9c7be3bc15bb4dc7777a9a2",
+      "status": "translated",
+      "text": "Деоксис"
+    },
+    "group:1:c175fd66723a178505ffee8344d8b50acc68f87923b156cabeada98277445812": {
+      "source_hash": "c175fd66723a178505ffee8344d8b50acc68f87923b156cabeada98277445812",
+      "status": "translated",
+      "text": "Квилфиш"
+    },
+    "group:1:c17d28d7571b19534421a0ce80277849f8fc9ba2da033e5126630f5511af45ea": {
+      "source_hash": "c17d28d7571b19534421a0ce80277849f8fc9ba2da033e5126630f5511af45ea",
+      "status": "translated",
+      "text": "Флареон"
     },
     "group:1:c1d8cb17578aafb2930fbfbbf1fd3f5c94f3732995bd3c85ef7bef7cd2e43230": {
       "source_hash": "c1d8cb17578aafb2930fbfbbf1fd3f5c94f3732995bd3c85ef7bef7cd2e43230",
@@ -4790,20 +6175,155 @@
       "status": "translated",
       "text": "Браксиш"
     },
+    "group:1:c278aaa820c9f4f5c17b54c4e097092661059316e97a37197a62df09127763a6": {
+      "source_hash": "c278aaa820c9f4f5c17b54c4e097092661059316e97a37197a62df09127763a6",
+      "status": "translated",
+      "text": "Мачоп"
+    },
+    "group:1:c27d785c446716786c87733e7cf2d9bccce44ef93e5be29da19838b0e7effb8a": {
+      "source_hash": "c27d785c446716786c87733e7cf2d9bccce44ef93e5be29da19838b0e7effb8a",
+      "status": "translated",
+      "text": "Шрумиш"
+    },
+    "group:1:c2b39ca0b3884b6be70f843d9e51ef5f8b89fa060dbb4b81385f2c4758f43d5d": {
+      "source_hash": "c2b39ca0b3884b6be70f843d9e51ef5f8b89fa060dbb4b81385f2c4758f43d5d",
+      "status": "translated",
+      "text": "Старью"
+    },
     "group:1:c353c676b589c246e3f3eecc7cec1ed5f71d837d9eb6aec9a93c9f80211f8f6a": {
       "source_hash": "c353c676b589c246e3f3eecc7cec1ed5f71d837d9eb6aec9a93c9f80211f8f6a",
       "status": "translated",
       "text": "Дартрикс"
+    },
+    "group:1:c38c61e45523ea7e63c3d0002f086543a19c201e814a41a6f9d02f460d1d34ce": {
+      "source_hash": "c38c61e45523ea7e63c3d0002f086543a19c201e814a41a6f9d02f460d1d34ce",
+      "status": "translated",
+      "text": "Ледиба"
+    },
+    "group:1:c3d59df06ba446ef8576cc5c0f78a7797f0b929f8c02b555c0dca49f4da7c968": {
+      "source_hash": "c3d59df06ba446ef8576cc5c0f78a7797f0b929f8c02b555c0dca49f4da7c968",
+      "status": "translated",
+      "text": "Скитти"
+    },
+    "group:1:c3d75d011069a75fc38e1faac6bf13191437d61c8e32a3cc99e6d5661184de00": {
+      "source_hash": "c3d75d011069a75fc38e1faac6bf13191437d61c8e32a3cc99e6d5661184de00",
+      "status": "translated",
+      "text": "Пелиппер"
+    },
+    "group:1:c5cf927fc5c3660499d0b096119202b859944ca0074b46a78900c0b104539bfe": {
+      "source_hash": "c5cf927fc5c3660499d0b096119202b859944ca0074b46a78900c0b104539bfe",
+      "status": "translated",
+      "text": "Магнетон"
+    },
+    "group:1:c6ee8b9710ab5f70d7ec68272c0cef72ffa975a346fd1b3b2a5d032cb56ebd80": {
+      "source_hash": "c6ee8b9710ab5f70d7ec68272c0cef72ffa975a346fd1b3b2a5d032cb56ebd80",
+      "status": "translated",
+      "text": "Тентакруэл"
+    },
+    "group:1:c6f0354a1752739a793c998806b9db6a300cc2e2942df7da823d34c974a904c1": {
+      "source_hash": "c6f0354a1752739a793c998806b9db6a300cc2e2942df7da823d34c974a904c1",
+      "status": "translated",
+      "text": "Тайфложн"
+    },
+    "group:1:c76403f4eef1b62700945ce7924ac1d3c9b0804f91e7cfaa5e9cc8bd5e6e536d": {
+      "source_hash": "c76403f4eef1b62700945ce7924ac1d3c9b0804f91e7cfaa5e9cc8bd5e6e536d",
+      "status": "translated",
+      "text": "Сидот"
+    },
+    "group:1:c771c193e70f5f2856eed5f1543bad7c717485124aa23cf409c30fca4a2a5356": {
+      "source_hash": "c771c193e70f5f2856eed5f1543bad7c717485124aa23cf409c30fca4a2a5356",
+      "status": "translated",
+      "text": "Фанпи"
+    },
+    "group:1:c80a63f4d1404e3aa3a1d5129f52af46cf31ddc2f27786a3193534756e822e51": {
+      "source_hash": "c80a63f4d1404e3aa3a1d5129f52af46cf31ddc2f27786a3193534756e822e51",
+      "status": "translated",
+      "text": "Висмур"
+    },
+    "group:1:c883e7c0322e6c94e2f2cfac895a7e3cd52f897bd5865b0f518d17f375a34fb9": {
+      "source_hash": "c883e7c0322e6c94e2f2cfac895a7e3cd52f897bd5865b0f518d17f375a34fb9",
+      "status": "translated",
+      "text": "Метапод"
     },
     "group:1:c96d5f238cd76bb6ae716e9aaf785b094e2e74e4cabeae8d22c1e44992a544fa": {
       "source_hash": "c96d5f238cd76bb6ae716e9aaf785b094e2e74e4cabeae8d22c1e44992a544fa",
       "status": "translated",
       "text": "Наганадел"
     },
+    "group:1:c9e54889ca231b0bf65af9912bdf450f65ff4c239f9e0dbb37291274820ce9c0": {
+      "source_hash": "c9e54889ca231b0bf65af9912bdf450f65ff4c239f9e0dbb37291274820ce9c0",
+      "status": "translated",
+      "text": "Смиргл"
+    },
+    "group:1:ca36064f0fcffc9f1519655e736e40ac7923f6e12fa0f52ac6059f4626fa4b03": {
+      "source_hash": "ca36064f0fcffc9f1519655e736e40ac7923f6e12fa0f52ac6059f4626fa4b03",
+      "status": "translated",
+      "text": "Сайтер"
+    },
+    "group:1:ca58839221d069d583032c0161b3739cf2c9fe0261e46dae5fc80e42f8d298ab": {
+      "source_hash": "ca58839221d069d583032c0161b3739cf2c9fe0261e46dae5fc80e42f8d298ab",
+      "status": "translated",
+      "text": "Бидрилл"
+    },
+    "group:1:caa2c0584937f6958535926a095aaf999301929d1daed3c163c10f651056fdf9": {
+      "source_hash": "caa2c0584937f6958535926a095aaf999301929d1daed3c163c10f651056fdf9",
+      "status": "translated",
+      "text": "Сикинг"
+    },
+    "group:1:cab4b30e469c1a28becfb8bc887df067dff1472dc5264083fda913d453a059f4": {
+      "source_hash": "cab4b30e469c1a28becfb8bc887df067dff1472dc5264083fda913d453a059f4",
+      "status": "translated",
+      "text": "Парас"
+    },
+    "group:1:caeffc1b6b8651e4f681a60e23cff49a1c997b18dd0efb17006e2e8581396ed9": {
+      "source_hash": "caeffc1b6b8651e4f681a60e23cff49a1c997b18dd0efb17006e2e8581396ed9",
+      "status": "translated",
+      "text": "Кабуто"
+    },
+    "group:1:cafe3c8acf0a29661c04d8e07bd2cbe4e205dd9b7c23ed74539aeaf376f4f526": {
+      "source_hash": "cafe3c8acf0a29661c04d8e07bd2cbe4e205dd9b7c23ed74539aeaf376f4f526",
+      "status": "translated",
+      "text": "Ноузпасс"
+    },
+    "group:1:cb96842bd772a2fe256076d5ff8176661197899dc20bc2566ab8d7481a788a66": {
+      "source_hash": "cb96842bd772a2fe256076d5ff8176661197899dc20bc2566ab8d7481a788a66",
+      "status": "translated",
+      "text": "Реджирок"
+    },
     "group:1:cbd36ce83ae4b2f40bf6a47aed2a177e62a10983c06298e9d902bda0da1ce3d9": {
       "source_hash": "cbd36ce83ae4b2f40bf6a47aed2a177e62a10983c06298e9d902bda0da1ce3d9",
       "status": "translated",
       "text": "Хупа"
+    },
+    "group:1:cca174cb0dfed319578b8116194c6c081699fef72e55c2808ba0f999c85228dc": {
+      "source_hash": "cca174cb0dfed319578b8116194c6c081699fef72e55c2808ba0f999c85228dc",
+      "status": "translated",
+      "text": "Гравелер"
+    },
+    "group:1:cca3dc39245b07143354d787144929c18f48363d3e8e4f22190b73510b3b6c3a": {
+      "source_hash": "cca3dc39245b07143354d787144929c18f48363d3e8e4f22190b73510b3b6c3a",
+      "status": "translated",
+      "text": "Додрио"
+    },
+    "group:1:ccaa90e087c5ceeb8440d4e3d5119fd0e7e1e26b1e72bd2e1ac9ef475f3ee994": {
+      "source_hash": "ccaa90e087c5ceeb8440d4e3d5119fd0e7e1e26b1e72bd2e1ac9ef475f3ee994",
+      "status": "translated",
+      "text": "Кингдра"
+    },
+    "group:1:cdf699b85760aa0ed443ece53c381ae670ce2400b7c02201cde490fafed4f297": {
+      "source_hash": "cdf699b85760aa0ed443ece53c381ae670ce2400b7c02201cde490fafed4f297",
+      "status": "translated",
+      "text": "Милотик"
+    },
+    "group:1:d0271306cc9137d7f5d60aa2c76f2aa5277fd99c3e65e03de357fd1b7f912b07": {
+      "source_hash": "d0271306cc9137d7f5d60aa2c76f2aa5277fd99c3e65e03de357fd1b7f912b07",
+      "status": "translated",
+      "text": "Сизор"
+    },
+    "group:1:d0db47484b513752bcb971661b461fde904ed31128f161d1ad25b24e7a6d22f2": {
+      "source_hash": "d0db47484b513752bcb971661b461fde904ed31128f161d1ad25b24e7a6d22f2",
+      "status": "translated",
+      "text": "Ноктаул"
     },
     "group:1:d1cab1ec29b1817f3b4ae20a9604e9ec36fdf6f2923f5efd9dbd76233a9dcbe2": {
       "source_hash": "d1cab1ec29b1817f3b4ae20a9604e9ec36fdf6f2923f5efd9dbd76233a9dcbe2",
@@ -4815,6 +6335,36 @@
       "status": "translated",
       "text": "Чаризард"
     },
+    "group:1:d2603273d32d16f4460ef0bc5b022fecd75ecec3394956c506b00b24657286f5": {
+      "source_hash": "d2603273d32d16f4460ef0bc5b022fecd75ecec3394956c506b00b24657286f5",
+      "status": "translated",
+      "text": "Нинкада"
+    },
+    "group:1:d2615d09db250a8275c1b5347106d2e34f2bb7fcc7628448f0d1497f0f3e9756": {
+      "source_hash": "d2615d09db250a8275c1b5347106d2e34f2bb7fcc7628448f0d1497f0f3e9756",
+      "status": "translated",
+      "text": "Корсола"
+    },
+    "group:1:d2a2a258313f84cd96b3287645f1e8d8f069e91f5743ab8ad765a9eef77d87e1": {
+      "source_hash": "d2a2a258313f84cd96b3287645f1e8d8f069e91f5743ab8ad765a9eef77d87e1",
+      "status": "translated",
+      "text": "Граудон"
+    },
+    "group:1:d2ae0cdf0194ada97e286ca8a4e6e6940bf89bf290feea3f5f5407b667db5d41": {
+      "source_hash": "d2ae0cdf0194ada97e286ca8a4e6e6940bf89bf290feea3f5f5407b667db5d41",
+      "status": "translated",
+      "text": "Манки"
+    },
+    "group:1:d34a289b56856cb09b0bbb5420521e54460c234d373de1b9ebf020d9d2f62cc4": {
+      "source_hash": "d34a289b56856cb09b0bbb5420521e54460c234d373de1b9ebf020d9d2f62cc4",
+      "status": "translated",
+      "text": "Коффинг"
+    },
+    "group:1:d35221152c59b8e8d1cd79a804b3d730917632058c06a81e38f6e5528bc418cd": {
+      "source_hash": "d35221152c59b8e8d1cd79a804b3d730917632058c06a81e38f6e5528bc418cd",
+      "status": "translated",
+      "text": "Политоэд"
+    },
     "group:1:d38661a5d00dffe61af9e6151f1d340759acdcc6636d1a15fae613b16ab4b7c0": {
       "source_hash": "d38661a5d00dffe61af9e6151f1d340759acdcc6636d1a15fae613b16ab4b7c0",
       "status": "translated",
@@ -4825,15 +6375,85 @@
       "status": "translated",
       "text": "Мелметал"
     },
+    "group:1:d4764559fca734af1d475b6d3478d534b2c3946f3e1362f05d4aaf27a9cd8fd0": {
+      "source_hash": "d4764559fca734af1d475b6d3478d534b2c3946f3e1362f05d4aaf27a9cd8fd0",
+      "status": "translated",
+      "text": "Кастформ"
+    },
+    "group:1:d56101d4f89b88ad80b6aefa32e7e455a2d98b74c4181401e74701fb16eecdd7": {
+      "source_hash": "d56101d4f89b88ad80b6aefa32e7e455a2d98b74c4181401e74701fb16eecdd7",
+      "status": "translated",
+      "text": "Бьютифлай"
+    },
+    "group:1:d5831d5229badf4bdb772555dc9580bd73e8a360bcc8d5842b04647db6dd3f5e": {
+      "source_hash": "d5831d5229badf4bdb772555dc9580bd73e8a360bcc8d5842b04647db6dd3f5e",
+      "status": "translated",
+      "text": "Гастли"
+    },
+    "group:1:d59bb040f7e8ca6e2ffb30a7122a9b9a16011555a3a203fc6d11d628253cda3c": {
+      "source_hash": "d59bb040f7e8ca6e2ffb30a7122a9b9a16011555a3a203fc6d11d628253cda3c",
+      "status": "translated",
+      "text": "Ликитанг"
+    },
+    "group:1:d5c21da72fba571a45dc44eb801e5f49a48504c842bd12c5c2b6d5b2747de659": {
+      "source_hash": "d5c21da72fba571a45dc44eb801e5f49a48504c842bd12c5c2b6d5b2747de659",
+      "status": "translated",
+      "text": "Делкатти"
+    },
+    "group:1:d66af88e4b984bf2f79fa623e848f41e5ba4f723335a42d4a4446ca7636f8931": {
+      "source_hash": "d66af88e4b984bf2f79fa623e848f41e5ba4f723335a42d4a4446ca7636f8931",
+      "status": "translated",
+      "text": "Тейллоу"
+    },
+    "group:1:d67ca2d71da7b5196e21679f8c8754c9f5be8136fdc9ef682625198e5e8d2143": {
+      "source_hash": "d67ca2d71da7b5196e21679f8c8754c9f5be8136fdc9ef682625198e5e8d2143",
+      "status": "translated",
+      "text": "Шифтри"
+    },
     "group:1:d77185214fa4d067b52e62f57cebdd5fb23d3bee739af246a5dbd0765c8625db": {
       "source_hash": "d77185214fa4d067b52e62f57cebdd5fb23d3bee739af246a5dbd0765c8625db",
       "status": "translated",
       "text": "Нихилего"
     },
+    "group:1:d938546eeb187a86c52d8340dae89f27138794958cb17603d10b606ff66fe110": {
+      "source_hash": "d938546eeb187a86c52d8340dae89f27138794958cb17603d10b606ff66fe110",
+      "status": "translated",
+      "text": "Эканс"
+    },
     "group:1:da08e4f995566dae83f5c93e123f0f715d93d2420759e6191bdbc05a94888942": {
       "source_hash": "da08e4f995566dae83f5c93e123f0f715d93d2420759e6191bdbc05a94888942",
       "status": "translated",
       "text": "Мадсдейл"
+    },
+    "group:1:dad2fc320d881ac81fb8e4774844e24abf7344634258b5f01f5b3f3337ce9820": {
+      "source_hash": "dad2fc320d881ac81fb8e4774844e24abf7344634258b5f01f5b3f3337ce9820",
+      "status": "translated",
+      "text": "Эксплауд"
+    },
+    "group:1:dbd408079594be9a1a08fe5aa14f755459bb8ab906de0abf24c22d09f3e9dafa": {
+      "source_hash": "dbd408079594be9a1a08fe5aa14f755459bb8ab906de0abf24c22d09f3e9dafa",
+      "status": "translated",
+      "text": "Райкоу"
+    },
+    "group:1:dc28f5f03876e941ab920bda8224566399d3924c78a6f6fcc4b5a99c2f0bf59c": {
+      "source_hash": "dc28f5f03876e941ab920bda8224566399d3924c78a6f6fcc4b5a99c2f0bf59c",
+      "status": "translated",
+      "text": "Кирлия"
+    },
+    "group:1:dc9d558ef3b1af3fd5291ef720afffe924ee833a9da4fad1e3f791a18c538a63": {
+      "source_hash": "dc9d558ef3b1af3fd5291ef720afffe924ee833a9da4fad1e3f791a18c538a63",
+      "status": "translated",
+      "text": "Квагсайр"
+    },
+    "group:1:dcc08f66ea4cacedae05b76190406f0a5d402d6511944e691a0d84928eabb5bd": {
+      "source_hash": "dcc08f66ea4cacedae05b76190406f0a5d402d6511944e691a0d84928eabb5bd",
+      "status": "translated",
+      "text": "Флааффи"
+    },
+    "group:1:dd20678f8aa9965472cba598986e4dc1868bf2d85e84810794ad5885a973b29d": {
+      "source_hash": "dd20678f8aa9965472cba598986e4dc1868bf2d85e84810794ad5885a973b29d",
+      "status": "translated",
+      "text": "Волторб"
     },
     "group:1:df217dd67a7499436cef585e84b9b032517b364256b6a1bc8995954d0d60f514": {
       "source_hash": "df217dd67a7499436cef585e84b9b032517b364256b6a1bc8995954d0d60f514",
@@ -4845,10 +6465,100 @@
       "status": "translated",
       "text": "Космог"
     },
+    "group:1:e22ac20233e180e2f51a5d5c2e9409249fa5234aa7cd941893b0404b7ca9f501": {
+      "source_hash": "e22ac20233e180e2f51a5d5c2e9409249fa5234aa7cd941893b0404b7ca9f501",
+      "status": "translated",
+      "text": "Нинджаск"
+    },
+    "group:1:e25fb8b1d2d6149e8c7bb581d16f56c12489747432632c963c5386274d762a7a": {
+      "source_hash": "e25fb8b1d2d6149e8c7bb581d16f56c12489747432632c963c5386274d762a7a",
+      "status": "translated",
+      "text": "Смучам"
+    },
+    "group:1:e26b1b3a5abe3383a8d87f8dd47950380beae22e400bb82670046ec47e9e875c": {
+      "source_hash": "e26b1b3a5abe3383a8d87f8dd47950380beae22e400bb82670046ec47e9e875c",
+      "status": "translated",
+      "text": "Балтой"
+    },
+    "group:1:e2a6745cba5b1acdd5004ef51d4b0fdbf3b57c927969f85cd3dc9365b9a85db0": {
+      "source_hash": "e2a6745cba5b1acdd5004ef51d4b0fdbf3b57c927969f85cd3dc9365b9a85db0",
+      "status": "translated",
+      "text": "Майтиена"
+    },
+    "group:1:e2f54fdf34271d6e70ad87ea4e5ae79616e61f3ce78275c272228307e30e7af3": {
+      "source_hash": "e2f54fdf34271d6e70ad87ea4e5ae79616e61f3ce78275c272228307e30e7af3",
+      "status": "translated",
+      "text": "Ксату"
+    },
+    "group:1:e3039eac3aae41a838d5309d0e77e36751fdf991ae671d49dae05df3befd185b": {
+      "source_hash": "e3039eac3aae41a838d5309d0e77e36751fdf991ae671d49dae05df3befd185b",
+      "status": "translated",
+      "text": "Ратикейт"
+    },
+    "group:1:e306392f50c3aedf5b911196552dfe0bc7ea1c34fa28ee2754e0fc4d492334aa": {
+      "source_hash": "e306392f50c3aedf5b911196552dfe0bc7ea1c34fa28ee2754e0fc4d492334aa",
+      "status": "translated",
+      "text": "Ченси"
+    },
+    "group:1:e3cbf4ba4a03ceff833525ca591d0bb35e0351a110c5676a3e65825e1a31869a": {
+      "source_hash": "e3cbf4ba4a03ceff833525ca591d0bb35e0351a110c5676a3e65825e1a31869a",
+      "status": "translated",
+      "text": "Шединджа"
+    },
+    "group:1:e544fb7614f6fbaa0ca0d8ecff5d431c0c7d9db194a963f3972846ec7cac21cb": {
+      "source_hash": "e544fb7614f6fbaa0ca0d8ecff5d431c0c7d9db194a963f3972846ec7cac21cb",
+      "status": "translated",
+      "text": "Энтей"
+    },
+    "group:1:e5def9162c48716333f182d59b9569b97dc59c6a8f8be28ad695d16df8fb844f": {
+      "source_hash": "e5def9162c48716333f182d59b9569b97dc59c6a8f8be28ad695d16df8fb844f",
+      "status": "translated",
+      "text": "Клефейри"
+    },
+    "group:1:e70d976a41ed40c475a4a75c7e2c783dc71e85788876f0b018c3e0d7018a74d6": {
+      "source_hash": "e70d976a41ed40c475a4a75c7e2c783dc71e85788876f0b018c3e0d7018a74d6",
+      "status": "translated",
+      "text": "Намел"
+    },
+    "group:1:e87ce2d810b588f436810b9d538060f8692419bb2c677b80383c1148d0db0a2c": {
+      "source_hash": "e87ce2d810b588f436810b9d538060f8692419bb2c677b80383c1148d0db0a2c",
+      "status": "translated",
+      "text": "Поливрат"
+    },
+    "group:1:e8e6abcbd96df70a3941ad9daf96be0f195bfbe1a4e3552fe1dd38fe0ffad8c3": {
+      "source_hash": "e8e6abcbd96df70a3941ad9daf96be0f195bfbe1a4e3552fe1dd38fe0ffad8c3",
+      "status": "translated",
+      "text": "Вульпикс"
+    },
+    "group:1:e9095478905e68f4b0e2c7025ae6576cb0d7916b16cdb255fcff2bced56940f7": {
+      "source_hash": "e9095478905e68f4b0e2c7025ae6576cb0d7916b16cdb255fcff2bced56940f7",
+      "status": "translated",
+      "text": "Хаундаур"
+    },
+    "group:1:e9393927b354f88242fd6ec5335bad89bd9208a241db1f73aa9eeb04f9e9eac7": {
+      "source_hash": "e9393927b354f88242fd6ec5335bad89bd9208a241db1f73aa9eeb04f9e9eac7",
+      "status": "translated",
+      "text": "Флайгон"
+    },
     "group:1:e995c83f698cc510b5b280afff731913b5fbae8c73b9f7f9b0d3739e66894de0": {
       "source_hash": "e995c83f698cc510b5b280afff731913b5fbae8c73b9f7f9b0d3739e66894de0",
       "status": "translated",
       "text": "Зайгард"
+    },
+    "group:1:e9bfc681d211fdafe4b6a2307ab9d841c6e11f5aaeb4048b00fed82406bcc3ee": {
+      "source_hash": "e9bfc681d211fdafe4b6a2307ab9d841c6e11f5aaeb4048b00fed82406bcc3ee",
+      "status": "translated",
+      "text": "Крадили"
+    },
+    "group:1:ea4087e956c1f97480acc34bab4b9170723eb3bc7b6d65832b3974eff3872c30": {
+      "source_hash": "ea4087e956c1f97480acc34bab4b9170723eb3bc7b6d65832b3974eff3872c30",
+      "status": "translated",
+      "text": "Запдос"
+    },
+    "group:1:ea84769486fe0e631f7c3ab0c9f43531a8032f1538f8a8731116b969c981e686": {
+      "source_hash": "ea84769486fe0e631f7c3ab0c9f43531a8032f1538f8a8731116b969c981e686",
+      "status": "translated",
+      "text": "Нидорина"
     },
     "group:1:ea86330167981da4e9021183c601c33e22b59e4dc7e1af0aaf5ab8a35666af49": {
       "source_hash": "ea86330167981da4e9021183c601c33e22b59e4dc7e1af0aaf5ab8a35666af49",
@@ -4865,20 +6575,90 @@
       "status": "translated",
       "text": "Айвизавр"
     },
+    "group:1:ec6a59abfdd61503e500897ed47d703bfa6c7a4a972c3572c64d330f316b334a": {
+      "source_hash": "ec6a59abfdd61503e500897ed47d703bfa6c7a4a972c3572c64d330f316b334a",
+      "status": "translated",
+      "text": "Тиранитар"
+    },
+    "group:1:eca2f013c68bef1317ae8e9719bee9ef9a6fbd104b060db12a095b9ce9a763de": {
+      "source_hash": "eca2f013c68bef1317ae8e9719bee9ef9a6fbd104b060db12a095b9ce9a763de",
+      "status": "translated",
+      "text": "Экзеггутор"
+    },
     "group:1:ed8f31bf4ec212bb55588405562be09ff13789a84998b83f73b7195e746cee68": {
       "source_hash": "ed8f31bf4ec212bb55588405562be09ff13789a84998b83f73b7195e746cee68",
       "status": "translated",
       "text": "Царина"
+    },
+    "group:1:eda7f49166b2f11a5e178f945d6162607f1aba64ec8c9f68b4f9e3baefca78ec": {
+      "source_hash": "eda7f49166b2f11a5e178f945d6162607f1aba64ec8c9f68b4f9e3baefca78ec",
+      "status": "translated",
+      "text": "Вайнот"
     },
     "group:1:ee1bf973141db4b098f0b9ed3620ca40b7ddf095749ecbb94d9eeba2d157afe7": {
       "source_hash": "ee1bf973141db4b098f0b9ed3620ca40b7ddf095749ecbb94d9eeba2d157afe7",
       "status": "translated",
       "text": "Пойпол"
     },
+    "group:1:eeb8f8b084fcb70ba1b1b7e1b125b325ca412061a01f14a18068d1db3fab8c06": {
+      "source_hash": "eeb8f8b084fcb70ba1b1b7e1b125b325ca412061a01f14a18068d1db3fab8c06",
+      "status": "translated",
+      "text": "Элекид"
+    },
+    "group:1:eec8ff516d062551e2734ec3405f7c8ac63782d80755d235029d05b8ec5ae383": {
+      "source_hash": "eec8ff516d062551e2734ec3405f7c8ac63782d80755d235029d05b8ec5ae383",
+      "status": "translated",
+      "text": "Латиас"
+    },
+    "group:1:eed5753c81f74d3b6c9a0cbd8ecee42b3261c3198f778e973f638aa2e5f52d47": {
+      "source_hash": "eed5753c81f74d3b6c9a0cbd8ecee42b3261c3198f778e973f638aa2e5f52d47",
+      "status": "translated",
+      "text": "Мачамп"
+    },
+    "group:1:eee4a2095f3b5859e41aaa91ccf01dd904bc27137a6a152115d529d59f156b4f": {
+      "source_hash": "eee4a2095f3b5859e41aaa91ccf01dd904bc27137a6a152115d529d59f156b4f",
+      "status": "translated",
+      "text": "Квилава"
+    },
+    "group:1:ef12975173b15378b834b62e190f9beeda690bf1abfa346949d505ca52ce431a": {
+      "source_hash": "ef12975173b15378b834b62e190f9beeda690bf1abfa346949d505ca52ce431a",
+      "status": "translated",
+      "text": "Свеллоу"
+    },
+    "group:1:ef2d7aa6657b74dcfab6c1d748ce5ef640a23ac81dd59fe50b8996e3ef96d499": {
+      "source_hash": "ef2d7aa6657b74dcfab6c1d748ce5ef640a23ac81dd59fe50b8996e3ef96d499",
+      "status": "translated",
+      "text": "Тентакул"
+    },
     "group:1:ef5746b37a25c52b62131b5e3843d16572b2d3e3c7de057f7e44449d27ee6f3e": {
       "source_hash": "ef5746b37a25c52b62131b5e3843d16572b2d3e3c7de057f7e44449d27ee6f3e",
       "status": "translated",
       "text": "Вимпод"
+    },
+    "group:1:f085b63cfb4c4e50d8763c728bd7207ae798ea739551da5a7c7e79e07f4c9468": {
+      "source_hash": "f085b63cfb4c4e50d8763c728bd7207ae798ea739551da5a7c7e79e07f4c9468",
+      "status": "translated",
+      "text": "Поригон"
+    },
+    "group:1:f0d498eca6d26fa5ecd48829390ecc073872ea1be150ea0396ad068e0242508c": {
+      "source_hash": "f0d498eca6d26fa5ecd48829390ecc073872ea1be150ea0396ad068e0242508c",
+      "status": "translated",
+      "text": "Кубон"
+    },
+    "group:1:f0de702cf64e8aafd966615a87622f1bf0b2c78932c6504a0122f9eb1625df81": {
+      "source_hash": "f0de702cf64e8aafd966615a87622f1bf0b2c78932c6504a0122f9eb1625df81",
+      "status": "translated",
+      "text": "Джирачи"
+    },
+    "group:1:f1700f3509648dd0c3090298037a94c039b7c4183c64e0ef10d1c4bd4a577a0c": {
+      "source_hash": "f1700f3509648dd0c3090298037a94c039b7c4183c64e0ef10d1c4bd4a577a0c",
+      "status": "translated",
+      "text": "Реджистил"
+    },
+    "group:1:f1790cfad2567e6e406047ffbbd9310c107e95c9d825a2410dc051d34bd08a96": {
+      "source_hash": "f1790cfad2567e6e406047ffbbd9310c107e95c9d825a2410dc051d34bd08a96",
+      "status": "translated",
+      "text": "Анорит"
     },
     "group:1:f1ac88d717db63ab85406d809907e048a32fdcc528ff72fec39118077b7f8c39": {
       "source_hash": "f1ac88d717db63ab85406d809907e048a32fdcc528ff72fec39118077b7f8c39",
@@ -4890,10 +6670,85 @@
       "status": "translated",
       "text": "Чармандер"
     },
+    "group:1:f52161779babf2cac2470bb9ef0aecd89c7699fccf94048a6093075ce5bfae1a": {
+      "source_hash": "f52161779babf2cac2470bb9ef0aecd89c7699fccf94048a6093075ce5bfae1a",
+      "status": "translated",
+      "text": "Кроконо"
+    },
+    "group:1:f55b15fd5c8523fd2c5f2af38c2a817d97e2adeaa6afdac6654e3045dc849570": {
+      "source_hash": "f55b15fd5c8523fd2c5f2af38c2a817d97e2adeaa6afdac6654e3045dc849570",
+      "status": "translated",
+      "text": "Рейкваза"
+    },
+    "group:1:f57cb5207ba5e10d116e98a6adbdc811435a95e84af883b28be1673bcef00e79": {
+      "source_hash": "f57cb5207ba5e10d116e98a6adbdc811435a95e84af883b28be1673bcef00e79",
+      "status": "translated",
+      "text": "Пласл"
+    },
+    "group:1:f5f6442a3574f69da46b4cab31c51c6f745820344fddd7045b226a4dcfada405": {
+      "source_hash": "f5f6442a3574f69da46b4cab31c51c6f745820344fddd7045b226a4dcfada405",
+      "status": "translated",
+      "text": "Латиос"
+    },
     "group:1:f7a0c38c869fe75937a95c4765aeac042196b314ec24c8f76cbcb3ab9a362012": {
       "source_hash": "f7a0c38c869fe75937a95c4765aeac042196b314ec24c8f76cbcb3ab9a362012",
       "status": "translated",
       "text": "Мимикью"
+    },
+    "group:1:f87fa4647a9fda4b3da2d7e4c5b2b0545889394d4cac076d917db4be1e8097e0": {
+      "source_hash": "f87fa4647a9fda4b3da2d7e4c5b2b0545889394d4cac076d917db4be1e8097e0",
+      "status": "translated",
+      "text": "Оникс"
+    },
+    "group:1:f8834d530d80b7be506971a68de00d9fff5dfc99ea0534794936f2a2a818d351": {
+      "source_hash": "f8834d530d80b7be506971a68de00d9fff5dfc99ea0534794936f2a2a818d351",
+      "status": "translated",
+      "text": "Фарфетч"
+    },
+    "group:1:fa1a44bdea6ee14696356aeab506b954ea0fff0cbf0492a20c1078383f83beed": {
+      "source_hash": "fa1a44bdea6ee14696356aeab506b954ea0fff0cbf0492a20c1078383f83beed",
+      "status": "translated",
+      "text": "Рапидаш"
+    },
+    "group:1:fa7ee557f30543d3615449ccd1c3783cd48feb5b5b45119daae6287cc013e6ed": {
+      "source_hash": "fa7ee557f30543d3615449ccd1c3783cd48feb5b5b45119daae6287cc013e6ed",
+      "status": "translated",
+      "text": "Слакинг"
+    },
+    "group:1:fb8b331e02f46b877519501e766b0e308e3e19f7cd6c2a06e4a0353b150b7d48": {
+      "source_hash": "fb8b331e02f46b877519501e766b0e308e3e19f7cd6c2a06e4a0353b150b7d48",
+      "status": "translated",
+      "text": "Вайлплум"
+    },
+    "group:1:fc95117f67918435f9f1489dbee1339a467541019f5d6fbf0ef65b8fb8444b5f": {
+      "source_hash": "fc95117f67918435f9f1489dbee1339a467541019f5d6fbf0ef65b8fb8444b5f",
+      "status": "translated",
+      "text": "Поливирл"
+    },
+    "group:1:fcb3ce3d68a7d56ef4f77fa487781be7e35f56a97d8c8721afb15721104cc144": {
+      "source_hash": "fcb3ce3d68a7d56ef4f77fa487781be7e35f56a97d8c8721afb15721104cc144",
+      "status": "translated",
+      "text": "Дасклопс"
+    },
+    "group:1:fe199fc723c24294f1990a7d0601ded95ea2edfd886ebacbd5df099b6205b4c1": {
+      "source_hash": "fe199fc723c24294f1990a7d0601ded95ea2edfd886ebacbd5df099b6205b4c1",
+      "status": "translated",
+      "text": "Клойстер"
+    },
+    "group:1:fe5a7827d800df07c39d6674f9144fed1d3cc1e3bcc380131f0e6c30e1da789c": {
+      "source_hash": "fe5a7827d800df07c39d6674f9144fed1d3cc1e3bcc380131f0e6c30e1da789c",
+      "status": "translated",
+      "text": "Жирафариг"
+    },
+    "group:1:fefa7ea1755aed99091f89e7ae2ef64cbd2d240bdd15a65496c2e2e0f1129bb9": {
+      "source_hash": "fefa7ea1755aed99091f89e7ae2ef64cbd2d240bdd15a65496c2e2e0f1129bb9",
+      "status": "translated",
+      "text": "Крабби"
+    },
+    "group:1:ffeca673ef5566d4a25d6238b7ae9a0b0eece99524799f59e7cfdc423fff884b": {
+      "source_hash": "ffeca673ef5566d4a25d6238b7ae9a0b0eece99524799f59e7cfdc423fff884b",
+      "status": "translated",
+      "text": "Пичу"
     },
     "group:20:12b58551a2299d85afcfe1cad832b097002596a1ea75c59f598f4dfb03c6cf45": {
       "source_hash": "12b58551a2299d85afcfe1cad832b097002596a1ea75c59f598f4dfb03c6cf45",
@@ -10334,6 +12189,1751 @@
       "source_hash": "e51783b4d7688ffba51a35d8c9f04041606c0d6fb00bb306fba0f2dcb7e1f890",
       "status": "translated",
       "text": "Билл"
+    },
+    "group:4:00511811685809bfb871e403d95793a6bc558e149df40c956424bb7b60fe1451": {
+      "source_hash": "00511811685809bfb871e403d95793a6bc558e149df40c956424bb7b60fe1451",
+      "status": "translated",
+      "text": "Мега-Латиос"
+    },
+    "group:4:02c6f68fee44dd561daa5026789d6229e0fe358e47e140421a9ee02395ad2de3": {
+      "source_hash": "02c6f68fee44dd561daa5026789d6229e0fe358e47e140421a9ee02395ad2de3",
+      "status": "translated",
+      "text": "Тип: Каменный"
+    },
+    "group:4:0324bffcd88075465c622637ec28e324d8ee6573a150942ddfb4728426eb016a": {
+      "source_hash": "0324bffcd88075465c622637ec28e324d8ee6573a150942ddfb4728426eb016a",
+      "status": "translated",
+      "text": "Сумеречная грива"
+    },
+    "group:4:03399b810c330b16a1d24827190064b74399e7a3d7bf09db78fe86a467e6e5bd": {
+      "source_hash": "03399b810c330b16a1d24827190064b74399e7a3d7bf09db78fe86a467e6e5bd",
+      "status": "translated",
+      "text": "Тип: Психический"
+    },
+    "group:4:03f8c1273e3da99bb315fe7b71c8e45159c826e6d3f42eecd4612078248f73a1": {
+      "source_hash": "03f8c1273e3da99bb315fe7b71c8e45159c826e6d3f42eecd4612078248f73a1",
+      "status": "translated",
+      "text": "Самец"
+    },
+    "group:4:04e91d219a36ed08edf00b151dd57f71fcc50f07e6c95c41b3ae55f782fed916": {
+      "source_hash": "04e91d219a36ed08edf00b151dd57f71fcc50f07e6c95c41b3ae55f782fed916",
+      "status": "translated",
+      "text": "Тип: Волшебный"
+    },
+    "group:4:051888a9c908b8dd26902a6801f82a89a0bd139a486ac4853f83c1d2599d5263": {
+      "source_hash": "051888a9c908b8dd26902a6801f82a89a0bd139a486ac4853f83c1d2599d5263",
+      "status": "translated",
+      "text": "Жёлтое ядро"
+    },
+    "group:4:07739b633a23b9ebdf9436a7dcfcf87955673f5f47c55820ff5e3487d731a1c0": {
+      "source_hash": "07739b633a23b9ebdf9436a7dcfcf87955673f5f47c55820ff5e3487d731a1c0",
+      "status": "translated",
+      "text": "Белое оперение"
+    },
+    "group:4:07bb2a8df0e489e039035c135b1dc067a33da98befd146e740851b10d13748eb": {
+      "source_hash": "07bb2a8df0e489e039035c135b1dc067a33da98befd146e740851b10d13748eb",
+      "status": "translated",
+      "text": "Алольская форма"
+    },
+    "group:4:0849a1043a421d88225681dcc41e2625876cb8356822756b8f66a1ab494ceecf": {
+      "source_hash": "0849a1043a421d88225681dcc41e2625876cb8356822756b8f66a1ab494ceecf",
+      "status": "translated",
+      "text": "Белый Кюрем"
+    },
+    "group:4:08f271887ce94707da822d5263bae19d5519cb3614e0daedc4c7ce5dab7473f1": {
+      "source_hash": "08f271887ce94707da822d5263bae19d5519cb3614e0daedc4c7ce5dab7473f1",
+      "status": "unchanged",
+      "text": "M"
+    },
+    "group:4:08fc908f0e119fc9f6b70a1d1d1d6e4cca3d91a648ef42155167535ac8b92fcc": {
+      "source_hash": "08fc908f0e119fc9f6b70a1d1d1d6e4cca3d91a648ef42155167535ac8b92fcc",
+      "status": "translated",
+      "text": "Огненный модуль"
+    },
+    "group:4:0962740cd1bfed9fe5ab4f8bcba0aec0ce48eebb085f6b339dbe610a91019b31": {
+      "source_hash": "0962740cd1bfed9fe5ab4f8bcba0aec0ce48eebb085f6b339dbe610a91019b31",
+      "status": "translated",
+      "text": "Мега-Септайл"
+    },
+    "group:4:0a20941194ad798029c3bc303d9de2b843f9fb464715c2235a439788f01266cd": {
+      "source_hash": "0a20941194ad798029c3bc303d9de2b843f9fb464715c2235a439788f01266cd",
+      "status": "translated",
+      "text": "Форма атаки"
+    },
+    "group:4:0c72b6d2b9085520094d2c6a0dcb1b5b0b2c0392779b8b2631d0358aa81b6c32": {
+      "source_hash": "0c72b6d2b9085520094d2c6a0dcb1b5b0b2c0392779b8b2631d0358aa81b6c32",
+      "status": "translated",
+      "text": "Мега-Гярадос"
+    },
+    "group:4:0db1c372ed53bc34bbd5e5091b77f1de13d6940ee4570ca83b6820d4927be4dc": {
+      "source_hash": "0db1c372ed53bc34bbd5e5091b77f1de13d6940ee4570ca83b6820d4927be4dc",
+      "status": "translated",
+      "text": "Галарская форма"
+    },
+    "group:4:0dbbce9f924f0d8e5880191a4eb424e313fe2d72a4c4aa4614feff21caae7a89": {
+      "source_hash": "0dbbce9f924f0d8e5880191a4eb424e313fe2d72a4c4aa4614feff21caae7a89",
+      "status": "translated",
+      "text": "Мега-Абсол Z"
+    },
+    "group:4:0eae8bd4abf1413826949d605440675da1728d63f8184f141b6513ff6594965a": {
+      "source_hash": "0eae8bd4abf1413826949d605440675da1728d63f8184f141b6513ff6594965a",
+      "status": "translated",
+      "text": "Изогнутая форма"
+    },
+    "group:4:0f0a70a1e54bc1b0600f4b32d6d2a1e419318cf052cabe4a4c50fe3c7ba537a6": {
+      "source_hash": "0f0a70a1e54bc1b0600f4b32d6d2a1e419318cf052cabe4a4c50fe3c7ba537a6",
+      "status": "translated",
+      "text": "Узор джунглей"
+    },
+    "group:4:0f4f3c5a35c89fb8023d36a2aac6a378b653e6a05b8710b5084f601794015028": {
+      "source_hash": "0f4f3c5a35c89fb8023d36a2aac6a378b653e6a05b8710b5084f601794015028",
+      "status": "translated",
+      "text": "Солнечная форма"
+    },
+    "group:4:1018f29847928302a446a48e330bb61af78eb60aed6e19aedb6be87a7900ac0f": {
+      "source_hash": "1018f29847928302a446a48e330bb61af78eb60aed6e19aedb6be87a7900ac0f",
+      "status": "translated",
+      "text": "Мега-Метагросс"
+    },
+    "group:4:1061d14f60c396bc2730517613f9dfb0ecc2e9a655758861a25cc921ad31cd7b": {
+      "source_hash": "1061d14f60c396bc2730517613f9dfb0ecc2e9a655758861a25cc921ad31cd7b",
+      "status": "translated",
+      "text": "Мега-Медичам"
+    },
+    "group:4:1234428fd92cacdd7c01825fa702e56f1342a7bdfe043245a0a6d626295a3728": {
+      "source_hash": "1234428fd92cacdd7c01825fa702e56f1342a7bdfe043245a0a6d626295a3728",
+      "status": "translated",
+      "text": "Мега-Камерупт"
+    },
+    "group:4:1264e804590344093ee86c7138ba94250823e6785f463e8b0e275b6762e71fc5": {
+      "source_hash": "1264e804590344093ee86c7138ba94250823e6785f463e8b0e275b6762e71fc5",
+      "status": "translated",
+      "text": "Небесная форма"
+    },
+    "group:4:12821a231cbff3759a437fcfe4a231dfb59bf3dcfb27315fbfea190b6df0a6cd": {
+      "source_hash": "12821a231cbff3759a437fcfe4a231dfb59bf3dcfb27315fbfea190b6df0a6cd",
+      "status": "translated",
+      "text": "Ротом"
+    },
+    "group:4:130a73dbbf551273381b560b20cf30bdc9f088b6b1840b9aff9805c010c278a7": {
+      "source_hash": "130a73dbbf551273381b560b20cf30bdc9f088b6b1840b9aff9805c010c278a7",
+      "status": "translated",
+      "text": "Шедевр"
+    },
+    "group:4:158487edc461e5f7eb1bae5b20c45fb9df0728205721ffd8c561d971d6e99e81": {
+      "source_hash": "158487edc461e5f7eb1bae5b20c45fb9df0728205721ffd8c561d971d6e99e81",
+      "status": "translated",
+      "text": "Стрижка «Звезда»"
+    },
+    "group:4:16a38d0375c8d33dda1a91ed64bde4c88ace8ac03d66c9c066d6da4d5b9f36cb": {
+      "source_hash": "16a38d0375c8d33dda1a91ed64bde4c88ace8ac03d66c9c066d6da4d5b9f36cb",
+      "status": "translated",
+      "text": "Тип: Травяной"
+    },
+    "group:4:184606aca816cfa79e1be3b73c868b6a82127caad4c4f4287b637b3a29f70d1a": {
+      "source_hash": "184606aca816cfa79e1be3b73c868b6a82127caad4c4f4287b637b3a29f70d1a",
+      "status": "translated",
+      "text": "Тип: Обычный"
+    },
+    "group:4:18ececbe4dccd558bf34ba76a30d0ad4e68b4f5ee57ad7c7088e55018cbf7171": {
+      "source_hash": "18ececbe4dccd558bf34ba76a30d0ad4e68b4f5ee57ad7c7088e55018cbf7171",
+      "status": "translated",
+      "text": "Солнечный узор"
+    },
+    "group:4:18f5384d58bcb1bba0bcd9e6a6781d1a6ac2cc280c330ecbab6cb7931b721552": {
+      "source_hash": "18f5384d58bcb1bba0bcd9e6a6781d1a6ac2cc280c330ecbab6cb7931b721552",
+      "status": "unchanged",
+      "text": "Y"
+    },
+    "group:4:19fc442a42682c25196c1ef659198293ec107baf4d92913535ebc5f43280a649": {
+      "source_hash": "19fc442a42682c25196c1ef659198293ec107baf4d92913535ebc5f43280a649",
+      "status": "translated",
+      "text": "Зелёное ядро"
+    },
+    "group:4:1a89d9d18b5a52264d77d8b522195705a473bb24b327d7d3ee4de293dd14eb49": {
+      "source_hash": "1a89d9d18b5a52264d77d8b522195705a473bb24b327d7d3ee4de293dd14eb49",
+      "status": "translated",
+      "text": "Ледяной всадник"
+    },
+    "group:4:1ae41ec9340ed320a63d7e33743135c4ed6a4d39c0c132d2757166d4d5c95cc7": {
+      "source_hash": "1ae41ec9340ed320a63d7e33743135c4ed6a4d39c0c132d2757166d4d5c95cc7",
+      "status": "translated",
+      "text": "Средняя разновидность"
+    },
+    "group:4:1be509bab8a43515eea54f43ce3ca7695d7e82b4a6cf227334ba8bc56e182ea2": {
+      "source_hash": "1be509bab8a43515eea54f43ce3ca7695d7e82b4a6cf227334ba8bc56e182ea2",
+      "status": "translated",
+      "text": "Мега-Старми"
+    },
+    "group:4:1c76495c914a10edd99165e19546a52fc6e0d4cd6fc04529b867f9a9703f6575": {
+      "source_hash": "1c76495c914a10edd99165e19546a52fc6e0d4cd6fc04529b867f9a9703f6575",
+      "status": "translated",
+      "text": "Стрижка «Ромб»"
+    },
+    "group:4:1e37b2b21ec4cc3450c391e36d96159865305b745f13552d366e02c55cd4d1e4": {
+      "source_hash": "1e37b2b21ec4cc3450c391e36d96159865305b745f13552d366e02c55cd4d1e4",
+      "status": "translated",
+      "text": "Мега-Эмбоар"
+    },
+    "group:4:1f12943ff6e31e26e7d397ceaf856d0bd329593185f6e3418921732814153b34": {
+      "source_hash": "1f12943ff6e31e26e7d397ceaf856d0bd329593185f6e3418921732814153b34",
+      "status": "translated",
+      "text": "Мега-Слоубро"
+    },
+    "group:4:2102a2d452d38ea713cc25e07e3c274e2073dd2b2224bd386b283db3b66c8742": {
+      "source_hash": "2102a2d452d38ea713cc25e07e3c274e2073dd2b2224bd386b283db3b66c8742",
+      "status": "translated",
+      "text": "Мега-Амфарос"
+    },
+    "group:4:2198bfc6d1ecb03d893cfba04b9476bc6b1af19af0b01fff1a32d5b31fe2fbf9": {
+      "source_hash": "2198bfc6d1ecb03d893cfba04b9476bc6b1af19af0b01fff1a32d5b31fe2fbf9",
+      "status": "translated",
+      "text": "Луговой узор"
+    },
+    "group:4:22ed8a120e0ef1504fbdc182d6067aa08c0adde779d786e1a7d3b612203835b7": {
+      "source_hash": "22ed8a120e0ef1504fbdc182d6067aa08c0adde779d786e1a7d3b612203835b7",
+      "status": "translated",
+      "text": "Стрижка «Денди»"
+    },
+    "group:4:2609d6dcc717d5eedf49cdd769f9a80df4c60f36740b27338bd70e4fd92afeda": {
+      "source_hash": "2609d6dcc717d5eedf49cdd769f9a80df4c60f36740b27338bd70e4fd92afeda",
+      "status": "translated",
+      "text": "Солнечная форма"
+    },
+    "group:4:283520dbfca9a159f5b4da7afb2d400d13a505f7ecdaff68831db0fa7ba27ab5": {
+      "source_hash": "283520dbfca9a159f5b4da7afb2d400d13a505f7ecdaff68831db0fa7ba27ab5",
+      "status": "translated",
+      "text": "Ротом-морозильник"
+    },
+    "group:4:28e4ea52af0eb96f38127bb8e702bfec59348edd8f1f47b3a5303dce74aa20e1": {
+      "source_hash": "28e4ea52af0eb96f38127bb8e702bfec59348edd8f1f47b3a5303dce74aa20e1",
+      "status": "translated",
+      "text": "Тип: Ядовитый"
+    },
+    "group:4:2ac0a35f2b82bebd095b145423d3de95ca5a99ebf5c057c40ecf1bbdce8327af": {
+      "source_hash": "2ac0a35f2b82bebd095b145423d3de95ca5a99ebf5c057c40ecf1bbdce8327af",
+      "status": "translated",
+      "text": "Тип: Электрический"
+    },
+    "group:4:2bf03ceb6f9cdf197406fdbb7c3132f850c629d4d4388bdd1a0a3fa443474c64": {
+      "source_hash": "2bf03ceb6f9cdf197406fdbb7c3132f850c629d4d4388bdd1a0a3fa443474c64",
+      "status": "translated",
+      "text": "Мега-Флоэтта"
+    },
+    "group:4:2d56f23c02c0f08249d40ee79d2b2dc80e8c4bc1d9b07b544295d5a51088985d": {
+      "source_hash": "2d56f23c02c0f08249d40ee79d2b2dc80e8c4bc1d9b07b544295d5a51088985d",
+      "status": "translated",
+      "text": "Синее оперение"
+    },
+    "group:4:2e6e794d4dc8fa1b82befb564400b51af8980f4425110900af36eaad2c157eeb": {
+      "source_hash": "2e6e794d4dc8fa1b82befb564400b51af8980f4425110900af36eaad2c157eeb",
+      "status": "translated",
+      "text": "Крем матча"
+    },
+    "group:4:2e76bdc09500ae64e37dd90d18efa6186147ef3ab1df099f202f831c1c9d2abd": {
+      "source_hash": "2e76bdc09500ae64e37dd90d18efa6186147ef3ab1df099f202f831c1c9d2abd",
+      "status": "translated",
+      "text": "Мега-Мяустик"
+    },
+    "group:4:3023097231c2e9883060525936c59f82e697d5c5b212b74f31c11b61c5638ce8": {
+      "source_hash": "3023097231c2e9883060525936c59f82e697d5c5b212b74f31c11b61c5638ce8",
+      "status": "translated",
+      "text": "Трёхсегментная форма"
+    },
+    "group:4:322da86c827c81e0b5e0449c119fca1bd43e701aac0e5e86353877eb72156eeb": {
+      "source_hash": "322da86c827c81e0b5e0449c119fca1bd43e701aac0e5e86353877eb72156eeb",
+      "status": "translated",
+      "text": "Пасмурная форма"
+    },
+    "group:4:3237e9f3b55e397d6e47cb7e2bdf5273c5e4960cbf385a64da765a4a493912db": {
+      "source_hash": "3237e9f3b55e397d6e47cb7e2bdf5273c5e4960cbf385a64da765a4a493912db",
+      "status": "translated",
+      "text": "Тип: Ядовитый"
+    },
+    "group:4:325c0f134218f9326f35823b6c19637ccc904c32a78f8f38947150504c4a79ec": {
+      "source_hash": "325c0f134218f9326f35823b6c19637ccc904c32a78f8f38947150504c4a79ec",
+      "status": "translated",
+      "text": "Мега-Стараптор"
+    },
+    "group:4:328559f8b1b44a9ec77dc83be4c924fceae5ed137b75d4b4ac850e70c2a84822": {
+      "source_hash": "328559f8b1b44a9ec77dc83be4c924fceae5ed137b75d4b4ac850e70c2a84822",
+      "status": "translated",
+      "text": "Зимняя форма"
+    },
+    "group:4:32e7d66573a677921c31f051e21f8f0b5801496bd62772b81eb43db6cee070de": {
+      "source_hash": "32e7d66573a677921c31f051e21f8f0b5801496bd62772b81eb43db6cee070de",
+      "status": "translated",
+      "text": "Мега-Мьюту X"
+    },
+    "group:4:32e86a7b0cc967ed644dc551ff9007b57bc28861e0204a056be20412f6f81a05": {
+      "source_hash": "32e86a7b0cc967ed644dc551ff9007b57bc28861e0204a056be20412f6f81a05",
+      "status": "translated",
+      "text": "Муссонный узор"
+    },
+    "group:4:333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3": {
+      "source_hash": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3",
+      "status": "unchanged",
+      "text": "G"
+    },
+    "group:4:35402fbde99157e510a6de69a71ade5c0a9880ae933ef44725692f24acc60d74": {
+      "source_hash": "35402fbde99157e510a6de69a71ade5c0a9880ae933ef44725692f24acc60d74",
+      "status": "translated",
+      "text": "Тип: Водный"
+    },
+    "group:4:359f1bc67a71890033ad2156b59771fb62a473e9b406a363b0378a2526fa415f": {
+      "source_hash": "359f1bc67a71890033ad2156b59771fb62a473e9b406a363b0378a2526fa415f",
+      "status": "translated",
+      "text": "Синеполосая форма"
+    },
+    "group:4:35eee59894ab5c0f3a164f792b641255a8c5338aa27c3c33479a5b8408883da7": {
+      "source_hash": "35eee59894ab5c0f3a164f792b641255a8c5338aa27c3c33479a5b8408883da7",
+      "status": "translated",
+      "text": "Мега-Шарпедо"
+    },
+    "group:4:3811c7a1f5ef8652c9f8ca0039b3a241057274b503f97592b2aa78d04e7295df": {
+      "source_hash": "3811c7a1f5ef8652c9f8ca0039b3a241057274b503f97592b2aa78d04e7295df",
+      "status": "translated",
+      "text": "Мега-Пироар"
+    },
+    "group:4:390ea6919dbcfaeda8ab705fc67231f26a59964298d934dfc33f3bf6a2d4c04d": {
+      "source_hash": "390ea6919dbcfaeda8ab705fc67231f26a59964298d934dfc33f3bf6a2d4c04d",
+      "status": "translated",
+      "text": "Стиль пау"
+    },
+    "group:4:393ae0e67e71de07ed23793b110ab19d9767798aa7a94c2531501884a0b58673": {
+      "source_hash": "393ae0e67e71de07ed23793b110ab19d9767798aa7a94c2531501884a0b58673",
+      "status": "translated",
+      "text": "Стрижка «Матрона»"
+    },
+    "group:4:394ee5ddb6b1f5d7ca0cdae37839e3f5882d203689f7f4abf81d315fbfb4c97a": {
+      "source_hash": "394ee5ddb6b1f5d7ca0cdae37839e3f5882d203689f7f4abf81d315fbfb4c97a",
+      "status": "translated",
+      "text": "Весенняя форма"
+    },
+    "group:4:3b9c61264be2e953aefca93480fccdcb0354c6334d1f048ce78b23e120e04bc1": {
+      "source_hash": "3b9c61264be2e953aefca93480fccdcb0354c6334d1f048ce78b23e120e04bc1",
+      "status": "translated",
+      "text": "Коронованный меч"
+    },
+    "group:4:3caa440ee948768147090fb6c59bf1c708299909bdbc2487e6599e42be5a3a43": {
+      "source_hash": "3caa440ee948768147090fb6c59bf1c708299909bdbc2487e6599e42be5a3a43",
+      "status": "translated",
+      "text": "Мега-Драгалдж"
+    },
+    "group:4:3d7349a96f3d4fc76e794aad071eb181756ea6f690d3cfd498b7be2c436232a7": {
+      "source_hash": "3d7349a96f3d4fc76e794aad071eb181756ea6f690d3cfd498b7be2c436232a7",
+      "status": "translated",
+      "text": "Мега-Райчу X"
+    },
+    "group:4:3e0d16fcd285a7d210f1efe1e7674376445a4f03373b86d91f86ca42b7f58218": {
+      "source_hash": "3e0d16fcd285a7d210f1efe1e7674376445a4f03373b86d91f86ca42b7f58218",
+      "status": "translated",
+      "text": "Мега-Драгонайт"
+    },
+    "group:4:3e593b7f6c15617631425ad0f4c7d9e3fab12294f9bfe3aefd06d3dee5177d71": {
+      "source_hash": "3e593b7f6c15617631425ad0f4c7d9e3fab12294f9bfe3aefd06d3dee5177d71",
+      "status": "translated",
+      "text": "Мега-Лукарио Z"
+    },
+    "group:4:3e83a810581bde1f76d350cb42f7bfbde6a40604acfbd9885650ed46c10a945a": {
+      "source_hash": "3e83a810581bde1f76d350cb42f7bfbde6a40604acfbd9885650ed46c10a945a",
+      "status": "translated",
+      "text": "Ротом-печь"
+    },
+    "group:4:3e95b7b19e43bb5dde36cdbfc9a5da354efb0415ff783f6a23ac297fac8dd317": {
+      "source_hash": "3e95b7b19e43bb5dde36cdbfc9a5da354efb0415ff783f6a23ac297fac8dd317",
+      "status": "translated",
+      "text": "Тип: Летающий"
+    },
+    "group:4:3f39d5c348e5b79d06e842c114e6cc571583bbf44e4b0ebfda1a01ec05745d43": {
+      "source_hash": "3f39d5c348e5b79d06e842c114e6cc571583bbf44e4b0ebfda1a01ec05745d43",
+      "status": "unchanged",
+      "text": "D"
+    },
+    "group:4:3f83fa1811db49314492ac8312c748c332c65b78ca572e3a84f02b391e13f2d4": {
+      "source_hash": "3f83fa1811db49314492ac8312c748c332c65b78ca572e3a84f02b391e13f2d4",
+      "status": "translated",
+      "text": "Стрижка «Фараон»"
+    },
+    "group:4:3fba66b137dd489769db6b1dffc8d9b18634707e2f0d776a703e0780903ec6a9": {
+      "source_hash": "3fba66b137dd489769db6b1dffc8d9b18634707e2f0d776a703e0780903ec6a9",
+      "status": "translated",
+      "text": "Мега-Аэродактиль"
+    },
+    "group:4:41d087086873386c0e132a15b5f3e9e20a3b67bad81fd9363ae3b440bbfafd66": {
+      "source_hash": "41d087086873386c0e132a15b5f3e9e20a3b67bad81fd9363ae3b440bbfafd66",
+      "status": "translated",
+      "text": "Мега-Шанделюр"
+    },
+    "group:4:4269dcf2f10bea1f9f105cabe0b7791531f6f8492b9aae15d354144767091f0d": {
+      "source_hash": "4269dcf2f10bea1f9f105cabe0b7791531f6f8492b9aae15d354144767091f0d",
+      "status": "translated",
+      "text": "Узор саванны"
+    },
+    "group:4:4350459b9362da3568b63817ffc53cc740e038a5453148a11a621f95e1cadcfb": {
+      "source_hash": "4350459b9362da3568b63817ffc53cc740e038a5453148a11a621f95e1cadcfb",
+      "status": "translated",
+      "text": "Мега-Виктрибелл"
+    },
+    "group:4:43e451fb29927e13820cf8eb4dc58045a328bb63d6569c3fafb8135a3c773fcf": {
+      "source_hash": "43e451fb29927e13820cf8eb4dc58045a328bb63d6569c3fafb8135a3c773fcf",
+      "status": "translated",
+      "text": "Оранжевое ядро"
+    },
+    "group:4:4496bac86f63f1c2f759a9be95d24410525be275a5f51a8b9caa0349f4ffdec0": {
+      "source_hash": "4496bac86f63f1c2f759a9be95d24410525be275a5f51a8b9caa0349f4ffdec0",
+      "status": "translated",
+      "text": "Мега-Пиджот"
+    },
+    "group:4:44a2e7e19a18f06f0ca6c594396aea12829bb4b99824675eba1bfc0cb32b9a62": {
+      "source_hash": "44a2e7e19a18f06f0ca6c594396aea12829bb4b99824675eba1bfc0cb32b9a62",
+      "status": "translated",
+      "text": "Синее ядро"
+    },
+    "group:4:44bd7ae60f478fae1061e11a7739f4b94d1daf917982d33b6fc8a01a63f89c21": {
+      "source_hash": "44bd7ae60f478fae1061e11a7739f4b94d1daf917982d33b6fc8a01a63f89c21",
+      "status": "unchanged",
+      "text": "H"
+    },
+    "group:4:471424635fe1d958249320f2e8a1dd6ba3bf0355dea67e4c68db8e9d64b430bf": {
+      "source_hash": "471424635fe1d958249320f2e8a1dd6ba3bf0355dea67e4c68db8e9d64b430bf",
+      "status": "translated",
+      "text": "Белополосая форма"
+    },
+    "group:4:474795d0ca00ade5f4cbe5a0411961238ef0e6609bb85929d4340616d6c46f00": {
+      "source_hash": "474795d0ca00ade5f4cbe5a0411961238ef0e6609bb85929d4340616d6c46f00",
+      "status": "translated",
+      "text": "Форма 10%"
+    },
+    "group:4:474fd0ba85bfdfbdedacddfbd7f961f31f9513d859dbd7f0bc005b9fd70034d9": {
+      "source_hash": "474fd0ba85bfdfbdedacddfbd7f961f31f9513d859dbd7f0bc005b9fd70034d9",
+      "status": "translated",
+      "text": "Обычная форма"
+    },
+    "group:4:478bc3c73c5c412dfce9d82a2c1dcf4c5e47a3365afb27326e8a72c8e9c5258f": {
+      "source_hash": "478bc3c73c5c412dfce9d82a2c1dcf4c5e47a3365afb27326e8a72c8e9c5258f",
+      "status": "translated",
+      "text": "Тип: Травяной"
+    },
+    "group:4:4ae81572f06e1b88fd5ced7a1a000945432e83e1551e6f721ee9c00b8cc33260": {
+      "source_hash": "4ae81572f06e1b88fd5ced7a1a000945432e83e1551e6f721ee9c00b8cc33260",
+      "status": "unchanged",
+      "text": "Q"
+    },
+    "group:4:4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015": {
+      "source_hash": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "status": "unchanged",
+      "text": "X"
+    },
+    "group:4:4d28b8deb3ac0606106bae7e949be777c50b4bdc0ad079518ea3bb229f191887": {
+      "source_hash": "4d28b8deb3ac0606106bae7e949be777c50b4bdc0ad079518ea3bb229f191887",
+      "status": "translated",
+      "text": "Мега-Грениндзя"
+    },
+    "group:4:4dd512b0660534f45ec625ce1c5baa081d95801a1932dd64c9a80bb182e86e91": {
+      "source_hash": "4dd512b0660534f45ec625ce1c5baa081d95801a1932dd64c9a80bb182e86e91",
+      "status": "translated",
+      "text": "Мега-Манектрик"
+    },
+    "group:4:4f3fe01c9cf9880de61af5dd671669b1f970cd77f201c05c5318f292d8345ff3": {
+      "source_hash": "4f3fe01c9cf9880de61af5dd671669b1f970cd77f201c05c5318f292d8345ff3",
+      "status": "translated",
+      "text": "Мега-Глиммора"
+    },
+    "group:4:511dd069b917b2b7db3eddc6081ed3a9b2fca8a52f7c5c2e3d00bc3eca3db078": {
+      "source_hash": "511dd069b917b2b7db3eddc6081ed3a9b2fca8a52f7c5c2e3d00bc3eca3db078",
+      "status": "translated",
+      "text": "Форма с полной пастью"
+    },
+    "group:4:516feaa05aabe071e1f529ad9ba8dfae8acb3154fb4356ef025c3602a7f0ee4c": {
+      "source_hash": "516feaa05aabe071e1f529ad9ba8dfae8acb3154fb4356ef025c3602a7f0ee4c",
+      "status": "translated",
+      "text": "Мега-Мавайл"
+    },
+    "group:4:5313bf943a0b26d76ce098ae12337aa1608442903596383ab10b8d5e8a7a9d03": {
+      "source_hash": "5313bf943a0b26d76ce098ae12337aa1608442903596383ab10b8d5e8a7a9d03",
+      "status": "translated",
+      "text": "Мега-Лукарио"
+    },
+    "group:4:55643d4929df1f3d6abc36ce436caa69a53feac881bab66b7d4cf898a36762f3": {
+      "source_hash": "55643d4929df1f3d6abc36ce436caa69a53feac881bab66b7d4cf898a36762f3",
+      "status": "translated",
+      "text": "Тип: Призрачный"
+    },
+    "group:4:559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd": {
+      "source_hash": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+      "status": "unchanged",
+      "text": "A"
+    },
+    "group:4:55c166e2c5b4fd94080a14b315e7ff13a27d0e27e827c5cc1952afe842643baa": {
+      "source_hash": "55c166e2c5b4fd94080a14b315e7ff13a27d0e27e827c5cc1952afe842643baa",
+      "status": "translated",
+      "text": "Мега-Меганиум"
+    },
+    "group:4:566b311987790306f9e9994d40bdefeec002499820fb17d0cb39de143a75a7d4": {
+      "source_hash": "566b311987790306f9e9994d40bdefeec002499820fb17d0cb39de143a75a7d4",
+      "status": "translated",
+      "text": "Восточное море"
+    },
+    "group:4:569b12b38fd892e099f419356d4c6e2e057fa7ef9e61fd46b06d0d5c2c9067d8": {
+      "source_hash": "569b12b38fd892e099f419356d4c6e2e057fa7ef9e61fd46b06d0d5c2c9067d8",
+      "status": "translated",
+      "text": "Поддельная форма"
+    },
+    "group:4:57276d090b5f23fab2eb86b32da820ca8a983fd21d5d89460d2c3201ea4b29ad": {
+      "source_hash": "57276d090b5f23fab2eb86b32da820ca8a983fd21d5d89460d2c3201ea4b29ad",
+      "status": "translated",
+      "text": "Тип: Неизвестный"
+    },
+    "group:4:5828f78f49618883fc9e50e7e038f81e9363f4d221b23935312122a35333d0c2": {
+      "source_hash": "5828f78f49618883fc9e50e7e038f81e9363f4d221b23935312122a35333d0c2",
+      "status": "translated",
+      "text": "Морозный узор"
+    },
+    "group:4:58a79a40b584a35c5023e75509ad59639d714fd4996d4790898bc3be25440776": {
+      "source_hash": "58a79a40b584a35c5023e75509ad59639d714fd4996d4790898bc3be25440776",
+      "status": "translated",
+      "text": "Рубиновый крем"
+    },
+    "group:4:591e75a71a2cf419c03f4edd7fabb82b891f7b9a6f4add754ea3af4af5bcad98": {
+      "source_hash": "591e75a71a2cf419c03f4edd7fabb82b891f7b9a6f4add754ea3af4af5bcad98",
+      "status": "translated",
+      "text": "Палдейская форма"
+    },
+    "group:4:5925f0ef7ea0b9cce4e4c790526f62e83ac950b31fd8ef2a353e933e926c2ca4": {
+      "source_hash": "5925f0ef7ea0b9cce4e4c790526f62e83ac950b31fd8ef2a353e933e926c2ca4",
+      "status": "translated",
+      "text": "Двухсегментная форма"
+    },
+    "group:4:5990433a7f4c58b2c5673317d7574ff32cb21e45921b16ef15b39cf6e789fe22": {
+      "source_hash": "5990433a7f4c58b2c5673317d7574ff32cb21e45921b16ef15b39cf6e789fe22",
+      "status": "translated",
+      "text": "Тип: Тёмный"
+    },
+    "group:4:59d777a287c7121f56871016a1559469175fc53e46177ef2b8287d8c056d4e81": {
+      "source_hash": "59d777a287c7121f56871016a1559469175fc53e46177ef2b8287d8c056d4e81",
+      "status": "translated",
+      "text": "Палдейская форма (водная порода)"
+    },
+    "group:4:5a82c28a344134a7fa47a8529f6cc94553bebd3653c1aa54a8e522850a5c60e1": {
+      "source_hash": "5a82c28a344134a7fa47a8529f6cc94553bebd3653c1aa54a8e522850a5c60e1",
+      "status": "translated",
+      "text": "Высокогорный узор"
+    },
+    "group:4:5b13036eadc8cba1751ba9cebf9eb0e8d3582c8750cbe986a8e9e15aea013db0": {
+      "source_hash": "5b13036eadc8cba1751ba9cebf9eb0e8d3582c8750cbe986a8e9e15aea013db0",
+      "status": "translated",
+      "text": "Мега-Гарчомп Z"
+    },
+    "group:4:5b2b4bcbedd9f5507caa209321bfcc23d1ae0b18628c84e2757770aa282b16f4": {
+      "source_hash": "5b2b4bcbedd9f5507caa209321bfcc23d1ae0b18628c84e2757770aa282b16f4",
+      "status": "translated",
+      "text": "Полуденная форма"
+    },
+    "group:4:5c62e091b8c0565f1bafad0dad5934276143ae2ccef7a5381e8ada5b1a8d26d2": {
+      "source_hash": "5c62e091b8c0565f1bafad0dad5934276143ae2ccef7a5381e8ada5b1a8d26d2",
+      "status": "unchanged",
+      "text": "P"
+    },
+    "group:4:5c65d2e3dda5f0ccd7762c021140dcd2f1a2c034eb7baab7e9a32b34b84e8950": {
+      "source_hash": "5c65d2e3dda5f0ccd7762c021140dcd2f1a2c034eb7baab7e9a32b34b84e8950",
+      "status": "translated",
+      "text": "Мега-Голурк"
+    },
+    "group:4:5c6643b3c0a34b17fb4e824c3157694d612cda0f46060689c80c82ac76ca4acb": {
+      "source_hash": "5c6643b3c0a34b17fb4e824c3157694d612cda0f46060689c80c82ac76ca4acb",
+      "status": "translated",
+      "text": "Изначальная окраска"
+    },
+    "group:4:5cff24301933bfa10889f3f04c0a27743d5cc25be476924cae32052fe5eda0b2": {
+      "source_hash": "5cff24301933bfa10889f3f04c0a27743d5cc25be476924cae32052fe5eda0b2",
+      "status": "translated",
+      "text": "Гигантская разновидность"
+    },
+    "group:4:5dcb790a2c435bdf42a20ad74f62517f5a6b0c8b90f002fb3607b73035728dd9": {
+      "source_hash": "5dcb790a2c435bdf42a20ad74f62517f5a6b0c8b90f002fb3607b73035728dd9",
+      "status": "translated",
+      "text": "Осенняя форма"
+    },
+    "group:4:5e7dda0c574ff9fec599d269ed2b7536181c7e43c250fa5f7bfdd4f0f160b49e": {
+      "source_hash": "5e7dda0c574ff9fec599d269ed2b7536181c7e43c250fa5f7bfdd4f0f160b49e",
+      "status": "translated",
+      "text": "Кочующая форма"
+    },
+    "group:4:5f1cd53d57bedb91ded936c215ff9a418a3774a9651c3973c01e08380af1bc71": {
+      "source_hash": "5f1cd53d57bedb91ded936c215ff9a418a3774a9651c3973c01e08380af1bc71",
+      "status": "translated",
+      "text": "Нейтральный режим"
+    },
+    "group:4:5f2badb2b14d9a9b929042451f2a10510f87539528faf33683af875a94863ba7": {
+      "source_hash": "5f2badb2b14d9a9b929042451f2a10510f87539528faf33683af875a94863ba7",
+      "status": "translated",
+      "text": "Изначальная форма"
+    },
+    "group:4:5fcaabc324decee117cbfbbe22ac72162a464b48693830f8656a3ec6b5185fed": {
+      "source_hash": "5fcaabc324decee117cbfbbe22ac72162a464b48693830f8656a3ec6b5185fed",
+      "status": "translated",
+      "text": "Тип: Драконий"
+    },
+    "group:4:60430be356c2a5ad714edfe693145dc28a478198889280843044b9bd0024bf22": {
+      "source_hash": "60430be356c2a5ad714edfe693145dc28a478198889280843044b9bd0024bf22",
+      "status": "translated",
+      "text": "Мега-Чаризард X"
+    },
+    "group:4:6081f465a7be2ef98f7ff95fd5e7401dbe171754bbc1b3b03410c413624d168b": {
+      "source_hash": "6081f465a7be2ef98f7ff95fd5e7401dbe171754bbc1b3b03410c413624d168b",
+      "status": "translated",
+      "text": "Форма 50%"
+    },
+    "group:4:6198b415266cd4a8e4d439311a9678261031515bc9be1840748413f5d6369a10": {
+      "source_hash": "6198b415266cd4a8e4d439311a9678261031515bc9be1840748413f5d6369a10",
+      "status": "translated",
+      "text": "Мега-Чесноут"
+    },
+    "group:4:64398dfb294b5e2342a91a11b272e43423add87639fff44fca5dd10a178f1db9": {
+      "source_hash": "64398dfb294b5e2342a91a11b272e43423add87639fff44fca5dd10a178f1db9",
+      "status": "translated",
+      "text": "Нулевая форма"
+    },
+    "group:4:64d8b8b1260900ab7a0a545ab48570652a35e70661b5a2135484f03d3d16ee0b": {
+      "source_hash": "64d8b8b1260900ab7a0a545ab48570652a35e70661b5a2135484f03d3d16ee0b",
+      "status": "translated",
+      "text": "Летняя форма"
+    },
+    "group:4:65bb3df38ea4e5205804fc00039a6b7717dcf1044e7ba94dba13abd13629d389": {
+      "source_hash": "65bb3df38ea4e5205804fc00039a6b7717dcf1044e7ba94dba13abd13629d389",
+      "status": "translated",
+      "text": "Речной узор"
+    },
+    "group:4:6621fa1dc8750c9aee887c84052371eb7c296ea4643661e48c939f1b3e96375b": {
+      "source_hash": "6621fa1dc8750c9aee887c84052371eb7c296ea4643661e48c939f1b3e96375b",
+      "status": "translated",
+      "text": "Песчаный плащ"
+    },
+    "group:4:66483fdcad4a658d1eee96be08f195c534898a3598512ee82b984d54dd1d537d": {
+      "source_hash": "66483fdcad4a658d1eee96be08f195c534898a3598512ee82b984d54dd1d537d",
+      "status": "translated",
+      "text": "Форма защиты"
+    },
+    "group:4:6812def1e5e3a2e0c32e68825cabf968a9e08bb316be113959c611190bff7688": {
+      "source_hash": "6812def1e5e3a2e0c32e68825cabf968a9e08bb316be113959c611190bff7688",
+      "status": "translated",
+      "text": "Мега-Скрафти"
+    },
+    "group:4:68a298f8e33dba914ddbe60d47d4c9f41006b93f907b38f7903af08e2a2c42ea": {
+      "source_hash": "68a298f8e33dba914ddbe60d47d4c9f41006b93f907b38f7903af08e2a2c42ea",
+      "status": "translated",
+      "text": "Палдейская форма (боевая порода)"
+    },
+    "group:4:68d4956af0f4b9a3f06b3c5ea5e93f55e11f658f5d34d57ad33d70531a547ce2": {
+      "source_hash": "68d4956af0f4b9a3f06b3c5ea5e93f55e11f658f5d34d57ad33d70531a547ce2",
+      "status": "translated",
+      "text": "Водный модуль"
+    },
+    "group:4:68e90554603f0f7bb8db1d262660dceb944830b4acf8159bcf67dbf2a5d6861b": {
+      "source_hash": "68e90554603f0f7bb8db1d262660dceb944830b4acf8159bcf67dbf2a5d6861b",
+      "status": "translated",
+      "text": "Герой множества битв"
+    },
+    "group:4:68fb25f59fe0b0e6bcb0f2f265fd88aa295bf8a8367b71c9bed3c6f4bb6f42b8": {
+      "source_hash": "68fb25f59fe0b0e6bcb0f2f265fd88aa295bf8a8367b71c9bed3c6f4bb6f42b8",
+      "status": "translated",
+      "text": "Мега-Генгар"
+    },
+    "group:4:69701b16597353caf38cc36c793db1617b466a87d279473dbd40ed79a2b7db6e": {
+      "source_hash": "69701b16597353caf38cc36c793db1617b466a87d279473dbd40ed79a2b7db6e",
+      "status": "translated",
+      "text": "Стрижка «Дебютантка»"
+    },
+    "group:4:698606835029ec32cb65129648f1ae9f82eb3df51b249171092ab22a6b1e4f4e": {
+      "source_hash": "698606835029ec32cb65129648f1ae9f82eb3df51b249171092ab22a6b1e4f4e",
+      "status": "translated",
+      "text": "Галарская форма, стандартный режим"
+    },
+    "group:4:69e83cb9ed54a7c54c0b46e5af8d0282242d3eee38c85fc996f064faa6664bef": {
+      "source_hash": "69e83cb9ed54a7c54c0b46e5af8d0282242d3eee38c85fc996f064faa6664bef",
+      "status": "translated",
+      "text": "Мега-Крабоминабл"
+    },
+    "group:4:6a5a3accb415c2904febc9a17ef84942b933a61be8fc616ae6c34a2f98637ea0": {
+      "source_hash": "6a5a3accb415c2904febc9a17ef84942b933a61be8fc616ae6c34a2f98637ea0",
+      "status": "translated",
+      "text": "Мега-Магирна"
+    },
+    "group:4:6ac4b82869152bad43400c61259837b44134bf1e005a25eceaafe3f6f6ed8487": {
+      "source_hash": "6ac4b82869152bad43400c61259837b44134bf1e005a25eceaafe3f6f6ed8487",
+      "status": "translated",
+      "text": "Оранжевый цветок"
+    },
+    "group:4:6af16918c3c92daf3cb32f323cc1ade54800e14cd590b5a905d8c6bd59982dc8": {
+      "source_hash": "6af16918c3c92daf3cb32f323cc1ade54800e14cd590b5a905d8c6bd59982dc8",
+      "status": "translated",
+      "text": "Узор покебола"
+    },
+    "group:4:6b23c0d5f35d1b11f9b683f0b0a617355deb11277d91ae091d399c655b87940d": {
+      "source_hash": "6b23c0d5f35d1b11f9b683f0b0a617355deb11277d91ae091d399c655b87940d",
+      "status": "unchanged",
+      "text": "C"
+    },
+    "group:4:6bad347042e1725aebdb6a13381c12f4c129d256f98003c8deb243124e78f328": {
+      "source_hash": "6bad347042e1725aebdb6a13381c12f4c129d256f98003c8deb243124e78f328",
+      "status": "translated",
+      "text": "Одиночная форма"
+    },
+    "group:4:6c366e281e8dee8a0d20dbf5d6fe626946f1172fdf73901d3ae20b81feaccc27": {
+      "source_hash": "6c366e281e8dee8a0d20dbf5d6fe626946f1172fdf73901d3ae20b81feaccc27",
+      "status": "translated",
+      "text": "Галарская форма, режим дзен"
+    },
+    "group:4:6d48c9686a182c4d4b531f92e02119ecdabad69ed45c441752a1466ef91d4fde": {
+      "source_hash": "6d48c9686a182c4d4b531f92e02119ecdabad69ed45c441752a1466ef91d4fde",
+      "status": "translated",
+      "text": "Мега-Бакскалибур"
+    },
+    "group:4:6da43b944e494e885e69af021f93c6d9331c78aa228084711429160a5bbd15b5": {
+      "source_hash": "6da43b944e494e885e69af021f93c6d9331c78aa228084711429160a5bbd15b5",
+      "status": "unchanged",
+      "text": "J"
+    },
+    "group:4:6ea78eab3c1d5ef34e43a3a45f722d3cc585b6cb2be9071eacb6ba0aa058a588": {
+      "source_hash": "6ea78eab3c1d5ef34e43a3a45f722d3cc585b6cb2be9071eacb6ba0aa058a588",
+      "status": "translated",
+      "text": "Тип: Насекомый"
+    },
+    "group:4:6faadfb21f3d33dd80c07d66c2613b08a7c95bc28a096d43ca0d691628b42b55": {
+      "source_hash": "6faadfb21f3d33dd80c07d66c2613b08a7c95bc28a096d43ca0d691628b42b55",
+      "status": "translated",
+      "text": "Тип: Огненный"
+    },
+    "group:4:6fb476afc67004484dfec07c8adb5e73592b39a9a1d63d6e83b868b8a2758fa0": {
+      "source_hash": "6fb476afc67004484dfec07c8adb5e73592b39a9a1d63d6e83b868b8a2758fa0",
+      "status": "translated",
+      "text": "Полярный узор"
+    },
+    "group:4:72dfcfb0c470ac255cde83fb8fe38de8a128188e03ea5ba5b2a93adbea1062fa": {
+      "source_hash": "72dfcfb0c470ac255cde83fb8fe38de8a128188e03ea5ba5b2a93adbea1062fa",
+      "status": "unchanged",
+      "text": "L"
+    },
+    "group:4:7463c51dccd73e271fef851c7d4541b89c4af70090fa9e2a7b67f75eae12c717": {
+      "source_hash": "7463c51dccd73e271fef851c7d4541b89c4af70090fa9e2a7b67f75eae12c717",
+      "status": "translated",
+      "text": "Мега-Саламенс"
+    },
+    "group:4:74e9f848f31faf746301cac9fc30817ccb72d914fc12614988210030df4b5fcd": {
+      "source_hash": "74e9f848f31faf746301cac9fc30817ccb72d914fc12614988210030df4b5fcd",
+      "status": "translated",
+      "text": "Мега-Фалинкс"
+    },
+    "group:4:76228d85cc20d84236e62bf02fa15c00b6411e4f99097c276baf3e57aaa77a37": {
+      "source_hash": "76228d85cc20d84236e62bf02fa15c00b6411e4f99097c276baf3e57aaa77a37",
+      "status": "translated",
+      "text": "Мега-Даркрай"
+    },
+    "group:4:7786ec815f2a796a151759f1b7539cf19db2a4c46e886b89f1ad17e17977b827": {
+      "source_hash": "7786ec815f2a796a151759f1b7539cf19db2a4c46e886b89f1ad17e17977b827",
+      "status": "translated",
+      "text": "Форма сундука"
+    },
+    "group:4:77aeda91dd23375d7bab7749f0ecfb72110b64fc9fae5db6d4983b9c949e7b4e": {
+      "source_hash": "77aeda91dd23375d7bab7749f0ecfb72110b64fc9fae5db6d4983b9c949e7b4e",
+      "status": "translated",
+      "text": "Режим сытости"
+    },
+    "group:4:77c9c508208d36b201043ac2237fb635fb0d1418e4c7cfa95065d35c53e53c5c": {
+      "source_hash": "77c9c508208d36b201043ac2237fb635fb0d1418e4c7cfa95065d35c53e53c5c",
+      "status": "translated",
+      "text": "Мега-Хаундум"
+    },
+    "group:4:7915165d5eb243f633f556d72d844235f4e34e9898bf4d88d0cec7112baca67e": {
+      "source_hash": "7915165d5eb243f633f556d72d844235f4e34e9898bf4d88d0cec7112baca67e",
+      "status": "translated",
+      "text": "Остроухая форма"
+    },
+    "group:4:7a1e23f20985d3d3f966dec83883b82c4de0063180977136d13d2baa9a50168c": {
+      "source_hash": "7a1e23f20985d3d3f966dec83883b82c4de0063180977136d13d2baa9a50168c",
+      "status": "translated",
+      "text": "Тундровый узор"
+    },
+    "group:4:7c4a76d4eaea87b64ddd741b98c58ed04ed5d2a29716325abbbc6d5783cffd00": {
+      "source_hash": "7c4a76d4eaea87b64ddd741b98c58ed04ed5d2a29716325abbbc6d5783cffd00",
+      "status": "translated",
+      "text": "Западное море"
+    },
+    "group:4:7c6cef2ee453a94d85eb2ec13872353d986085b6d5a3186d26ce972e0ddc6a1f": {
+      "source_hash": "7c6cef2ee453a94d85eb2ec13872353d986085b6d5a3186d26ce972e0ddc6a1f",
+      "status": "translated",
+      "text": "Первобытный Граудон"
+    },
+    "group:4:7c7b9bf5c91e37d36f2fe8ed1455e5b70366d803ae9f981f9b3d99520be5f767": {
+      "source_hash": "7c7b9bf5c91e37d36f2fe8ed1455e5b70366d803ae9f981f9b3d99520be5f767",
+      "status": "translated",
+      "text": "Крылья рассвета"
+    },
+    "group:4:7d7242e19f6c3c3dca03efe978c8515fd3e2560c140b34a30e831f6ff03ca951": {
+      "source_hash": "7d7242e19f6c3c3dca03efe978c8515fd3e2560c140b34a30e831f6ff03ca951",
+      "status": "translated",
+      "text": "Звериная форма"
+    },
+    "group:4:7f812dffac778b96ccb9259e3013bc5445fcdbd531edb11dc94390583821f23f": {
+      "source_hash": "7f812dffac778b96ccb9259e3013bc5445fcdbd531edb11dc94390583821f23f",
+      "status": "translated",
+      "text": "Мега-Латиас"
+    },
+    "group:4:80f3c21b2605e2e629af3771b5ece9e21cc31f247b8a71b7aef825e712a6d344": {
+      "source_hash": "80f3c21b2605e2e629af3771b5ece9e21cc31f247b8a71b7aef825e712a6d344",
+      "status": "translated",
+      "text": "Жёлтый цветок"
+    },
+    "group:4:81151cd4cbd4dc45375ea66625900aba052f6c0fc82ee15b0536452ef6f2f6a1": {
+      "source_hash": "81151cd4cbd4dc45375ea66625900aba052f6c0fc82ee15b0536452ef6f2f6a1",
+      "status": "translated",
+      "text": "Мега-Чаризард Y"
+    },
+    "group:4:81cd77900e6ca65d6c30b64308df1ea928c48fce8cc6f218df0f80ea375f28c8": {
+      "source_hash": "81cd77900e6ca65d6c30b64308df1ea928c48fce8cc6f218df0f80ea375f28c8",
+      "status": "translated",
+      "text": "Изменённая форма"
+    },
+    "group:4:826b3d3b5563c7be86cf00f7aaa389f2f345f6aab0531eb55b81c059622546dd": {
+      "source_hash": "826b3d3b5563c7be86cf00f7aaa389f2f345f6aab0531eb55b81c059622546dd",
+      "status": "translated",
+      "text": "Режим дзен"
+    },
+    "group:4:8357eda028514492a956c3e8b393dfd44db27f6c7c2450c61e4fad4bdaa035d3": {
+      "source_hash": "8357eda028514492a956c3e8b393dfd44db27f6c7c2450c61e4fad4bdaa035d3",
+      "status": "translated",
+      "text": "Героическая форма"
+    },
+    "group:4:847941c80b8a0c9072e51ee1e7703671621d93f64e15572ffa686da0bedad6e7": {
+      "source_hash": "847941c80b8a0c9072e51ee1e7703671621d93f64e15572ffa686da0bedad6e7",
+      "status": "translated",
+      "text": "Тип: Драконий"
+    },
+    "group:4:8628a82ecd69b9de70e9dfd29b35fb1b68f54230083b4e067ebc89aeb7ae0450": {
+      "source_hash": "8628a82ecd69b9de70e9dfd29b35fb1b68f54230083b4e067ebc89aeb7ae0450",
+      "status": "translated",
+      "text": "Мега-Алаказам"
+    },
+    "group:4:86450d339230ea99206c6af452b2b80746fc7d6cf190d91d50fc405a72cd58db": {
+      "source_hash": "86450d339230ea99206c6af452b2b80746fc7d6cf190d91d50fc405a72cd58db",
+      "status": "translated",
+      "text": "Обычная форма"
+    },
+    "group:4:86be9a55762d316a3026c2836d044f5fc76e34da10e1b45feee5f18be7edb177": {
+      "source_hash": "86be9a55762d316a3026c2836d044f5fc76e34da10e1b45feee5f18be7edb177",
+      "status": "unchanged",
+      "text": "K"
+    },
+    "group:4:87714c637ef9f9e470c54513ee2da4c1172e0684e025ffc530580db9281d1263": {
+      "source_hash": "87714c637ef9f9e470c54513ee2da4c1172e0684e025ffc530580db9281d1263",
+      "status": "translated",
+      "text": "Тип: Ледяной"
+    },
+    "group:4:87a6231993707f91beecd70ae35821abb4612bdafee6c9b23d3b068cbea6d069": {
+      "source_hash": "87a6231993707f91beecd70ae35821abb4612bdafee6c9b23d3b068cbea6d069",
+      "status": "translated",
+      "text": "Антикварная форма"
+    },
+    "group:4:886348fea7515a2b044ad6f4d41c0ef462969c29fb5dfd41e81db2a1d9a129f4": {
+      "source_hash": "886348fea7515a2b044ad6f4d41c0ef462969c29fb5dfd41e81db2a1d9a129f4",
+      "status": "translated",
+      "text": "Мега-Галлад"
+    },
+    "group:4:88d1d69dd67cc906de3fbc52666593f1e18b6ec99f919c8f316307c09eadda30": {
+      "source_hash": "88d1d69dd67cc906de3fbc52666593f1e18b6ec99f919c8f316307c09eadda30",
+      "status": "translated",
+      "text": "Мега-Гарчомп"
+    },
+    "group:4:89045dd98a4b2fd81f8b9d9982b4626561715e93c3c47bc65f78216282854d20": {
+      "source_hash": "89045dd98a4b2fd81f8b9d9982b4626561715e93c3c47bc65f78216282854d20",
+      "status": "translated",
+      "text": "Тип: Психический"
+    },
+    "group:4:8a8de823d5ed3e12746a62ef169bcf372be0ca44f0a1236abc35df05d96928e1": {
+      "source_hash": "8a8de823d5ed3e12746a62ef169bcf372be0ca44f0a1236abc35df05d96928e1",
+      "status": "unchanged",
+      "text": "?"
+    },
+    "group:4:8bb090ebb826dc955a6cedef1cde4d73be1d61ad99a07de612eceaef22c8c0ba": {
+      "source_hash": "8bb090ebb826dc955a6cedef1cde4d73be1d61ad99a07de612eceaef22c8c0ba",
+      "status": "translated",
+      "text": "Узор песчаной бури"
+    },
+    "group:4:8c2574892063f995fdf756bce07f46c1a5193e54cd52837ed91e32008ccf41ac": {
+      "source_hash": "8c2574892063f995fdf756bce07f46c1a5193e54cd52837ed91e32008ccf41ac",
+      "status": "unchanged",
+      "text": "R"
+    },
+    "group:4:8ce86a6ae65d3692e7305e2c58ac62eebd97d3d943e093f577da25c36988246b": {
+      "source_hash": "8ce86a6ae65d3692e7305e2c58ac62eebd97d3d943e093f577da25c36988246b",
+      "status": "unchanged",
+      "text": "N"
+    },
+    "group:4:8d32e72cd02305a334d057ebc029e33cac664a9c78fbdf926d8108b68c37cc7f": {
+      "source_hash": "8d32e72cd02305a334d057ebc029e33cac664a9c78fbdf926d8108b68c37cc7f",
+      "status": "translated",
+      "text": "Маска источника"
+    },
+    "group:4:8de0b3c47f112c59745f717a626932264c422a7563954872e237b223af4ad643": {
+      "source_hash": "8de0b3c47f112c59745f717a626932264c422a7563954872e237b223af4ad643",
+      "status": "unchanged",
+      "text": "S"
+    },
+    "group:4:8e24a95b84dd6a53f3a62c684a49d6662d40538a5b0b3e6ee29eb942e67bf17b": {
+      "source_hash": "8e24a95b84dd6a53f3a62c684a49d6662d40538a5b0b3e6ee29eb942e67bf17b",
+      "status": "translated",
+      "text": "Мега-Аудино"
+    },
+    "group:4:8ee1e6cdacd8179a3a1d2fb9cb87c9a6fab9d8c1d8c27d0e77fdd84a25739be1": {
+      "source_hash": "8ee1e6cdacd8179a3a1d2fb9cb87c9a6fab9d8c1d8c27d0e77fdd84a25739be1",
+      "status": "translated",
+      "text": "Малая разновидность"
+    },
+    "group:4:905f043be12e6816c96f62a54110e1c7bfbf1482efda201477f01cfa3356b236": {
+      "source_hash": "905f043be12e6816c96f62a54110e1c7bfbf1482efda201477f01cfa3356b236",
+      "status": "translated",
+      "text": "Обычная форма"
+    },
+    "group:4:914395e6c8cae1efdec19fe3a1636fe208c63651b7cf88cfe12d7f79e2bc0d7b": {
+      "source_hash": "914395e6c8cae1efdec19fe3a1636fe208c63651b7cf88cfe12d7f79e2bc0d7b",
+      "status": "translated",
+      "text": "Обычная форма"
+    },
+    "group:4:91fad11971520d4264e8079b177d39a3668fa54d82923afc7397a308523d5cb4": {
+      "source_hash": "91fad11971520d4264e8079b177d39a3668fa54d82923afc7397a308523d5cb4",
+      "status": "translated",
+      "text": "Стиль одиночного удара"
+    },
+    "group:4:923190c6256c55ed0115b092db12c5ae3c43d1f746105266a5aa76f80abf3cb7": {
+      "source_hash": "923190c6256c55ed0115b092db12c5ae3c43d1f746105266a5aa76f80abf3cb7",
+      "status": "translated",
+      "text": "Теневой всадник"
+    },
+    "group:4:92320f542779fb97a8bc497ad70ad4110ea2aa49e1186f346be6d0455921a1df": {
+      "source_hash": "92320f542779fb97a8bc497ad70ad4110ea2aa49e1186f346be6d0455921a1df",
+      "status": "translated",
+      "text": "Мега-Свамперт"
+    },
+    "group:4:9309b8ad4872fcdb7aee0d12c075e36a499c51e69b496b4e43bd6fe5ff88aeb5": {
+      "source_hash": "9309b8ad4872fcdb7aee0d12c075e36a499c51e69b496b4e43bd6fe5ff88aeb5",
+      "status": "translated",
+      "text": "Мега-Фросласс"
+    },
+    "group:4:936153498e40b9b56bfe7a790b1245bc6b6f5a5b713594e2ffdc4969a813b2db": {
+      "source_hash": "936153498e40b9b56bfe7a790b1245bc6b6f5a5b713594e2ffdc4969a813b2db",
+      "status": "translated",
+      "text": "Мега-Тацугири (вытянутая форма)"
+    },
+    "group:4:9533b4c9bfbb5acd53df3cd0b7beb928b73697256626cd4bc2a7957cc5596bc6": {
+      "source_hash": "9533b4c9bfbb5acd53df3cd0b7beb928b73697256626cd4bc2a7957cc5596bc6",
+      "status": "translated",
+      "text": "Ультра Некрозма"
+    },
+    "group:4:95721eaf276f9c1e3ddbd833c9751a817227e788a0c4180395910416940d3964": {
+      "source_hash": "95721eaf276f9c1e3ddbd833c9751a817227e788a0c4180395910416940d3964",
+      "status": "translated",
+      "text": "Садовый узор"
+    },
+    "group:4:96c7365c9375e963a8d35637ea45180d43ea07960ee4dd5fb1641cfb934a5655": {
+      "source_hash": "96c7365c9375e963a8d35637ea45180d43ea07960ee4dd5fb1641cfb934a5655",
+      "status": "translated",
+      "text": "Наземная форма"
+    },
+    "group:4:974d291fa56ba99cf6267bbd7fb9845721cc05364ce4bf6c27f7e2178a804957": {
+      "source_hash": "974d291fa56ba99cf6267bbd7fb9845721cc05364ce4bf6c27f7e2178a804957",
+      "status": "translated",
+      "text": "Мега-Холуча"
+    },
+    "group:4:976d2a861c72c1811055e70303b236214500bdf518290a973afc44d63b8989cf": {
+      "source_hash": "976d2a861c72c1811055e70303b236214500bdf518290a973afc44d63b8989cf",
+      "status": "translated",
+      "text": "Палдейская форма (огненная порода)"
+    },
+    "group:4:98a0fb995cf248881c7f3eabd175cd0234739e996f8cab26e60a1b32c1dfcccb": {
+      "source_hash": "98a0fb995cf248881c7f3eabd175cd0234739e996f8cab26e60a1b32c1dfcccb",
+      "status": "translated",
+      "text": "Мега-Мьюту Y"
+    },
+    "group:4:98d7a332539ef864d1e21159500defc9887c084b4b86496be51d2a1080cb989e": {
+      "source_hash": "98d7a332539ef864d1e21159500defc9887c084b4b86496be51d2a1080cb989e",
+      "status": "translated",
+      "text": "Форма с добычей в клюве"
+    },
+    "group:4:98e4147a9cfe53259a5f226f4c6d226d0c4bfac390a369a6612dc25fb7122cc1": {
+      "source_hash": "98e4147a9cfe53259a5f226f4c6d226d0c4bfac390a369a6612dc25fb7122cc1",
+      "status": "translated",
+      "text": "Ледяное лицо"
+    },
+    "group:4:9900c380ed85f8120762671944a3ac23ae752987156e28b348e882e30a52c05b": {
+      "source_hash": "9900c380ed85f8120762671944a3ac23ae752987156e28b348e882e30a52c05b",
+      "status": "translated",
+      "text": "Мега-Дельфокс"
+    },
+    "group:4:99a53d5928c064f1acfc27209f06c140e8c5438fba57135c75c6845966eda12f": {
+      "source_hash": "99a53d5928c064f1acfc27209f06c140e8c5438fba57135c75c6845966eda12f",
+      "status": "translated",
+      "text": "Мега-Геракросс"
+    },
+    "group:4:9a4c99cb319a192864d348afd977b977f5d555eda7bf91a60f8f2c382d21a942": {
+      "source_hash": "9a4c99cb319a192864d348afd977b977f5d555eda7bf91a60f8f2c382d21a942",
+      "status": "translated",
+      "text": "Красное ядро"
+    },
+    "group:4:9a702de02ed33b4d3e0f6f3172a22cd75acc62be446add9eab9832ed00257ee8": {
+      "source_hash": "9a702de02ed33b4d3e0f6f3172a22cd75acc62be446add9eab9832ed00257ee8",
+      "status": "translated",
+      "text": "Вытянутая форма"
+    },
+    "group:4:9b6e2713c6954b534720cc428e01fac8f0291ad03e2b5d2e3caa2884f043f2c7": {
+      "source_hash": "9b6e2713c6954b534720cc428e01fac8f0291ad03e2b5d2e3caa2884f043f2c7",
+      "status": "translated",
+      "text": "Ротом-стиральная машина"
+    },
+    "group:4:9ba7467bfcedb8b25a109a1892dcd25ae12ae56305a3835a5af2ab0a44ee8481": {
+      "source_hash": "9ba7467bfcedb8b25a109a1892dcd25ae12ae56305a3835a5af2ab0a44ee8481",
+      "status": "translated",
+      "text": "Полная форма"
+    },
+    "group:4:9bddb12f46775520310978ab057cd03a962bcee9b10afc1a44aa819f722e910e": {
+      "source_hash": "9bddb12f46775520310978ab057cd03a962bcee9b10afc1a44aa819f722e910e",
+      "status": "translated",
+      "text": "Океанический узор"
+    },
+    "group:4:9c9860251af02effd5f126a6c94895745fc8fd2adaa58b25ca866c5f9937b8f2": {
+      "source_hash": "9c9860251af02effd5f126a6c94895745fc8fd2adaa58b25ca866c5f9937b8f2",
+      "status": "translated",
+      "text": "Архипелажный узор"
+    },
+    "group:4:9d5665633dfddcbeb3cf4991447b85104273c9435b9790475f230d82e7a5d45a": {
+      "source_hash": "9d5665633dfddcbeb3cf4991447b85104273c9435b9790475f230d82e7a5d45a",
+      "status": "translated",
+      "text": "Мега-Тацугири (пониклая форма)"
+    },
+    "group:4:9de8f2474477a41ee90050ed73806bfc97478f181bdd45c9499fc82f74a9f4a8": {
+      "source_hash": "9de8f2474477a41ee90050ed73806bfc97478f181bdd45c9499fc82f74a9f4a8",
+      "status": "translated",
+      "text": "Лицо безо льда"
+    },
+    "group:4:9f0e3c68bdd8311a29f23b27c5caaa1fd25016c397aa39fe334fc6158b4730b5": {
+      "source_hash": "9f0e3c68bdd8311a29f23b27c5caaa1fd25016c397aa39fe334fc6158b4730b5",
+      "status": "translated",
+      "text": "Мега-Алтария"
+    },
+    "group:4:a0cfa9ca685f7c65996c8a95ebe907d0b89e5b58f7bdbe8fbdd00c02bd03886c": {
+      "source_hash": "a0cfa9ca685f7c65996c8a95ebe907d0b89e5b58f7bdbe8fbdd00c02bd03886c",
+      "status": "translated",
+      "text": "Мега-Рейкваза"
+    },
+    "group:4:a0fa445c89392a98dded1f38a071d9352f1451349b7249100cc66d090b3f5093": {
+      "source_hash": "a0fa445c89392a98dded1f38a071d9352f1451349b7249100cc66d090b3f5093",
+      "status": "translated",
+      "text": "Мега-Бидрилл"
+    },
+    "group:4:a17e4ccc4dbd65e7c7e7437c2927adad87abe4be58e9d94573bfca203a52357f": {
+      "source_hash": "a17e4ccc4dbd65e7c7e7437c2927adad87abe4be58e9d94573bfca203a52357f",
+      "status": "translated",
+      "text": "Тип: Каменный"
+    },
+    "group:4:a1ae9eaa5b504e5904ce24e2f23f85dc9783beacc278b10a915289590bd72ab5": {
+      "source_hash": "a1ae9eaa5b504e5904ce24e2f23f85dc9783beacc278b10a915289590bd72ab5",
+      "status": "translated",
+      "text": "Краснополосая форма"
+    },
+    "group:4:a2484167fc183c0942c6787269e9b226e066fa45a15eb38a386fefae6847dcf8": {
+      "source_hash": "a2484167fc183c0942c6787269e9b226e066fa45a15eb38a386fefae6847dcf8",
+      "status": "translated",
+      "text": "Тип: Летающий"
+    },
+    "group:4:a25513c7e0f6eaa80a3337ee18081b9e2ed09e00af8531c8f7bb2542764027e7": {
+      "source_hash": "a25513c7e0f6eaa80a3337ee18081b9e2ed09e00af8531c8f7bb2542764027e7",
+      "status": "unchanged",
+      "text": "U"
+    },
+    "group:4:a2a5c5df81495a9fd5e7a7c5d8d8376ddd05324ec0bd356376fb101940520355": {
+      "source_hash": "a2a5c5df81495a9fd5e7a7c5d8d8376ddd05324ec0bd356376fb101940520355",
+      "status": "translated",
+      "text": "Тип: Ледяной"
+    },
+    "group:4:a2db19fb2ab61a491d31747f6ff5139d710386bcb25f82f4432d7d5734a54618": {
+      "source_hash": "a2db19fb2ab61a491d31747f6ff5139d710386bcb25f82f4432d7d5734a54618",
+      "status": "translated",
+      "text": "Стайная форма"
+    },
+    "group:4:a32412d66080e9bce6540769fa22458ab909b52db524945a072666a8fdf8efa6": {
+      "source_hash": "a32412d66080e9bce6540769fa22458ab909b52db524945a072666a8fdf8efa6",
+      "status": "translated",
+      "text": "Ванильный крем"
+    },
+    "group:4:a37871afb40b2b142b936c41bc1724f2c4b8db603ddbbc2ad53f83d8cc41aa5d": {
+      "source_hash": "a37871afb40b2b142b936c41bc1724f2c4b8db603ddbbc2ad53f83d8cc41aa5d",
+      "status": "translated",
+      "text": "Стрижка «Сердце»"
+    },
+    "group:4:a4415df331b7e782cafd2de7c2c11e899e8a0d452f1cf862e82be0b631ec2cf4": {
+      "source_hash": "a4415df331b7e782cafd2de7c2c11e899e8a0d452f1cf862e82be0b631ec2cf4",
+      "status": "translated",
+      "text": "Растительный плащ"
+    },
+    "group:4:a4dc29453ff73b825f160bee60cbb8fe30152d27adb74bcbf9aeae945f174220": {
+      "source_hash": "a4dc29453ff73b825f160bee60cbb8fe30152d27adb74bcbf9aeae945f174220",
+      "status": "translated",
+      "text": "Режим голодной злости"
+    },
+    "group:4:a5208f88f4072d5fa859c6483bb2d392437f2d5ed1186392d0420bea2e07e251": {
+      "source_hash": "a5208f88f4072d5fa859c6483bb2d392437f2d5ed1186392d0420bea2e07e251",
+      "status": "translated",
+      "text": "Синий цветок"
+    },
+    "group:4:a5bab587ea7e66b0802ff61cdadce3a8ef2ffeccd74d86fd9fac5e8bf110ac39": {
+      "source_hash": "a5bab587ea7e66b0802ff61cdadce3a8ef2ffeccd74d86fd9fac5e8bf110ac39",
+      "status": "translated",
+      "text": "Коронованный щит"
+    },
+    "group:4:a7248eeb45eb1ce247f81693283e22e8b39e8a50890cecd22d02e75025547d90": {
+      "source_hash": "a7248eeb45eb1ce247f81693283e22e8b39e8a50890cecd22d02e75025547d90",
+      "status": "translated",
+      "text": "Обычная форма"
+    },
+    "group:4:a748eb12cd8b315b1d9ed90453361dfdb1e8b9fa82d7dc29ae0e289f175217ee": {
+      "source_hash": "a748eb12cd8b315b1d9ed90453361dfdb1e8b9fa82d7dc29ae0e289f175217ee",
+      "status": "translated",
+      "text": "Природная форма"
+    },
+    "group:4:a7f97bd04f0772be9bfc6e56980d9df30a95b72f62a77a7295354966658a57cc": {
+      "source_hash": "a7f97bd04f0772be9bfc6e56980d9df30a95b72f62a77a7295354966658a57cc",
+      "status": "translated",
+      "text": "Карамельный завиток"
+    },
+    "group:4:a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c": {
+      "source_hash": "a83dd0ccbffe39d071cc317ddf6e97f5c6b1c87af91919271f9fa140b0508c6c",
+      "status": "unchanged",
+      "text": "I"
+    },
+    "group:4:a9f51566bd6705f7ea6ad54bb9deb449f795582d6529a0e22207b8981233ec58": {
+      "source_hash": "a9f51566bd6705f7ea6ad54bb9deb449f795582d6529a0e22207b8981233ec58",
+      "status": "unchanged",
+      "text": "E"
+    },
+    "group:4:aa14d382432ed832b251097a64ac05baf1d3c3feeb12afada964957220864527": {
+      "source_hash": "aa14d382432ed832b251097a64ac05baf1d3c3feeb12afada964957220864527",
+      "status": "translated",
+      "text": "Воплощённая форма"
+    },
+    "group:4:aacd533122666f91cac4d0a2aa22c82bd9b8d9e5c17894ff0c530daad854b8f6": {
+      "source_hash": "aacd533122666f91cac4d0a2aa22c82bd9b8d9e5c17894ff0c530daad854b8f6",
+      "status": "translated",
+      "text": "Лимонный крем"
+    },
+    "group:4:ab4bb96421297946830d92874a58010070cb2c962f81b680d6e5c72720b821cf": {
+      "source_hash": "ab4bb96421297946830d92874a58010070cb2c962f81b680d6e5c72720b821cf",
+      "status": "translated",
+      "text": "Поддельная форма"
+    },
+    "group:4:abf215b103921ec0f9f1920a686b1bb104cc6b77163f08e46fde3732d5c7ad83": {
+      "source_hash": "abf215b103921ec0f9f1920a686b1bb104cc6b77163f08e46fde3732d5c7ad83",
+      "status": "translated",
+      "text": "Грениндзя Эша"
+    },
+    "group:4:ac33ea68ee4760cad0bd16a2b55cc5738d3191b98141a01807583b55e05ca403": {
+      "source_hash": "ac33ea68ee4760cad0bd16a2b55cc5738d3191b98141a01807583b55e05ca403",
+      "status": "translated",
+      "text": "Причудливый узор"
+    },
+    "group:4:aca0c883cfd9dcd5cd8ec45198dbbcee8c350c7c294a55bcffda058046d25fed": {
+      "source_hash": "aca0c883cfd9dcd5cd8ec45198dbbcee8c350c7c294a55bcffda058046d25fed",
+      "status": "translated",
+      "text": "Пониклая форма"
+    },
+    "group:4:acbe7a8ff311723e1ea1d713a5f5cbc21f440313d315fb4547958c1eff339de3": {
+      "source_hash": "acbe7a8ff311723e1ea1d713a5f5cbc21f440313d315fb4547958c1eff339de3",
+      "status": "translated",
+      "text": "Мега-Аггрон"
+    },
+    "group:4:acfc93829577c73b53bd30b6ab6864090d07d11360d216feda6033dd12d47304": {
+      "source_hash": "acfc93829577c73b53bd30b6ab6864090d07d11360d216feda6033dd12d47304",
+      "status": "translated",
+      "text": "Маска пламени очага"
+    },
+    "group:4:ad20919daabc761b020a1fcea072e2bd883a2d4c01c9797594fac0d166523d26": {
+      "source_hash": "ad20919daabc761b020a1fcea072e2bd883a2d4c01c9797594fac0d166523d26",
+      "status": "translated",
+      "text": "Бирюзовая маска"
+    },
+    "group:4:ae1f9cd31d4b24321bf72e101cbfcda9c4d155e447dea12090c347db64949724": {
+      "source_hash": "ae1f9cd31d4b24321bf72e101cbfcda9c4d155e447dea12090c347db64949724",
+      "status": "translated",
+      "text": "Снежная форма"
+    },
+    "group:4:ae87968f6b7152516c4e84e5ac91303c32f4c52313d4afa1e40fd14881868e62": {
+      "source_hash": "ae87968f6b7152516c4e84e5ac91303c32f4c52313d4afa1e40fd14881868e62",
+      "status": "translated",
+      "text": "Форма арии"
+    },
+    "group:4:ae9a7743722b49a1ccb4f960f1bb5b0cc65b6538c43397ad2216a03048661ca2": {
+      "source_hash": "ae9a7743722b49a1ccb4f960f1bb5b0cc65b6538c43397ad2216a03048661ca2",
+      "status": "translated",
+      "text": "Мега-Блейзикен"
+    },
+    "group:4:aeb7ecc36e8d45d5a4002111540c043279ae41e0de6d9d2ef04623f6b12b48e0": {
+      "source_hash": "aeb7ecc36e8d45d5a4002111540c043279ae41e0de6d9d2ef04623f6b12b48e0",
+      "status": "translated",
+      "text": "Стиль сэнсу"
+    },
+    "group:4:aedbcd1cb5c4620f9ab8dea10f6865c8f37ccfcf1ad7f87012cbea5b0292346c": {
+      "source_hash": "aedbcd1cb5c4620f9ab8dea10f6865c8f37ccfcf1ad7f87012cbea5b0292346c",
+      "status": "translated",
+      "text": "Маска краеугольного камня"
+    },
+    "group:4:af01ecf32268e7be950a552af7b396f29964cd17c689dcaebc72f1e8ab110343": {
+      "source_hash": "af01ecf32268e7be950a552af7b396f29964cd17c689dcaebc72f1e8ab110343",
+      "status": "translated",
+      "text": "Электрический модуль"
+    },
+    "group:4:af38722bf1e296f5650aa6188e5faf1b0adbbcea13f1ea69f77d020e902f3d7e": {
+      "source_hash": "af38722bf1e296f5650aa6188e5faf1b0adbbcea13f1ea69f77d020e902f3d7e",
+      "status": "translated",
+      "text": "Мега-Барбаракл"
+    },
+    "group:4:af6df732bbcc275300b389e19937eeaf92219325bcedf3e3d9a025f5232622eb": {
+      "source_hash": "af6df732bbcc275300b389e19937eeaf92219325bcedf3e3d9a025f5232622eb",
+      "status": "translated",
+      "text": "Тип: Земляной"
+    },
+    "group:4:b074e44ec6409760f31e073810bf4b33b66730e7b2223af86aed76e09f073c6a": {
+      "source_hash": "b074e44ec6409760f31e073810bf4b33b66730e7b2223af86aed76e09f073c6a",
+      "status": "translated",
+      "text": "Дождевая форма"
+    },
+    "group:4:b07de047f9d96109a7097e4d39927ee83aab4487c29d5830ac83c28a3981e00b": {
+      "source_hash": "b07de047f9d96109a7097e4d39927ee83aab4487c29d5830ac83c28a3981e00b",
+      "status": "translated",
+      "text": "Форма пируэта"
+    },
+    "group:4:b094313edb483704612d244314940228384729277ca9d5add5856d60f8e2e527": {
+      "source_hash": "b094313edb483704612d244314940228384729277ca9d5add5856d60f8e2e527",
+      "status": "translated",
+      "text": "Мега-Глейли"
+    },
+    "group:4:b15f463d8686f08cbe07a9587fa6e882cf71d780b143742248e0997da1bff973": {
+      "source_hash": "b15f463d8686f08cbe07a9587fa6e882cf71d780b143742248e0997da1bff973",
+      "status": "translated",
+      "text": "Мега-Сизор"
+    },
+    "group:4:b2c7ce9d9d2bc2c44ad723951421499456fa6ec2220e99fc8e49b9b1fe53b285": {
+      "source_hash": "b2c7ce9d9d2bc2c44ad723951421499456fa6ec2220e99fc8e49b9b1fe53b285",
+      "status": "translated",
+      "text": "Неприметная форма"
+    },
+    "group:4:b2ec1ebce78653131d8ac93201dbad32d1cbef85f20fe267340e7befc50fb079": {
+      "source_hash": "b2ec1ebce78653131d8ac93201dbad32d1cbef85f20fe267340e7befc50fb079",
+      "status": "translated",
+      "text": "Сумеречная форма"
+    },
+    "group:4:b3caf1e99f14d8d193f5cfb84c8faa1596d2dea4bf8d008086bbc7fab330bd96": {
+      "source_hash": "b3caf1e99f14d8d193f5cfb84c8faa1596d2dea4bf8d008086bbc7fab330bd96",
+      "status": "translated",
+      "text": "Тип: Боевой"
+    },
+    "group:4:b55df65fd538090dbf5ec0c5993e117b8d76e48155116cdf9f9d96ee85d96e1d": {
+      "source_hash": "b55df65fd538090dbf5ec0c5993e117b8d76e48155116cdf9f9d96ee85d96e1d",
+      "status": "translated",
+      "text": "Мега-Хитран"
+    },
+    "group:4:b56ccd9e9ffacfd7c7b31bbe29bd7aba519367628f98cf3d76ddb6281ed98cc3": {
+      "source_hash": "b56ccd9e9ffacfd7c7b31bbe29bd7aba519367628f98cf3d76ddb6281ed98cc3",
+      "status": "translated",
+      "text": "Форма щита"
+    },
+    "group:4:b56cd2b0648c19f4725508af84067b0808dfaadbe0b45f3c70ed807cfb034691": {
+      "source_hash": "b56cd2b0648c19f4725508af84067b0808dfaadbe0b45f3c70ed807cfb034691",
+      "status": "translated",
+      "text": "Тип: Стальной"
+    },
+    "group:4:b636db77cb881ed354d852c89b92be3f610615f4415553547621a367227e7ed8": {
+      "source_hash": "b636db77cb881ed354d852c89b92be3f610615f4415553547621a367227e7ed8",
+      "status": "translated",
+      "text": "Скованный Хупа"
+    },
+    "group:4:b646583202f3e45dddd307090cd6d7aa72c35acf3439fcc918453186a8112f22": {
+      "source_hash": "b646583202f3e45dddd307090cd6d7aa72c35acf3439fcc918453186a8112f22",
+      "status": "translated",
+      "text": "Элегантный узор"
+    },
+    "group:4:b6c9b9a5c4047949babc041ea77b0f35afdad2ade208fde4f0a8e84a02d7e35d": {
+      "source_hash": "b6c9b9a5c4047949babc041ea77b0f35afdad2ade208fde4f0a8e84a02d7e35d",
+      "status": "translated",
+      "text": "Мега-Тиранитар"
+    },
+    "group:4:b70051ec9cde7ded0b35768d01ac3fc015e1267b3aa07204c1a5739b9b796abd": {
+      "source_hash": "b70051ec9cde7ded0b35768d01ac3fc015e1267b3aa07204c1a5739b9b796abd",
+      "status": "translated",
+      "text": "Крупная разновидность"
+    },
+    "group:4:b7142b3ec61644868514288a8ecad8686654b5250919e38df487d0ac167bc030": {
+      "source_hash": "b7142b3ec61644868514288a8ecad8686654b5250919e38df487d0ac167bc030",
+      "status": "translated",
+      "text": "Вечный цветок"
+    },
+    "group:4:b72be080e4908085a4ee3ca58e1317d3e710a55400dd9d425fe317eb413df412": {
+      "source_hash": "b72be080e4908085a4ee3ca58e1317d3e710a55400dd9d425fe317eb413df412",
+      "status": "translated",
+      "text": "Современный узор"
+    },
+    "group:4:b74e9239ec9cf33f8501aa6dfe5b4cca1aa69f7acd4307f467fcb9d969d43ac2": {
+      "source_hash": "b74e9239ec9cf33f8501aa6dfe5b4cca1aa69f7acd4307f467fcb9d969d43ac2",
+      "status": "translated",
+      "text": "Голубое ядро"
+    },
+    "group:4:b76f6a433ddf1021291fdf3ac52eadb78f86eefcc634ae0511af9b9e53184df0": {
+      "source_hash": "b76f6a433ddf1021291fdf3ac52eadb78f86eefcc634ae0511af9b9e53184df0",
+      "status": "translated",
+      "text": "Тип: Земляной"
+    },
+    "group:4:b93087febd1e26ddba22744381a8171d59c2a0647134a4937aace4831fc8bad7": {
+      "source_hash": "b93087febd1e26ddba22744381a8171d59c2a0647134a4937aace4831fc8bad7",
+      "status": "translated",
+      "text": "Тип: Электрический"
+    },
+    "group:4:b9a51d5aa4f9db7c3ae84b0b66736a024da59239aeec7d154a4b4b2daa4a292d": {
+      "source_hash": "b9a51d5aa4f9db7c3ae84b0b66736a024da59239aeec7d154a4b4b2daa4a292d",
+      "status": "translated",
+      "text": "Урсалуна кровавой луны"
+    },
+    "group:4:b9cf6507d0d859c3393df44845ad6cbeb64dec4613b83e364df57f2db9415fd0": {
+      "source_hash": "b9cf6507d0d859c3393df44845ad6cbeb64dec4613b83e364df57f2db9415fd0",
+      "status": "translated",
+      "text": "Стиль стремительных ударов"
+    },
+    "group:4:bab8df0a190cd7bc061e48215b8c8610ca0408bcd63bb8d20a9bee446f677f81": {
+      "source_hash": "bab8df0a190cd7bc061e48215b8c8610ca0408bcd63bb8d20a9bee446f677f81",
+      "status": "translated",
+      "text": "Первобытный Кайогр"
+    },
+    "group:4:baca9c25831389acb23c7b3c81fca37a3849e05ed42350368dea1d8c68787190": {
+      "source_hash": "baca9c25831389acb23c7b3c81fca37a3849e05ed42350368dea1d8c68787190",
+      "status": "translated",
+      "text": "Мега-Скармори"
+    },
+    "group:4:bb4ed116aa129f0e6df45bc26e366b86816e05e5716016f7d47667054dd4f5df": {
+      "source_hash": "bb4ed116aa129f0e6df45bc26e366b86816e05e5716016f7d47667054dd4f5df",
+      "status": "translated",
+      "text": "Семья из четырёх"
+    },
+    "group:4:bb7208bc9b5d7c04f1236a82a0093a5e33f40423d5ba8d4266f7092c3ba43b62": {
+      "source_hash": "bb7208bc9b5d7c04f1236a82a0093a5e33f40423d5ba8d4266f7092c3ba43b62",
+      "status": "unchanged",
+      "text": "!"
+    },
+    "group:4:bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83": {
+      "source_hash": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+      "status": "unchanged",
+      "text": "Z"
+    },
+    "group:4:bc820fd218a2427ea633b201e9dcb02792d2a0000916a90e53a1d9c9418a0d85": {
+      "source_hash": "bc820fd218a2427ea633b201e9dcb02792d2a0000916a90e53a1d9c9418a0d85",
+      "status": "translated",
+      "text": "Мега-Сколипид"
+    },
+    "group:4:bc87192f4f3663e76c3eabfd0be5a7668dbc8222b1be0fc25a5c0e733922d8d0": {
+      "source_hash": "bc87192f4f3663e76c3eabfd0be5a7668dbc8222b1be0fc25a5c0e733922d8d0",
+      "status": "translated",
+      "text": "Тип: Неизвестный"
+    },
+    "group:4:bd0343b6a7cdceb4a7c78a02af659edf0c52507674c580e806997a1186791e93": {
+      "source_hash": "bd0343b6a7cdceb4a7c78a02af659edf0c52507674c580e806997a1186791e93",
+      "status": "translated",
+      "text": "Тип: Стальной"
+    },
+    "group:4:bdd6a23452142fe7eff76d0f3aca516b235081402e6d56bd433fdc9b386bf9d3": {
+      "source_hash": "bdd6a23452142fe7eff76d0f3aca516b235081402e6d56bd433fdc9b386bf9d3",
+      "status": "translated",
+      "text": "Мега-Дианси"
+    },
+    "group:4:be8fc469551993b5ccf155e3d06ae162e42162fe5e92b0683e91e6a9a85d4c14": {
+      "source_hash": "be8fc469551993b5ccf155e3d06ae162e42162fe5e92b0683e91e6a9a85d4c14",
+      "status": "translated",
+      "text": "Мега-Пинсир"
+    },
+    "group:4:bea4c5c9b215df584c21b49d7796ccc7d427b9a02d7bc714264aa6b9eaa17ee4": {
+      "source_hash": "bea4c5c9b215df584c21b49d7796ccc7d427b9a02d7bc714264aa6b9eaa17ee4",
+      "status": "translated",
+      "text": "Тип: Волшебный"
+    },
+    "group:4:c05d429e124cbb3aa2f0d8c08308925294d92178dc2646e5f52abef71d5641be": {
+      "source_hash": "c05d429e124cbb3aa2f0d8c08308925294d92178dc2646e5f52abef71d5641be",
+      "status": "translated",
+      "text": "Мусорный плащ"
+    },
+    "group:4:c1d8eefcff0da325110018d8b13e2e5e11fffc9af1aa30da7f2ceb482735a69e": {
+      "source_hash": "c1d8eefcff0da325110018d8b13e2e5e11fffc9af1aa30da7f2ceb482735a69e",
+      "status": "translated",
+      "text": "Энергичная форма"
+    },
+    "group:4:c26d25dccc3868f1fc531f6713c0a54482c64c86410543be42b3da5b033d3580": {
+      "source_hash": "c26d25dccc3868f1fc531f6713c0a54482c64c86410543be42b3da5b033d3580",
+      "status": "translated",
+      "text": "Полночная форма"
+    },
+    "group:4:c281dab8e7190dfea9ef9964827d67cb6da9412702ca608dd74ba09751e14e56": {
+      "source_hash": "c281dab8e7190dfea9ef9964827d67cb6da9412702ca608dd74ba09751e14e56",
+      "status": "translated",
+      "text": "Мега-Сковиллайн"
+    },
+    "group:4:c2fede2092b7f01385fe18d1367edc5d0390814406c501c8c2e2579b01f2a3d7": {
+      "source_hash": "c2fede2092b7f01385fe18d1367edc5d0390814406c501c8c2e2579b01f2a3d7",
+      "status": "translated",
+      "text": "Терастальная форма"
+    },
+    "group:4:c33aacbe3d3d79b100e543dd8fbd5c8ce0a81402643b54ff741750823a767791": {
+      "source_hash": "c33aacbe3d3d79b100e543dd8fbd5c8ce0a81402643b54ff741750823a767791",
+      "status": "translated",
+      "text": "Белый цветок"
+    },
+    "group:4:c4694f2e93d5c4e7d51f9c5deb75e6cc8be5e1114178c6a45b6fc2c566a0aa8c": {
+      "source_hash": "c4694f2e93d5c4e7d51f9c5deb75e6cc8be5e1114178c6a45b6fc2c566a0aa8c",
+      "status": "unchanged",
+      "text": "O"
+    },
+    "group:4:c5b330d822604367c22af559ce63ecd20871145aff453e214d78d6d388a4ead2": {
+      "source_hash": "c5b330d822604367c22af559ce63ecd20871145aff453e214d78d6d388a4ead2",
+      "status": "translated",
+      "text": "Мега-Стиликс"
+    },
+    "group:4:c6c2e06bcd7e8acb0930862b4516ccf5c2e57d57af686c349909d5375ab12de0": {
+      "source_hash": "c6c2e06bcd7e8acb0930862b4516ccf5c2e57d57af686c349909d5375ab12de0",
+      "status": "translated",
+      "text": "Чёрный Кюрем"
+    },
+    "group:4:c818ffaf2b3d120780ff1f6dd59d5eb01f31fdc0024f1aaeb382912aaede43e4": {
+      "source_hash": "c818ffaf2b3d120780ff1f6dd59d5eb01f31fdc0024f1aaeb382912aaede43e4",
+      "status": "translated",
+      "text": "Морской узор"
+    },
+    "group:4:c83631c0f4e3e00b57461118df57dd7be5d1840035bf1a271c665a8c0232fe8f": {
+      "source_hash": "c83631c0f4e3e00b57461118df57dd7be5d1840035bf1a271c665a8c0232fe8f",
+      "status": "translated",
+      "text": "Раскрытая форма"
+    },
+    "group:4:c88f7e26de3f67d4313450e03aa449b78fc9a4040d616080dd3474b2453d8a51": {
+      "source_hash": "c88f7e26de3f67d4313450e03aa449b78fc9a4040d616080dd3474b2453d8a51",
+      "status": "translated",
+      "text": "Мега-Сейблай"
+    },
+    "group:4:c90c3e920c923fafffcd7678db1a6cd3698faa61d28d408e0367ac028c111042": {
+      "source_hash": "c90c3e920c923fafffcd7678db1a6cd3698faa61d28d408e0367ac028c111042",
+      "status": "translated",
+      "text": "Тип: Тёмный"
+    },
+    "group:4:c9783a5cf6fab12da1c1aa55c29b30025a3423927d9b5859980be925328daae8": {
+      "source_hash": "c9783a5cf6fab12da1c1aa55c29b30025a3423927d9b5859980be925328daae8",
+      "status": "translated",
+      "text": "Континентальный узор"
+    },
+    "group:4:cc1e251a17e59531225229a68b4b39951e3f3aceb30199d34b10424469a8e085": {
+      "source_hash": "cc1e251a17e59531225229a68b4b39951e3f3aceb30199d34b10424469a8e085",
+      "status": "translated",
+      "text": "Ледяной модуль"
+    },
+    "group:4:ced5b2be145b52f3528ae3aa63e6ae0fda7006e68ec3bd2977e954b74b3594f3": {
+      "source_hash": "ced5b2be145b52f3528ae3aa63e6ae0fda7006e68ec3bd2977e954b74b3594f3",
+      "status": "translated",
+      "text": "Семья из трёх"
+    },
+    "group:4:cf5732a5e5ec6352a6d1f32039fb2b62ba9b4a8907f5baa113d6e35aa1077e9c": {
+      "source_hash": "cf5732a5e5ec6352a6d1f32039fb2b62ba9b4a8907f5baa113d6e35aa1077e9c",
+      "status": "translated",
+      "text": "Стандартный режим"
+    },
+    "group:4:d290ddea0c7cad3ffd311d52f97badd6be12ce7919cfb82c66b9261900d4bc71": {
+      "source_hash": "d290ddea0c7cad3ffd311d52f97badd6be12ce7919cfb82c66b9261900d4bc71",
+      "status": "translated",
+      "text": "Мега-Бластойз"
+    },
+    "group:4:d3d360e157b04d59071b8b2b8fe224919a56af596e83e93903d586527f6342e9": {
+      "source_hash": "d3d360e157b04d59071b8b2b8fe224919a56af596e83e93903d586527f6342e9",
+      "status": "translated",
+      "text": "Мега-Дрампа"
+    },
+    "group:4:d3e3034f4e4c365a86c06945e4971432ec5d084d4497c4505b8185b493d72dac": {
+      "source_hash": "d3e3034f4e4c365a86c06945e4971432ec5d084d4497c4505b8185b493d72dac",
+      "status": "translated",
+      "text": "Замаскированная форма"
+    },
+    "group:4:d5151438c5ae40a1dfbbe10e2ccb3a8e6479063d6c511ff2557dde67acc795ba": {
+      "source_hash": "d5151438c5ae40a1dfbbe10e2ccb3a8e6479063d6c511ff2557dde67acc795ba",
+      "status": "translated",
+      "text": "Мега-Голисопод"
+    },
+    "group:4:d564f2be6d89ac0c20b4a57558b69609395b1441c0a2e58c278bc5e35710a2f3": {
+      "source_hash": "d564f2be6d89ac0c20b4a57558b69609395b1441c0a2e58c278bc5e35710a2f3",
+      "status": "translated",
+      "text": "Мега-Чимечо"
+    },
+    "group:4:d634d7dbfdd505bfd0de24b329677b194b9e9d0d0abf59c677f56087ad2996f6": {
+      "source_hash": "d634d7dbfdd505bfd0de24b329677b194b9e9d0d0abf59c677f56087ad2996f6",
+      "status": "translated",
+      "text": "Мега-Тацугири (изогнутая форма)"
+    },
+    "group:4:d9be1841da2fa26185183969b4205be29f5ac758698e697072bbeb13aecab941": {
+      "source_hash": "d9be1841da2fa26185183969b4205be29f5ac758698e697072bbeb13aecab941",
+      "status": "translated",
+      "text": "Зелёное оперение"
+    },
+    "group:4:da0a19711711f0b190da69854d6c8d72cbb8d9105d7f5b0ee255dba8e692fc78": {
+      "source_hash": "da0a19711711f0b190da69854d6c8d72cbb8d9105d7f5b0ee255dba8e692fc78",
+      "status": "translated",
+      "text": "Рубиновый завиток"
+    },
+    "group:4:da8d953eb67e3dc1cfe17d0fe2aede9ef257361f08964d35a3d2a25e5a7b93fa": {
+      "source_hash": "da8d953eb67e3dc1cfe17d0fe2aede9ef257361f08964d35a3d2a25e5a7b93fa",
+      "status": "translated",
+      "text": "Мега-Кангасхан"
+    },
+    "group:4:dc178b40561601b32bd22d219abdad5af1ec17504c9a0e3f42deac01e2f3359f": {
+      "source_hash": "dc178b40561601b32bd22d219abdad5af1ec17504c9a0e3f42deac01e2f3359f",
+      "status": "translated",
+      "text": "Звериная форма"
+    },
+    "group:4:dce1c8b5b2e0c3888a66a6b2702bd3fde5cc12031c0ca174695cf0181a77fe9f": {
+      "source_hash": "dce1c8b5b2e0c3888a66a6b2702bd3fde5cc12031c0ca174695cf0181a77fe9f",
+      "status": "translated",
+      "text": "Мега-Илектросс"
+    },
+    "group:4:dd50e1a19a7a0c22d20a074b4d31809b2089d7c805c1fbe65583cfa587dcb960": {
+      "source_hash": "dd50e1a19a7a0c22d20a074b4d31809b2089d7c805c1fbe65583cfa587dcb960",
+      "status": "translated",
+      "text": "Стрижка «Королева»"
+    },
+    "group:4:de5a6f78116eca62d7fc5ce159d23ae6b889b365a1739ad2cf36f925a140d0cc": {
+      "source_hash": "de5a6f78116eca62d7fc5ce159d23ae6b889b365a1739ad2cf36f925a140d0cc",
+      "status": "unchanged",
+      "text": "V"
+    },
+    "group:4:de6f4dc96ee653cc6637f2c094f0da80a9c3ecf5795671541860ce5ae81d8093": {
+      "source_hash": "de6f4dc96ee653cc6637f2c094f0da80a9c3ecf5795671541860ce5ae81d8093",
+      "status": "translated",
+      "text": "Мега-Магирна (изначальная окраска)"
+    },
+    "group:4:de9d40ba8c30db5c32fbc6303a944e96c3706eb29b29ea8773feecf14cb32160": {
+      "source_hash": "de9d40ba8c30db5c32fbc6303a944e96c3706eb29b29ea8773feecf14cb32160",
+      "status": "translated",
+      "text": "Мятный крем"
+    },
+    "group:4:df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c": {
+      "source_hash": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c",
+      "status": "unchanged",
+      "text": "B"
+    },
+    "group:4:df8d89660a9c5b804587cdd1e2aa67d24aaafc15f13e886c79786e3bf7e33750": {
+      "source_hash": "df8d89660a9c5b804587cdd1e2aa67d24aaafc15f13e886c79786e3bf7e33750",
+      "status": "translated",
+      "text": "Форма скорости"
+    },
+    "group:4:e0cec0de2eecffd6eca883926198bd323d43a0582ebc50fbced3cd1a2a60b009": {
+      "source_hash": "e0cec0de2eecffd6eca883926198bd323d43a0582ebc50fbced3cd1a2a60b009",
+      "status": "translated",
+      "text": "Тип: Огненный"
+    },
+    "group:4:e23fee598e31ff2fb92c2a6e7d97835a1e2802d7ba4c2027af6963af9fdd833c": {
+      "source_hash": "e23fee598e31ff2fb92c2a6e7d97835a1e2802d7ba4c2027af6963af9fdd833c",
+      "status": "translated",
+      "text": "Жёлтое оперение"
+    },
+    "group:4:e3e05e08c2316e8607bda899c731f21ba59ef509ca390df725afec6d3e83d3e8": {
+      "source_hash": "e3e05e08c2316e8607bda899c731f21ba59ef509ca390df725afec6d3e83d3e8",
+      "status": "translated",
+      "text": "Мега-Зайгард"
+    },
+    "group:4:e47d6da2bf6293d70bc15aed48b82fd1f0f29fe2502361c5e91d2b3cd49d326a": {
+      "source_hash": "e47d6da2bf6293d70bc15aed48b82fd1f0f29fe2502361c5e91d2b3cd49d326a",
+      "status": "translated",
+      "text": "Обычный тип"
+    },
+    "group:4:e51151a124dad309ff7a97c8f30c6be3a1ca0216054e054ba8a0f92e002b8954": {
+      "source_hash": "e51151a124dad309ff7a97c8f30c6be3a1ca0216054e054ba8a0f92e002b8954",
+      "status": "translated",
+      "text": "Стрижка «Кабуки»"
+    },
+    "group:4:e6204299cd421d8f05f0a81512c5cfde68131f540dcb41c3e4a9caefb6f01a7d": {
+      "source_hash": "e6204299cd421d8f05f0a81512c5cfde68131f540dcb41c3e4a9caefb6f01a7d",
+      "status": "translated",
+      "text": "Тип: Насекомый"
+    },
+    "group:4:e632b7095b0bf32c260fa4c539e9fd7b852d0de454e9be26f24d0d6f91d069d3": {
+      "source_hash": "e632b7095b0bf32c260fa4c539e9fd7b852d0de454e9be26f24d0d6f91d069d3",
+      "status": "unchanged",
+      "text": "T"
+    },
+    "group:4:e6cb2beede7bc64540481c4e4eb407f0d5132cbffb789fbc8fafce1b04328163": {
+      "source_hash": "e6cb2beede7bc64540481c4e4eb407f0d5132cbffb789fbc8fafce1b04328163",
+      "status": "translated",
+      "text": "Звёздная форма"
+    },
+    "group:4:e7358ee27c98252939a6bab6dc06db3a060aa5f0baf23f14b3d1cdcb2c4cf4d3": {
+      "source_hash": "e7358ee27c98252939a6bab6dc06db3a060aa5f0baf23f14b3d1cdcb2c4cf4d3",
+      "status": "translated",
+      "text": "Хисуйская форма"
+    },
+    "group:4:e744e3065ed9c16ec53fbfbe589a2561c33c84cf6f2dde9657f38d008193767b": {
+      "source_hash": "e744e3065ed9c16ec53fbfbe589a2561c33c84cf6f2dde9657f38d008193767b",
+      "status": "translated",
+      "text": "Мега-Абомасноу"
+    },
+    "group:4:e869321ab579d6c61c0c943dc5688ffcce23aa8ab4bde3f1d0657d338c588e77": {
+      "source_hash": "e869321ab579d6c61c0c943dc5688ffcce23aa8ab4bde3f1d0657d338c588e77",
+      "status": "translated",
+      "text": "Мега-Клефейбл"
+    },
+    "group:4:e8cca808ae5aaa03a7fc3060856e6d4ad776fb1cb8cfe441a9bd240988cde151": {
+      "source_hash": "e8cca808ae5aaa03a7fc3060856e6d4ad776fb1cb8cfe441a9bd240988cde151",
+      "status": "translated",
+      "text": "Самка"
+    },
+    "group:4:e8d46a077423d5ea1cb7276af36ece91956c330d1b77b356b30107c3ed5c87b2": {
+      "source_hash": "e8d46a077423d5ea1cb7276af36ece91956c330d1b77b356b30107c3ed5c87b2",
+      "status": "translated",
+      "text": "Стиль помпон"
+    },
+    "group:4:ea971dad622f4c44bdf722ed5739eb5a4b895bb601f1a4c36d573de50397c269": {
+      "source_hash": "ea971dad622f4c44bdf722ed5739eb5a4b895bb601f1a4c36d573de50397c269",
+      "status": "translated",
+      "text": "Ротом-вентилятор"
+    },
+    "group:4:eb3c2827aceefd3279c732c7ec3fbfdd0f5c1ce007c83709ef5749ec076046c8": {
+      "source_hash": "eb3c2827aceefd3279c732c7ec3fbfdd0f5c1ce007c83709ef5749ec076046c8",
+      "status": "translated",
+      "text": "Солёный крем"
+    },
+    "group:4:ec457a66344a0017a94f7ba68e88d7d7d8ad30cee20e6fb45109e2ff1b7c35e2": {
+      "source_hash": "ec457a66344a0017a94f7ba68e88d7d7d8ad30cee20e6fb45109e2ff1b7c35e2",
+      "status": "translated",
+      "text": "Стиль байле"
+    },
+    "group:4:ee6d2fa3625a9119dca7bf7c95f5709c666e086a264d07612e33070dd99fce21": {
+      "source_hash": "ee6d2fa3625a9119dca7bf7c95f5709c666e086a264d07612e33070dd99fce21",
+      "status": "translated",
+      "text": "Решительная форма"
+    },
+    "group:4:ee93667a75c25d357e13cca72c55b71f72a1262f1051f52ccc2a0c34fc31cb98": {
+      "source_hash": "ee93667a75c25d357e13cca72c55b71f72a1262f1051f52ccc2a0c34fc31cb98",
+      "status": "translated",
+      "text": "Освобождённый Хупа"
+    },
+    "group:4:efcb582233fa722de01843af3e2645f3d6b7bbde75a988fe382cf73eb48b66ed": {
+      "source_hash": "efcb582233fa722de01843af3e2645f3d6b7bbde75a988fe382cf73eb48b66ed",
+      "status": "translated",
+      "text": "Мега-Венузавр"
+    },
+    "group:4:f014219e47d1e5eb8546a52a9d7c8308dc0e780cd38888ebb84061c254d43890": {
+      "source_hash": "f014219e47d1e5eb8546a52a9d7c8308dc0e780cd38888ebb84061c254d43890",
+      "status": "translated",
+      "text": "Активный режим"
+    },
+    "group:4:f0bb8d6a99775dd3a0efb59686358aa222d7341299384020444c7711a6e5d180": {
+      "source_hash": "f0bb8d6a99775dd3a0efb59686358aa222d7341299384020444c7711a6e5d180",
+      "status": "translated",
+      "text": "Мега-Зераора"
+    },
+    "group:4:f168173710e2b0dff33892348987016df079455fb4cbf6814e630acc21d5d2ff": {
+      "source_hash": "f168173710e2b0dff33892348987016df079455fb4cbf6814e630acc21d5d2ff",
+      "status": "translated",
+      "text": "Красный цветок"
+    },
+    "group:4:f34be73574c56e4ce63c0902550575a34a341e14c4803ecc4d7aad91b950e207": {
+      "source_hash": "f34be73574c56e4ce63c0902550575a34a341e14c4803ecc4d7aad91b950e207",
+      "status": "translated",
+      "text": "Тип: Боевой"
+    },
+    "group:4:f3fa76a304ede0ca1199ae69169ad6afefb003b7fdbc67aade4249c88ec9ff4b": {
+      "source_hash": "f3fa76a304ede0ca1199ae69169ad6afefb003b7fdbc67aade4249c88ec9ff4b",
+      "status": "translated",
+      "text": "Тип: Водный"
+    },
+    "group:4:f4dc56571f47564bc9590267db38be46a798453b1bc734988b483ad5e1f279cd": {
+      "source_hash": "f4dc56571f47564bc9590267db38be46a798453b1bc734988b483ad5e1f279cd",
+      "status": "translated",
+      "text": "Мега-Лопанни"
+    },
+    "group:4:f50dfa30de285ea9e2baada05cc5e3aee178db66cf625bf3e86400f24b91fe09": {
+      "source_hash": "f50dfa30de285ea9e2baada05cc5e3aee178db66cf625bf3e86400f24b91fe09",
+      "status": "translated",
+      "text": "Фиолетовое ядро"
+    },
+    "group:4:f5523f1a4c39b43e22d5101cbdbb80e612f9afe9526ada77ff07c480a04a447b": {
+      "source_hash": "f5523f1a4c39b43e22d5101cbdbb80e612f9afe9526ada77ff07c480a04a447b",
+      "status": "translated",
+      "text": "Тип: Призрачный"
+    },
+    "group:4:f5b88d190a80eff3ad9f041f26275765ace8da7b08239c16012c11a1db0bc6d3": {
+      "source_hash": "f5b88d190a80eff3ad9f041f26275765ace8da7b08239c16012c11a1db0bc6d3",
+      "status": "translated",
+      "text": "Мега-Маламар"
+    },
+    "group:4:f670f51c984624e2f4f7618d349d927092efda708ec303fc51e5ca4851ad22e3": {
+      "source_hash": "f670f51c984624e2f4f7618d349d927092efda708ec303fc51e5ca4851ad22e3",
+      "status": "translated",
+      "text": "Мега-Гардевуар"
+    },
+    "group:4:f674616d91df2d860dc69f08d2e8a44c222b37985e879783684c9a09546be848": {
+      "source_hash": "f674616d91df2d860dc69f08d2e8a44c222b37985e879783684c9a09546be848",
+      "status": "translated",
+      "text": "Мега-Фералигатр"
+    },
+    "group:4:f67ab10ad4e4c53121b6a5fe4da9c10ddee905b978d3788d2723d7bfacbe28a9": {
+      "source_hash": "f67ab10ad4e4c53121b6a5fe4da9c10ddee905b978d3788d2723d7bfacbe28a9",
+      "status": "unchanged",
+      "text": "F"
+    },
+    "group:4:f688750d8e88829d3d789eb15f28998bdb9f2df8c672231025d2172b3790e5da": {
+      "source_hash": "f688750d8e88829d3d789eb15f28998bdb9f2df8c672231025d2172b3790e5da",
+      "status": "translated",
+      "text": "Мега-Банетт"
+    },
+    "group:4:f72266e0e89a2b68a0456c92e8f31f03eb0884d83db4cc10b9d0217fc4e4af5d": {
+      "source_hash": "f72266e0e89a2b68a0456c92e8f31f03eb0884d83db4cc10b9d0217fc4e4af5d",
+      "status": "translated",
+      "text": "Сдержанная форма"
+    },
+    "group:4:f72d7a8dedc38b27af6390396a56f3a0f3d41dfb570ac09c235e570df2e9a2ba": {
+      "source_hash": "f72d7a8dedc38b27af6390396a56f3a0f3d41dfb570ac09c235e570df2e9a2ba",
+      "status": "translated",
+      "text": "Форма клинка"
+    },
+    "group:4:f9fbbf5c8173864ad15b72ae33bad4a8443834de06bc09493c5e6810e4f4f665": {
+      "source_hash": "f9fbbf5c8173864ad15b72ae33bad4a8443834de06bc09493c5e6810e4f4f665",
+      "status": "translated",
+      "text": "Мега-Экскадрилл"
+    },
+    "group:4:fba7c4971bcf33f3d3502e3825dfe0bb632b4a58e84afbc870071e9b92c1fa7e": {
+      "source_hash": "fba7c4971bcf33f3d3502e3825dfe0bb632b4a58e84afbc870071e9b92c1fa7e",
+      "status": "translated",
+      "text": "Ротом-газонокосилка"
+    },
+    "group:4:fbb9c92db19bcd69de7c55f07859517302d44b77f0667eb869e6c1f0ab3cb225": {
+      "source_hash": "fbb9c92db19bcd69de7c55f07859517302d44b77f0667eb869e6c1f0ab3cb225",
+      "status": "translated",
+      "text": "Мега-Абсол"
+    },
+    "group:4:fcb5f40df9be6bae66c1d77a6c15968866a9e6cbd7314ca432b019d17392f6f4": {
+      "source_hash": "fcb5f40df9be6bae66c1d77a6c15968866a9e6cbd7314ca432b019d17392f6f4",
+      "status": "unchanged",
+      "text": "W"
+    },
+    "group:4:fd637a6df1aa45a9333058ced2d57a457bb4c23b50ff30273e0c6edf674012a8": {
+      "source_hash": "fd637a6df1aa45a9333058ced2d57a457bb4c23b50ff30273e0c6edf674012a8",
+      "status": "translated",
+      "text": "Мега-Райчу Y"
+    },
+    "group:4:fe00a2c04a9ebe6db82598a13e60676d6f4722fd51f0a1b45ca7a6c561e09535": {
+      "source_hash": "fe00a2c04a9ebe6db82598a13e60676d6f4722fd51f0a1b45ca7a6c561e09535",
+      "status": "translated",
+      "text": "Радужный завиток"
+    },
+    "group:4:ffa58ac1cde0681ffd24088c335c650d7f1ead42f188f9d0cd8b7fee0542d3f6": {
+      "source_hash": "ffa58ac1cde0681ffd24088c335c650d7f1ead42f188f9d0cd8b7fee0542d3f6",
+      "status": "translated",
+      "text": "Метеоритная форма"
     },
     "group:5:0088e10ba98bbdb7c821eb97f8b3ad784a05bb06dde4a6eefdc1fb1663435c8e": {
       "source_hash": "0088e10ba98bbdb7c821eb97f8b3ad784a05bb06dde4a6eefdc1fb1663435c8e",
