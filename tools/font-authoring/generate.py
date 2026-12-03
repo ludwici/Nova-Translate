@@ -202,7 +202,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("fonts",type=Path)
     args = parser.parse_args()
-    result = {}
+    result = json.loads(TARGET.read_text(encoding="utf-8")) if TARGET.exists() else {}
     for name, patterns in designs().items():
         result[name] = generate(name,(args.fonts/(name+".ttf")).read_bytes(),patterns)
         print(name,result[name]["output"])

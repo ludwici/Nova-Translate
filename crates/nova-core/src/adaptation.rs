@@ -161,14 +161,22 @@ mod tests {
     }
     #[test]
     fn recipes_are_well_formed() {
-        assert_eq!(recipes().len(),3);
-        for recipe in recipes().values() {
+        assert_eq!(recipes().len(),6);
+        for (name,recipe) in recipes() {
             assert_eq!(recipe.source.len(),64);
             assert_eq!(recipe.output.len(),64);
             let ops=operations(recipe).unwrap();
-            // These originals are all under 32 KiB. Validate all embedded op ranges.
-            let output=apply_ops(&vec![0;32768],&ops).unwrap();
-            assert!((27000..32000).contains(&output.len()));
+            let source_size=match name.as_str() {
+                "power green" => 25864,
+                "power green narrow" => 24696,
+                "power green small" => 23480,
+                "power red and green" => 18432,
+                "power red and blue" => 20412,
+                "power red and blue intl" => 20512,
+                _ => panic!("unexpected recipe: {name}"),
+            };
+            let output=apply_ops(&vec![0;source_size],&ops).unwrap();
+            assert!(!output.is_empty() && output.len()<=LIMIT);
             assert!(adapt(b"wrong font",recipe).is_err());
         }
     }
