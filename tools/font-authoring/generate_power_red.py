@@ -29,9 +29,9 @@ def designs():
             if c in active or any(x not in "#./" for x in pattern):
                 raise ValueError(line)
             rows = pattern.split("/")
-            if len(set(map(len, rows))) != 1:
-                raise ValueError(f"Inconsistent width: {c}")
-            active[c] = pattern
+            # Descenders on Ц/Щ may protrude one pixel beyond the body.
+            width = max(map(len, rows))
+            active[c] = "/".join(row.ljust(width, ".") for row in rows)
     return sections
 
 def shorten_intl(c, pattern):
