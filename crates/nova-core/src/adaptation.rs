@@ -16,7 +16,16 @@ struct Recipe {
 }
 fn recipes() -> &'static BTreeMap<String, Recipe> {
     static RECIPES: OnceLock<BTreeMap<String, Recipe>> = OnceLock::new();
-    RECIPES.get_or_init(|| serde_json::from_str(include_str!("power_green_recipes.json")).expect("valid font recipes"))
+    RECIPES.get_or_init(|| {
+        let mut recipes: BTreeMap<String, Recipe> =
+            serde_json::from_str(include_str!("power_green_recipes.json")).expect("valid Power recipes");
+        let additional: BTreeMap<String, Recipe> =
+            serde_json::from_str(include_str!("additional_font_recipes.json")).expect("valid additional font recipes");
+        for (name, recipe) in additional {
+            assert!(recipes.insert(name, recipe).is_none(), "duplicate font recipe");
+        }
+        recipes
+    })
 }
 pub(crate) fn digest(data: &[u8]) -> String {
     format!("{:x}", Sha256::digest(data))
@@ -161,7 +170,7 @@ mod tests {
     }
     #[test]
     fn recipes_are_well_formed() {
-        assert_eq!(recipes().len(),6);
+        assert_eq!(recipes().len(),10);
         for (name,recipe) in recipes() {
             assert_eq!(recipe.source.len(),64);
             assert_eq!(recipe.output.len(),64);
@@ -173,6 +182,10 @@ mod tests {
                 "power red and green" => 18432,
                 "power red and blue" => 20412,
                 "power red and blue intl" => 20512,
+                "power clear" => 50296,
+                "power clear bold" => 44512,
+                "blok" => 32200,
+                "forced square" => 50276,
                 _ => panic!("unexpected recipe: {name}"),
             };
             let output=apply_ops(&vec![0;source_size],&ops).unwrap();

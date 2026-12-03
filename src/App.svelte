@@ -155,7 +155,7 @@
   });
 </script>
 
-<header><div><h1>Nova Translate <small>0.4.1</small></h1><p>{sourcePath||'Выберите папку игры Nova'}</p></div><div class="toolbar">
+<header><div><h1>Nova Translate <small>0.4.2</small></h1><p>{sourcePath||'Выберите папку игры Nova'}</p></div><div class="toolbar">
   <button disabled={!!busy} onclick={importGame}>Папка игры</button>
   <button disabled={!!busy} onclick={loadProject}>Импорт JSON</button>
   <button disabled={!!busy||!entries.length||dirty} onclick={exportProject}>Экспорт JSON</button>
