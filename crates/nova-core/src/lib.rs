@@ -106,7 +106,7 @@ pub fn extract(data: &[u8]) -> Result<Vec<Entry>> {
 
 fn tokens(s: &str) -> Vec<String> {
     static RE: OnceLock<Regex> = OnceLock::new();
-    let re = RE.get_or_init(|| Regex::new(r"\\[A-Za-z]+(?:\[[^\]\r\n]*\])?|\\[!.|^><]|\\[0-9]+|\{[0-9]+(?::[^}]+)?\}|</?[A-Za-z][^>]*>|\[F\]|%[0-9$.+-]*[sdif]|\x01").unwrap());
+    let re = RE.get_or_init(|| Regex::new(r"\\[A-Za-z]+\[[^\]\r\n]*\]|\\(?:PN|ib|ob|n|b|r|G)|\\[A-Za-z]+|\\[!.|^><]|\\[0-9]+|\{[0-9]+(?::[^}]+)?\}|</?[A-Za-z][^>]*>|\[F\]|%[0-9$.+-]*[sdif]|\x01").unwrap());
     let mut v: Vec<String> = re.find_iter(s).map(|m| m.as_str().to_string()).collect();
     v.sort();
     v
@@ -195,6 +195,18 @@ pub fn compile(data: &[u8], project: &Project) -> Result<Vec<u8>> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn known_control_codes_before_text() {
+        assert!(validate(r"\ibHello!", r"\ibПривет!").is_ok());
+        assert!(validate(r"\ob\tg[Leader]Hello \PN!", r"\ob\tg[Leader]Привет, \PN!").is_ok());
+        assert!(validate(r"\nBattle Palace", r"\nДворец боёв").is_ok());
+        assert!(validate(r"\c[4]1 in 100\c[0]", r"\c[4]1 из 100\c[0]").is_ok());
+        assert!(validate(r"\ibHello!", "Привет!").is_err());
+        assert!(validate(r"\tg[Leader]Hello", r"\tg[Other]Привет").is_err());
+        assert!(validate(r"\wt[3]Go", r"\wt[4]Иди").is_err());
+        assert!(validate(r"\ibHello \PN", r"\obПривет \PN").is_err());
+    }
+
     #[test]
     fn workflow() {
         let data = marshal::encode(&Value::Array(vec![Value::Array(vec![Value::Nil, Value::Hash(vec![
